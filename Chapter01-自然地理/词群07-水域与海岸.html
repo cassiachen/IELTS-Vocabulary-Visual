@@ -53,9 +53,6 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
 @media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
 </style>
 <style id="blankFillStyle">
-<style id="blankFillStyle">
-<style id="blankFillStyle">
-<style id="blankFillStyle">
 /* BLANK_FILL_CSS_START */
 .blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
 .blank-title span{color:var(--muted);font-size:12px;font-weight:400}
@@ -70,13 +67,6 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
 .blank-input.on{display:block}
 /* BLANK_FILL_CSS_END */
 </style>
-
-</style>
-
-</style>
-
-</style>
-
 </head>
 <body>
 <header>
@@ -103,7 +93,7 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
   <section id="secB">
     <h2>B · 视觉场景图</h2>
     <div class="scene">
-      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="水域与海岸剖面图，含15个可点击单词标签">
+      <svg id="scene" viewBox="0 0 1200 1060" role="img" aria-label="世界水域英文地图与水域海岸剖面图，含21个可点击单词标签">
         <defs>
           <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7e8f2"/><stop offset=".62" stop-color="#eaf2f3"/><stop offset="1" stop-color="#f5f2e9"/></linearGradient>
           <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9dceb"/><stop offset=".38" stop-color="#79b4d0"/><stop offset="1" stop-color="#2f6d92"/></linearGradient>
@@ -122,6 +112,39 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
           <filter id="soft" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
         </defs>
 
+        <!-- 世界水域地图：英文词汇预览（示意图，无国界） -->
+        <g id="worldMap">
+          <rect width="1200" height="300" fill="#eef7fb"/>
+          <rect width="1200" height="300" fill="url(#wave)" opacity=".45"/>
+          <text x="30" y="28" font-size="15" font-weight="700" fill="#2b5d78">World Waters · Vocabulary Map</text>
+          <text x="30" y="47" font-size="10" fill="#6c7885">Schematic map · not for boundary reference</text>
+          <path d="M210 82q26-34 76-26 40-22 76 8 26 6 18 34-8 24-42 20l-12 36q-32 14-56-12-38 8-50-22-12-20-10-38z" fill="#cbd8ae" stroke="#9db27e" stroke-width="1.4"/>
+          <path d="M344 166q30-12 52 10 18 20 8 46-12 30-2 58-24 16-42-6-16-22-12-48-14-34-4-60z" fill="#cbd8ae" stroke="#9db27e" stroke-width="1.4"/>
+          <path d="M536 78q28-16 52 2 20 4 14 24-14 18-38 14-20 8-30-10-10-16 2-30z" fill="#cbd8ae" stroke="#9db27e" stroke-width="1.4"/>
+          <path d="M548 126q42-16 70 12 20 30 8 62-8 30-26 54-26 4-38-22-16-28-10-56-14-32-4-50z" fill="#cbd8ae" stroke="#9db27e" stroke-width="1.4"/>
+          <path d="M650 74q44-28 96-12 44-20 86 10 42-6 62 26 22 30-12 50-16 22-54 16-26 18-52-4-40 10-66-18-40 4-60-26-18-24 0-42z" fill="#cbd8ae" stroke="#9db27e" stroke-width="1.4"/>
+          <path d="M980 208q34-22 68-4 30 4 34 28-12 24-46 22-30 12-48-10-18-18-8-36z" fill="#cbd8ae" stroke="#9db27e" stroke-width="1.4"/>
+          <g stroke="#8e9aa4" stroke-width="1" fill="none" opacity=".85">
+            <path class="leader" d="M142 123L186 148"/><path class="leader" d="M520 127L492 156"/><path class="leader" d="M618 85L602 112"/>
+            <path class="leader" d="M140 233L190 218"/><path class="leader" d="M764 229L820 198"/><path class="leader" d="M1010 265L1040 236"/>
+          </g>
+          <g fill="#8e9aa4">
+            <circle cx="186" cy="148" r="2.5"/><circle cx="492" cy="156" r="2.5"/><circle cx="602" cy="112" r="2.5"/>
+            <circle cx="190" cy="218" r="2.5"/><circle cx="820" cy="198" r="2.5"/><circle cx="1040" cy="236" r="2.5"/>
+          </g>
+          <g class="tag" data-word="pacific" transform="translate(54,108)"><rect width="88" height="30" rx="5"/><text x="10" y="19">pacific</text></g>
+          <g class="tag" data-word="Atlantic" transform="translate(424,112)"><rect width="96" height="30" rx="5"/><text x="10" y="19">Atlantic</text></g>
+          <g class="tag" data-word="Mediterranean" transform="translate(552,70)"><rect width="132" height="30" rx="5"/><text x="10" y="19">Mediterranean</text></g>
+          <g class="tag" data-word="ocean" transform="translate(58,218)"><rect width="82" height="30" rx="5"/><text x="10" y="19">ocean</text></g>
+          <g class="tag" data-word="navigation" transform="translate(704,214)"><rect width="120" height="30" rx="5"/><text x="10" y="19">navigation</text></g>
+          <g class="tag" data-word="marine" transform="translate(930,250)"><rect width="80" height="30" rx="5"/><text x="10" y="19">marine</text></g>
+          <g font-size="10" fill="#6c7885">
+            <text x="30" y="286">Book words: pacific · Atlantic · Mediterranean · ocean · marine · navigation</text>
+            <text x="1080" y="286">Chapter 1 · p.008</text>
+          </g>
+        </g>
+
+        <g transform="translate(0,300)">
         <!-- 天空 -->
         <rect width="1200" height="760" fill="url(#sky)"/>
         <g fill="#fff" opacity=".6"><ellipse cx="250" cy="86" rx="58" ry="14"/><ellipse cx="296" cy="76" rx="40" ry="11"/><ellipse cx="960" cy="96" rx="52" ry="13"/><ellipse cx="1000" cy="88" rx="34" ry="9"/></g>
@@ -245,8 +268,9 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
           <path d="M170 750h30" stroke="#d08a2e" stroke-width="2"/><text x="208" y="753">潮汐涨落</text>
           <text x="1120" y="753">原书 p.008</text>
         </g>
+        </g>
       </svg>
-      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。图中从开阔海洋经海湾与海岸过渡到陆地山地，标注海域、海洋生物、航海、潮汐洋流，以及溪流小河与河源。</div>
+      <div class="scene-foot">上方为英文世界水域地图，标出本书词群中的 pacific、Atlantic、Mediterranean、ocean、marine、navigation；下方为从开阔海洋经海湾与海岸到陆地山地的剖面。点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。</div>
     </div>
   <!-- BLANK_FILL_HTML_START -->
 <div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
@@ -466,6 +490,8 @@ bindBlankFill();
   restoreBlankValues();
 })();
 /* BLANK_FILL_INIT_END */
+
+
 
 
 

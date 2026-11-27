@@ -182,6 +182,19 @@ def replace_or_insert(s, start, end, block, insert_before):
     return s[:pos] + block + "\n" + s[pos:]
 
 
+def ensure_css(s):
+    """把多次运行留下的重复 style 外壳归并为一个。"""
+    pattern = re.compile(
+        r'(?:<style id="blankFillStyle">\s*)+' + re.escape(CSS_START)
+        + r'[\s\S]*?' + re.escape(CSS_END) + r'(?:\s*</style>\s*)+'
+    )
+    if pattern.search(s):
+        s = pattern.sub(lambda m: CSS, s, count=1)
+    elif CSS_START not in s:
+        s = s.replace("</head>", CSS + "\n</head>", 1)
+    return s
+
+
 def insert_blank_section(s):
     pattern = re.compile(r'<section id="secB">[\s\S]*?</section>')
     m = pattern.search(s)
@@ -195,7 +208,7 @@ def insert_blank_section(s):
 
 
 def patch_index(s):
-    s = replace_or_insert(s, CSS_START, CSS_END, CSS, "</head>")
+    s = ensure_css(s)
     s = insert_blank_section(s)
     s = replace_or_insert(s, JS_START, JS_END, JS, "</script>")
 
@@ -218,7 +231,7 @@ def patch_index(s):
 
 
 def patch_standalone(s):
-    s = replace_or_insert(s, CSS_START, CSS_END, CSS, "</head>")
+    s = ensure_css(s)
     s = insert_blank_section(s)
     js = JS + "\n" + INIT
     s = replace_or_insert(s, JS_START, INIT_END, js, "</script>")
