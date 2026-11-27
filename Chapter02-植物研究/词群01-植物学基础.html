@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 1</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 2 植物研究 · 词群 1 · 植物学基础（原书 p.021）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Basics of Botany</div>
+      <h1>植物学基础</h1>
+      <p>画面是一株放大的植物生理剖面。左上太阳照向叶片，二氧化碳进入、氧气放出；中部叶片展开，输导组织与叶肉细胞清楚可见，旁边的放大框显示叶绿体；左下带根的植株展示多年生特性；底部土壤里用种、属、科三种形状表示分类，并标出生态系统与遗传的单位。植物学各分支沿画面排开。</p>
+      <div class="goals"><div class="goal"><b>生理过程</b><span>photosynthesis / respire / dioxide</span></div>
+        <div class="goal"><b>植物与草本</b><span>vegetation / herb / perennial</span></div>
+        <div class="goal"><b>学科分支</b><span>botany / ecology / horticulture / genetics</span></div>
+        <div class="goal"><b>系统与环境</b><span>ecosystem / eco-friendly / organism</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="植物学基础场景图，含13个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcecf2"/><stop offset="1" stop-color="#f4f9f5"/></linearGradient>
+          <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbf84"/><stop offset="1" stop-color="#5f9666"/></linearGradient>
+          <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8936f"/><stop offset="1" stop-color="#786349"/></linearGradient>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+        </defs>
+        <rect width="1200" height="760" fill="url(#sky)"/>
+
+        <!-- 左上：太阳与气体交换 -->
+        <g transform="translate(150,100)">
+          <circle r="40" fill="#f0cf72"/><g stroke="#e0b34f" stroke-width="2.5"><path d="M0-54v-10M0 54v10M-54 0h-10M54 0h10M-38-38l-7-7M38-38l7-7M38 38l7 7M-38 38l-7 7"/></g>
+        </g>
+        <g font-size="12" fill="#5b7a58"><text x="86" y="178">CO₂</text><text x="196" y="178">O₂</text></g>
+        <g stroke="#8aa888" stroke-width="2" fill="none"><path d="M96 168l30-40M206 168l-30-40"/></g>
+
+        <!-- 中部：放大的叶片与叶肉细胞 -->
+        <g transform="translate(580,300)">
+          <path d="M0-130q140 90 0 250q-140-160 0-250Z" fill="url(#leaf)" stroke="#4f7d59" stroke-width="3"/>
+          <path d="M0-130v250" stroke="#3f6a4a" stroke-width="2.5"/>
+          <g stroke="#3f6a4a" stroke-width="1.5"><path d="M0-70l60 30M0-70l-60 30M0-10l76 30M0-10l-76 30M0 50l60 26M0 50l-60 26"/></g>
+          <g fill="#c7e6a8" opacity=".85"><circle cx="-40" cy="-40" r="9"/><circle cx="46" cy="-20" r="8"/><circle cx="-54" cy="34" r="10"/><circle cx="52" cy="60" r="8"/></g>
+        </g>
+        <!-- 叶绿体放大框 -->
+        <g transform="translate(880,240)">
+          <circle cx="0" cy="0" r="86" fill="#e8f2e2" stroke="#8fbf84" stroke-width="2"/>
+          <g fill="#7fae70"><ellipse cx="-24" cy="0" rx="24" ry="14"/><ellipse cx="24" cy="0" rx="24" ry="14"/></g>
+          <g fill="#4f7d59"><circle cx="-24" cy="0" r="6"/><circle cx="24" cy="0" r="6"/></g>
+          <text x="0" y="118" text-anchor="middle" font-size="12" fill="#5b7a58">chloroplast</text>
+        </g>
+
+        <!-- 左下：植株与根 -->
+        <g transform="translate(300,540)">
+          <path d="M0 0v-120" stroke="#5f8a5a" stroke-width="6"/>
+          <path d="M0-90q-40-30-60-10M0-70q40-30 60-10" fill="none" stroke="#6f9a6d" stroke-width="4"/>
+          <g stroke="#8a7355" stroke-width="3" fill="none"><path d="M0 0q-20 40-50 70M0 0q20 40 50 70M0 0v80M-20 30q-30 10-40 30M20 30q30 10 40 30"/></g>
+          <g fill="#d9c27a"><circle cx="-50" cy="70" r="4"/><circle cx="50" cy="70" r="4"/><circle cx="0" cy="80" r="4"/></g>
+        </g>
+
+        <!-- 底部：土壤与生态 -->
+        <path d="M0 620h1200v140H0Z" fill="url(#soil)"/>
+        <g stroke="#8a7355" stroke-width="1.4" fill="none"><path d="M0 660h1200M0 700h1200M0 740h1200"/></g>
+        <!-- 分类样本 -->
+        <g transform="translate(660,670)">
+          <g fill="#e8f2e2" stroke="#8fbf84" stroke-width="1.5">
+            <circle cx="0" cy="0" r="18"/><rect x="42" y="-16" width="32" height="32"/><path d="M110-18l18 18-18 18-18-18z"/>
+          </g>
+          <g fill="#6f9a6d" font-size="11" text-anchor="middle"><text x="0" y="4">sp</text><text x="58" y="4">gen</text><text x="110" y="4">fam</text></g>
+        </g>
+
+        <!-- 引线与落点 -->
+        <g class="leader">
+          <path d="M60 214L150 140"/><path d="M180 226L120 164"/><path d="M240 214L188 164"/>
+          <path d="M60 300L540 300"/><path d="M180 300L580 240"/><path d="M300 300L300 540"/>
+          <path d="M420 300L620 360"/><path d="M540 380L580 320"/><path d="M660 380L880 300"/>
+          <path d="M880 380L880 300"/><path d="M1000 380L880 300"/>
+          <path d="M660 660L660 670"/><path d="M820 660L712 670"/><path d="M960 660L110 600"/>
+        </g>
+        <g fill="#6c7885">
+          <circle cx="150" cy="140" r="2.5"/><circle cx="120" cy="164" r="2.5"/><circle cx="188" cy="164" r="2.5"/>
+          <circle cx="540" cy="300" r="2.5"/><circle cx="580" cy="240" r="2.5"/><circle cx="300" cy="540" r="2.5"/>
+          <circle cx="620" cy="360" r="2.5"/><circle cx="580" cy="320" r="2.5"/><circle cx="880" cy="300" r="2.5"/>
+          <circle cx="880" cy="300" r="2.5"/><circle cx="880" cy="300" r="2.5"/>
+          <circle cx="660" cy="670" r="2.5"/><circle cx="712" cy="670" r="2.5"/><circle cx="110" cy="600" r="2.5"/>
+        </g>
+
+        <!-- 标签 -->
+        <g class="tag" data-word="photosynthesis" transform="translate(30,184)"><rect width="122" height="30" rx="5"/><text x="10" y="19">photosynthesis</text></g>
+        <g class="tag" data-word="respire" transform="translate(160,226)"><rect width="76" height="30" rx="5"/><text x="10" y="19">respire</text></g>
+        <g class="tag" data-word="dioxide" transform="translate(250,184)"><rect width="76" height="30" rx="5"/><text x="10" y="19">dioxide</text></g>
+        <g class="tag" data-word="vegetation" transform="translate(40,270)"><rect width="98" height="30" rx="5"/><text x="10" y="19">vegetation</text></g>
+        <g class="tag" data-word="herb" transform="translate(160,270)"><rect width="58" height="30" rx="5"/><text x="10" y="19">herb</text></g>
+        <g class="tag" data-word="perennial" transform="translate(280,270)"><rect width="86" height="30" rx="5"/><text x="10" y="19">perennial</text></g>
+        <g class="tag" data-word="botany" transform="translate(400,270)"><rect width="74" height="30" rx="5"/><text x="10" y="19">botany</text></g>
+        <g class="tag" data-word="ecology" transform="translate(520,350)"><rect width="76" height="30" rx="5"/><text x="10" y="19">ecology</text></g>
+        <g class="tag" data-word="ecosystem" transform="translate(640,350)"><rect width="92" height="30" rx="5"/><text x="10" y="19">ecosystem</text></g>
+        <g class="tag" data-word="eco-friendly" transform="translate(860,350)"><rect width="108" height="30" rx="5"/><text x="10" y="19">eco-friendly</text></g>
+        <g class="tag" data-word="horticulture" transform="translate(980,350)"><rect width="108" height="30" rx="5"/><text x="10" y="19">horticulture</text></g>
+        <g class="tag" data-word="organism" transform="translate(630,630)"><rect width="86" height="30" rx="5"/><text x="10" y="19">organism</text></g>
+        <g class="tag" data-word="genetics" transform="translate(790,630)"><rect width="82" height="30" rx="5"/><text x="10" y="19">genetics</text></g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。左上阳光与气体交换对应 photosynthesis、respire、dioxide；叶片与叶绿体对应 vegetation、herb、botany；带根植株对应 perennial；底部分类样本与整体对应 organism、genetics、ecology、ecosystem、eco-friendly、horticulture。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"photosynthesis",ipa:"/ˌfəʊtəʊˈsɪnθəsɪs/",pos:"n.",cn:"光合作用",scene:"左上叶片在阳光下吸收二氧化碳",
+ rel:{s:[],a:["respiration 呼吸作用"],d:["photosynthesise v. 进行光合作用"],r:["sunlight 阳光","chlorophyll 叶绿素","respire 呼吸","oxygen 氧气"],c:["photosynthesis 指光合作用；respiration 指呼吸作用"]},
+ co:[["photosynthesis in plants","植物的光合作用","Photosynthesis in plants needs light."],["the process of photosynthesis","光合作用过程","The process of photosynthesis releases oxygen."],["photosynthesis rate","光合速率","Shade lowers the photosynthesis rate."]],
+ ie:{r:[["Photosynthesis converts light into energy.","光合作用把光转化为能量。"],["Leaves carry out photosynthesis.","叶片进行光合作用。"]],w:[["Photosynthesis supports the food chain.","光合作用支撑食物链。"],["Low light reduces photosynthesis.","光照不足降低光合作用。"]],s:[["Plants do photosynthesis.","植物进行光合作用。"],["It's part of photosynthesis.","这是光合作用的一部分。"]]}},
+{w:"respire",ipa:"/rɪˈspaɪə/",pos:"v.",cn:"呼吸",scene:"叶片与根部的气体交换箭头",
+ rel:{s:["breathe 呼吸"],a:["photosynthesise 光合作用"],d:["respiration n. 呼吸作用"],r:["oxygen 氧气","dioxide 二氧化物","plant 植物","energy 能量"],c:["respire 指生物呼吸；breathe 多用于人或动物"]},
+ co:[["respire oxygen","吸入氧气","Plants respire oxygen at night."],["respire through","通过……呼吸","Worms respire through their skin."],["cells respire","细胞呼吸","Cells respire to release energy."]],
+ ie:{r:[["Plants respire as well as photosynthesise.","植物既呼吸也进行光合作用。"],["All living cells respire.","所有活细胞都呼吸。"]],w:[["The study measures how plants respire.","研究测量植物如何呼吸。"],["Roots respire beneath the soil.","根在土壤下呼吸。"]],s:[["Plants respire too.","植物也会呼吸。"],["It helps them respire.","这帮助它们呼吸。"]]}},
+{w:"dioxide",ipa:"/daɪˈɒksaɪd/",pos:"n.",cn:"二氧化物",scene:"左上标注的二氧化碳气流",
+ rel:{s:[],a:[],d:[],r:["oxygen 氧气","carbon 碳","gas 气体","photosynthesis 光合作用"],c:["dioxide 指二氧化物；oxygen 指氧气"]},
+ co:[["carbon dioxide","二氧化碳","Plants absorb carbon dioxide."],["sulphur dioxide","二氧化硫","Sulphur dioxide causes acid rain."],["dioxide level","二氧化物水平","The dioxide level is rising."]],
+ ie:{r:[["Plants take in carbon dioxide.","植物吸收二氧化碳。"],["Carbon dioxide is a greenhouse gas.","二氧化碳是温室气体。"]],w:[["Emissions of carbon dioxide fell.","二氧化碳排放下降。"],["The plant absorbs dioxide.","植物吸收二氧化碳。"]],s:[["It's carbon dioxide.","这是二氧化碳。"],["We breathe out dioxide.","我们呼出二氧化碳。"]]}},
+{w:"vegetation",ipa:"/ˌvedʒɪˈteɪʃn/",pos:"n.",cn:"植物，草木",scene:"中部大叶片代表的整体植被",
+ rel:{s:["plant life 植物","flora 植物群"],a:[],d:["vegetate v. 生长"],r:["plant 植物","forest 森林","ecosystem 生态系统","green 绿色"],c:["vegetation 指一片地区的植物总称；plant 指单株植物"]},
+ co:[["dense vegetation","茂密植被","Dense vegetation covers the slope."],["natural vegetation","天然植被","Natural vegetation is disappearing."],["vegetation cover","植被覆盖","Vegetation cover reduces erosion."]],
+ ie:{r:[["The island has rich vegetation.","岛上植被丰富。"],["Vegetation protects the soil.","植被保护土壤。"]],w:[["Vegetation loss increases flooding.","植被流失加剧洪水。"],["The survey mapped the vegetation.","调查绘制了植被图。"]],s:[["There's lots of vegetation.","植被很多。"],["I like the vegetation here.","我喜欢这里的植被。"]]}},
+{w:"herb",ipa:"/hɜːb/",pos:"n.",cn:"药草；香草",scene:"叶片旁的草本小植株",
+ rel:{s:[],a:[],d:["herbal adj. 草本的"],r:["plant 植物","medicine 药","spice 香料","leaf 叶子"],c:["herb 指香草或药草； shrub 指灌木"]},
+ co:[["herbal medicine","草药","Herbal medicine is popular."],["a herb garden","香草园","She has a herb garden."],["fresh herbs","新鲜香草","Add fresh herbs to the dish."]],
+ ie:{r:[["The herb has medicinal uses.","这种药草有药用价值。"],["Herbs grow in the garden.","香草长在花园里。"]],w:[["Herbs are used in traditional medicine.","草药用于传统医学。"],["The firm sells dried herbs.","公司出售干草药。"]],s:[["I grow herbs at home.","我在家种香草。"],["It's a herb.","这是香草。"]]}},
+{w:"perennial",ipa:"/pəˈreniəl/",pos:"n. adj.",cn:"多年生植物；长期的，持久的",scene:"左下能多年生长的根系植株",
+ rel:{s:["lasting 持久的"],a:["annual 一年生的"],d:[],r:["plant 植物","root 根","cycle 周期","growth 生长"],c:["perennial 指多年生或长期；annual 指一年生或年度"]},
+ co:[["a perennial plant","多年生植物","This is a perennial plant."],["perennial interest","持久的兴趣","The topic has perennial interest."],["perennial problem","长期问题","It is a perennial problem."]],
+ ie:{r:[["Perennials return each spring.","多年生植物每年春天回来。"],["The plant has a perennial root.","这植物有多年生根。"]],w:[["Perennial crops reduce replanting.","多年生作物减少重种。"],["The issue is perennial.","这个问题长期存在。"]],s:[["It's a perennial.","这是多年生植物。"],["That's a perennial question.","那是个老问题。"]]}},
+{w:"botany",ipa:"/ˈbɒtəni/",pos:"n.",cn:"植物学",scene:"叶片结构标注代表的植物学研究",
+ rel:{s:["plant science 植物学"],a:[],d:["botanical adj. 植物学的","botanist n. 植物学家"],r:["ecology 生态学","genetics 遗传学","plant 植物","science 科学"],c:["botany 研究植物本身；ecology 研究生物与环境关系"]},
+ co:[["study botany","学习植物学","She studies botany."],["botanical garden","植物园","The botanical garden is famous."],["botany department","植物学系","He works in the botany department."]],
+ ie:{r:[["Botany examines how plants work.","植物学研究植物如何运作。"],["He has a degree in botany.","他有植物学学位。"]],w:[["Botany informs crop breeding.","植物学指导作物育种。"],["The museum has a botany collection.","博物馆有植物学藏品。"]],s:[["I study botany.","我学植物学。"],["Botany is interesting.","植物学很有趣。"]]}},
+{w:"ecology",ipa:"/iˈkɒlədʒi/",pos:"n.",cn:"生态学；生态",scene:"植物与土壤环境的关系",
+ rel:{s:[],a:[],d:["ecological adj. 生态的","ecologist n. 生态学家"],r:["ecosystem 生态系统","environment 环境","biology 生物学","habitat 栖息地"],c:["ecology 指生态学；ecosystem 指具体生态系统"]},
+ co:[["marine ecology","海洋生态学","She studies marine ecology."],["ecological balance","生态平衡","Ecological balance is fragile."],["the ecology of","……的生态","The ecology of the reef is rich."]],
+ ie:{r:[["Ecology studies how organisms interact.","生态学研究生物如何相互作用。"],["The ecology here is unique.","这里生态独特。"]],w:[["Ecology guides conservation policy.","生态学指导保护政策。"],["The project studies local ecology.","项目研究当地生态。"]],s:[["I like ecology.","我喜欢生态学。"],["It's good for ecology.","这对生态有好处。"]]}},
+{w:"ecosystem",ipa:"/ˈiːkəʊsɪstəm/",pos:"n.",cn:"生态系统",scene:"植物、土壤与微生物构成的整体",
+ rel:{s:[],a:[],d:[],r:["ecology 生态学","environment 环境","habitat 栖息地","organism 有机体"],c:["ecosystem 指完整的生态整体；ecology 指研究生态的学科"]},
+ co:[["a fragile ecosystem","脆弱的生态系统","The ecosystem is fragile."],["forest ecosystem","森林生态系统","Forest ecosystems store carbon."],["ecosystem services","生态系统服务","Ecosystem services are valuable."]],
+ ie:{r:[["The wetland is a rich ecosystem.","湿地是丰富的生态系统。"],["Each species has a role in the ecosystem.","每个物种在生态系统中都有作用。"]],w:[["The project restores the ecosystem.","项目修复生态系统。"],["Ecosystems provide clean water.","生态系统提供清洁水。"]],s:[["It's a whole ecosystem.","这是个完整生态系统。"],["The ecosystem is changing.","生态系统在变化。"]]}},
+{w:"eco-friendly",ipa:"/ˌiːkəʊˈfrendli/",pos:"adj.",cn:"对生态环境友好的，不妨害生态环境的",scene:"右上叶片里的叶绿体环保示意",
+ rel:{s:["environmentally friendly 环保的"],a:["harmful 有害的"],d:[],r:["ecology 生态学","environment 环境","green 绿色的","sustainable 可持续的"],c:["eco-friendly 指对环境友好；green 泛指环保或绿色"]},
+ co:[["eco-friendly product","环保产品","The shop sells eco-friendly products."],["eco-friendly design","环保设计","The building has an eco-friendly design."],["eco-friendly choice","环保选择","It is an eco-friendly choice."]],
+ ie:{r:[["Eco-friendly farming protects soil.","环保农业保护土壤。"],["The package is eco-friendly.","包装环保。"]],w:[["Eco-friendly materials cost more.","环保材料成本更高。"],["The firm uses eco-friendly methods.","公司使用环保方法。"]],s:[["It's eco-friendly.","这很环保。"],["I buy eco-friendly things.","我买环保产品。"]]}},
+{w:"horticulture",ipa:"/ˈhɔːtɪkʌltʃə/",pos:"n.",cn:"园艺学；园艺",scene:"人工培育的植株与园艺工具",
+ rel:{s:["gardening 园艺"],a:[],d:["horticultural adj. 园艺的"],r:["botany 植物学","cultivate 耕作","garden 花园","plant 植物"],c:["horticulture 指园艺学或园艺；botany 指植物学"]},
+ co:[["horticulture industry","园艺产业","The horticulture industry is large."],["study horticulture","学习园艺","He studies horticulture."],["horticulture centre","园艺中心","The town has a horticulture centre."]],
+ ie:{r:[["Horticulture includes growing flowers.","园艺包括花卉种植。"],["The region is known for horticulture.","该地区以园艺闻名。"]],w:[["Horticulture supports rural jobs.","园艺支撑农村就业。"],["The course covers horticulture.","课程涵盖园艺。"]],s:[["I like horticulture.","我喜欢园艺。"],["It's part of horticulture.","这是园艺的一部分。"]]}},
+{w:"organism",ipa:"/ˈɔːɡənɪzəm/",pos:"n.",cn:"有机体，生物",scene:"底部分类样本里的单个生物单元",
+ rel:{s:["living thing 生物"],a:[],d:["organic adj. 有机体的"],r:["cell 细胞","plant 植物","ecosystem 生态系统","life 生命"],c:["organism 指有生命的个体；cell 指细胞"]},
+ co:[["a living organism","活的有机体","A tree is a living organism."],["single-celled organism","单细胞生物","Bacteria are single-celled organisms."],["organism type","生物类型","Each organism type has a role."]],
+ ie:{r:[["Every organism needs energy.","每个生物都需要能量。"],["The organism lives in soil.","这种生物生活在土壤里。"]],w:[["The study examines the organism.","研究检查该生物。"],["Organisms adapt to their environment.","生物适应环境。"]],s:[["It's a tiny organism.","它是微小生物。"],["We are organisms too.","我们也是生物。"]]}},
+{w:"genetics",ipa:"/dʒəˈnetɪks/",pos:"n.",cn:"遗传学",scene:"底部样本间传递的遗传特征示意",
+ rel:{s:[],a:[],d:["genetic adj. 遗传的","genetically adv. 遗传地"],r:["gene 基因","heredity 遗传","botany 植物学","variation 变异"],c:["genetics 指遗传学；gene 指基因"]},
+ co:[["genetic engineering","基因工程","Genetic engineering changes crops."],["plant genetics","植物遗传学","She studies plant genetics."],["genetic diversity","遗传多样性","Genetic diversity helps survival."]],
+ ie:{r:[["Genetics explains inherited traits.","遗传学解释遗传特征。"],["The field of genetics is growing.","遗传学领域在发展。"]],w:[["Genetics improves crop breeding.","遗传学改良作物育种。"],["The research applies genetics.","研究应用遗传学。"]],s:[["I study genetics.","我学遗传学。"],["It's in our genetics.","这是遗传的。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

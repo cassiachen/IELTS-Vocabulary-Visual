@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 6</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#215f80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f7fafb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#215f80;stroke:#215f80}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 6 · 半球与方位（原书 p.007）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Hemispheres and Directions</div>
+      <h1>半球与方位</h1>
+      <p>左侧是一颗倾斜的地球：地轴穿过南北两极，赤道横贯中部，北极覆着冰盖，南极是南极洲。右侧承接变化动词：三条趋势曲线展示恶化、加剧与改善，下方土地剖面呈现雨水侵蚀、土壤退化与修复。</p>
+      <div class="goals">
+        <div class="goal"><b>地球与方位</b><span>globe / hemisphere / equator / pole / polar / axis</span></div>
+        <div class="goal"><b>极地</b><span>arctic / Antarctic</span></div>
+        <div class="goal"><b>状态变化</b><span>deteriorate / aggravate / degrade / upgrade / erode</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="半球与方位剖面图，含13个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9e8f2"/><stop offset=".6" stop-color="#e9f1f3"/><stop offset="1" stop-color="#f2f1ea"/></linearGradient>
+          <radialGradient id="ocean" cx=".4" cy=".32" r=".8"><stop offset="0" stop-color="#bfe0ee"/><stop offset=".45" stop-color="#6fabc9"/><stop offset="1" stop-color="#2f6d92"/></radialGradient>
+          <linearGradient id="landG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd8a8"/><stop offset="1" stop-color="#93ad7a"/></linearGradient>
+          <linearGradient id="iceG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d5e7ef"/></linearGradient>
+          <linearGradient id="soilG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a7a55"/><stop offset="1" stop-color="#6f5540"/></linearGradient>
+          <linearGradient id="soilBad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#85674c"/><stop offset="1" stop-color="#4f3d2e"/></linearGradient>
+          <linearGradient id="greenG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9cc8a"/><stop offset="1" stop-color="#6f9e64"/></linearGradient>
+          <linearGradient id="redLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8a273"/><stop offset="1" stop-color="#b84028"/></linearGradient>
+          <linearGradient id="greenLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8ab96f"/><stop offset="1" stop-color="#2f8a5e"/></linearGradient>
+          <marker id="arRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#b84028"/></marker>
+          <marker id="arGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2f8a5e"/></marker>
+          <pattern id="grid" width="46" height="40" patternUnits="userSpaceOnUse"><path d="M46 0H0V40" fill="none" stroke="#cdd9e0" stroke-width=".8" opacity=".6"/></pattern>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <rect width="1200" height="760" fill="url(#sky)"/>
+        <g fill="#fff" opacity=".55"><ellipse cx="880" cy="80" rx="54" ry="13"/><ellipse cx="918" cy="72" rx="36" ry="10"/><ellipse cx="640" cy="110" rx="40" ry="10"/></g>
+
+        <g>
+          <circle cx="350" cy="400" r="240" fill="url(#ocean)"/>
+          <circle cx="350" cy="400" r="240" fill="none" stroke="#f2fbfe" stroke-width="2" opacity=".8"/>
+          <g fill="none" stroke="#ffffff" opacity=".25" stroke-width="1.2">
+            <ellipse cx="350" cy="400" rx="240" ry="46"/>
+            <path d="M118 322q232 58 464 0M118 478q232-58 464 0"/>
+            <path d="M350 160q-70 240 0 480M350 160q70 240 0 480"/>
+          </g>
+          <g fill="url(#landG)" stroke="#7f9a63" stroke-width="1">
+            <path d="M172 262q34-28 82-18 26 12 42 40-16 20-46 30-42 10-68-12-14-18-10-40z"/>
+            <path d="M292 402q28-18 50 2 14 30-6 68-20 38-40 26-16-20-10-58z"/>
+            <path d="M356 238q78-38 146 8 28 28-2 58-50 20-108 8-48-10-36-40z"/>
+            <path d="M372 384q38-18 62 10 10 38-14 76-24 28-44 0-14-40-4-86z"/>
+            <path d="M478 486q38-10 56 14-10 28-42 28-24-10-14-42z"/>
+          </g>
+          <g stroke="#6f8b58" stroke-width="1" fill="none" opacity=".5"><path d="M212 268l10 24M258 290l8 20M312 430l8 22M410 270l12 20M452 300l8 18"/></g>
+          <ellipse cx="350" cy="182" rx="72" ry="18" fill="url(#iceG)" opacity=".95"/>
+          <ellipse cx="350" cy="618" rx="64" ry="16" fill="url(#iceG)" opacity=".95"/>
+          <ellipse cx="350" cy="400" rx="240" ry="46" fill="none" stroke="#e6b04a" stroke-width="3"/>
+          <path d="M230 110L470 690" stroke="#5a4638" stroke-width="4" opacity=".9"/>
+          <circle cx="258" cy="178" r="5" fill="#b84028" stroke="#fff" stroke-width="1.5"/>
+          <circle cx="442" cy="622" r="5" fill="#b84028" stroke="#fff" stroke-width="1.5"/>
+          <ellipse cx="350" cy="212" rx="96" ry="22" fill="none" stroke="#9fb9c6" stroke-width="1.2" stroke-dasharray="5 4" opacity=".7"/>
+        </g>
+
+        <g>
+          <rect x="704" y="132" width="472" height="238" fill="#fff" opacity=".5" stroke="#dbe2e8" stroke-width="1"/>
+          <rect x="704" y="132" width="472" height="238" fill="url(#grid)"/>
+          <path d="M718 336h444" stroke="#aeb9c2" stroke-width="1.2"/>
+          <path d="M718 152v184" stroke="#aeb9c2" stroke-width="1.2"/>
+          <path d="M738 188q34 22 56 56t58 76" fill="none" stroke="url(#redLine)" stroke-width="4" stroke-linecap="round" marker-end="url(#arRed)"/>
+          <path d="M888 170q30 30 52 74t60 78" fill="none" stroke="url(#redLine)" stroke-width="4" stroke-linecap="round" marker-end="url(#arRed)"/>
+          <path d="M1036 300q30-30 54-66t62-62" fill="none" stroke="url(#greenLine)" stroke-width="4" stroke-linecap="round" marker-end="url(#arGreen)"/>
+          <g fill="#c95038" opacity=".7"><circle cx="766" cy="214" r="2.6"/><circle cx="794" cy="244" r="2.6"/><circle cx="916" cy="204" r="2.6"/><circle cx="948" cy="244" r="2.6"/></g>
+          <g fill="#2f8a5e" opacity=".7"><circle cx="1066" cy="270" r="2.6"/><circle cx="1096" cy="234" r="2.6"/></g>
+        </g>
+
+        <g>
+          <path d="M704 470q90-40 176-8 60 22 118 4 82-26 178 18v242H704z" fill="url(#soilG)"/>
+          <path d="M704 470q90-40 176-8 60 22 118 4 82-26 178 18" fill="none" stroke="#b79a72" stroke-width="2"/>
+          <path d="M704 470q90-40 176-8 60 22 118 4l-20 34q-70-14-128 6-86 32-146-4z" fill="url(#soilBad)"/>
+          <path d="M1040 486q80-22 136 6v186h-136z" fill="url(#greenG)"/>
+          <path d="M1040 486q80-22 136 6" fill="none" stroke="#8fbc76" stroke-width="2"/>
+          <g stroke="#6b8fa8" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+            <path d="M752 366l-8 28M790 352l-8 28M830 360l-8 28M868 374l-8 26"/>
+          </g>
+          <g fill="#cdbb90" opacity=".9"><circle cx="748" cy="452" r="3"/><circle cx="786" cy="442" r="2.4"/><circle cx="822" cy="456" r="2.6"/><circle cx="860" cy="468" r="2.2"/></g>
+          <g stroke="#4f3d2e" stroke-width="2.4" fill="none" stroke-linecap="round">
+            <path d="M906 492l14 26-8 22 18 24M948 486l-10 24 16 20-6 26"/>
+          </g>
+          <g transform="translate(1100,492)"><path d="M0 0v-30M0-22l-12-10M0-28l12-12" stroke="#5c7f4e" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M-12-32q-14-4-16 6 12 6 16-6M12-34q14-4 16 6-12 6-16-6" fill="#6f9e64"/></g>
+          <g stroke="#8a6b46" stroke-width="1" fill="none" opacity=".6"><path d="M740 560q40-12 80 0M840 596q40-12 80 0M900 640q40-12 80 0"/></g>
+        </g>
+
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M146 128L154 236"/>
+          <path class="leader" d="M170 272L286 300"/>
+          <path class="leader" d="M150 438L212 402"/>
+          <path class="leader" d="M250 88L304 172"/>
+          <path class="leader" d="M432 78L258 178"/>
+          <path class="leader" d="M532 252L410 452"/>
+          <path class="leader" d="M280 706L350 622"/>
+          <path class="leader" d="M540 646L442 622"/>
+          <path class="leader" d="M792 182L788 224"/>
+          <path class="leader" d="M970 182S952 210 952 240"/>
+          <path class="leader" d="M1092 182L1082 252"/>
+          <path class="leader" d="M752 452L766 442"/>
+          <path class="leader" d="M930 630L1000 520"/>
+        </g>
+        <g fill="#8e9aa4">
+          <circle cx="154" cy="236" r="2.5"/><circle cx="286" cy="300" r="2.5"/><circle cx="212" cy="402" r="2.5"/>
+          <circle cx="304" cy="172" r="2.5"/><circle cx="258" cy="178" r="2.5"/><circle cx="410" cy="452" r="2.5"/>
+          <circle cx="350" cy="622" r="2.5"/><circle cx="442" cy="622" r="2.5"/><circle cx="788" cy="224" r="2.5"/>
+          <circle cx="952" cy="240" r="2.5"/>          <circle cx="1082" cy="252" r="2.5"/><circle cx="766" cy="442" r="2.5"/>
+          <circle cx="1000" cy="520" r="2.5"/>
+        </g>
+
+        <g class="tag" data-word="globe" transform="translate(70,104)"><rect width="76" height="30" rx="5"/><text x="10" y="19">globe</text></g>
+        <g class="tag" data-word="hemisphere" transform="translate(60,258)"><rect width="110" height="30" rx="5"/><text x="10" y="19">hemisphere</text></g>
+        <g class="tag" data-word="equator" transform="translate(60,424)"><rect width="90" height="30" rx="5"/><text x="10" y="19">equator</text></g>
+        <g class="tag" data-word="arctic" transform="translate(210,60)"><rect width="82" height="30" rx="5"/><text x="10" y="19">arctic</text></g>
+        <g class="tag" data-word="pole" transform="translate(382,48)"><rect width="62" height="30" rx="5"/><text x="10" y="19">pole</text></g>
+        <g class="tag" data-word="axis" transform="translate(532,226)"><rect width="62" height="30" rx="5"/><text x="10" y="19">axis</text></g>
+        <g class="tag" data-word="Antarctic" transform="translate(230,690)"><rect width="100" height="30" rx="5"/><text x="10" y="19">Antarctic</text></g>
+        <g class="tag" data-word="polar" transform="translate(540,622)"><rect width="70" height="30" rx="5"/><text x="10" y="19">polar</text></g>
+        <g class="tag" data-word="deteriorate" transform="translate(724,152)"><rect width="116" height="30" rx="5"/><text x="10" y="19">deteriorate</text></g>
+        <g class="tag" data-word="aggravate" transform="translate(912,152)"><rect width="100" height="30" rx="5"/><text x="10" y="19">aggravate</text></g>
+        <g class="tag" data-word="upgrade" transform="translate(1050,152)"><rect width="86" height="30" rx="5"/><text x="10" y="19">upgrade</text></g>
+        <g class="tag" data-word="erode" transform="translate(706,428)"><rect width="70" height="30" rx="5"/><text x="10" y="19">erode</text></g>
+        <g class="tag" data-word="degrade" transform="translate(900,630)"><rect width="88" height="30" rx="5"/><text x="10" y="19">degrade</text></g>
+
+        <g font-size="10" fill="#6c7885">
+          <path d="M36 746h34" stroke="#b84028" stroke-width="2"/><text x="78" y="749">状态下降趋势</text>
+          <path d="M214 746h34" stroke="#2f8a5e" stroke-width="2"/><text x="256" y="749">状态改善趋势</text>
+          <text x="1120" y="749">原书 p.007</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。左侧地球标注地轴、两极、赤道与极地，右侧曲线与土地剖面呈现五种状态变化。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"globe",ipa:"/gləʊb/",pos:"n.",cn:"球体；地球仪；[the ~] 地球",scene:"左侧倾斜的蓝色地球整体",
+ rel:{s:["earth 地球（相关）","sphere 球体"],a:[],d:["global adj. 全球的"],r:["hemisphere","equator","earth 地球","world 世界"],c:["globe 强调球形地球或地球仪；earth 常指我们居住的星球"]},
+ co:[["around the globe","世界各地","The product is sold around the globe."],["globe temperature","全球气温","Average globe temperature has risen."],["a globe of the earth","地球仪","There is a globe of the earth in the classroom."]],
+ ie:{r:[["The map shows the whole globe in one view.","地图一屏显示整个地球。"],["Trade now links every part of the globe.","贸易如今连接地球每个角落。"]],w:[["Climate change is a problem affecting the whole globe.","气候变化是波及全球的问题。"],["Companies now operate around the globe.","企业在全球范围运营。"]],s:[["I bought a small globe for my desk.","我买了个小地球仪放桌上。"],["We learned about the globe in geography.","我们在地理课学了地球。"]]}},
+{w:"hemisphere",ipa:"/ˈhemɪsfɪə/",pos:"n.",cn:"半球",scene:"地球赤道以北的北半球区域",
+ rel:{s:[],a:[],d:["hemispheric adj. 半球的"],r:["equator","pole","globe","northern 北方的"],c:["hemisphere 指地球的一半；globe 指整个球体"]},
+ co:[["the northern hemisphere","北半球","Most land lies in the northern hemisphere."],["the southern hemisphere","南半球","Seasons are reversed in the southern hemisphere."],["hemisphere divide","半球分界","The equator marks the hemisphere divide."]],
+ ie:{r:[["The continent lies in the northern hemisphere.","该大陆位于北半球。"],["The study compares both hemispheres.","研究比较了两个半球。"]],w:[["Countries in the southern hemisphere face different seasons.","南半球国家面临不同季节。"],["The hemispheres receive different amounts of sunlight.","两个半球接收的日照量不同。"]],s:[["Which hemisphere do we live in?","我们住在哪个半球？"],["It is summer in the southern hemisphere now.","南半球现在是夏天。"]]}},
+{w:"equator",ipa:"/ɪkˈweɪtə/",pos:"n.",cn:"赤道",scene:"地球中部横贯的金色纬线",
+ rel:{s:[],a:[],d:["equatorial adj. 赤道的"],r:["hemisphere","latitude 纬度","tropics 热带","pole"],c:["equator 是零度纬线；latitude 泛指纬度"]},
+ co:[["on the equator","在赤道上","The town sits on the equator."],["equatorial region","赤道地区","The equatorial region is hot and wet."],["cross the equator","穿越赤道","The ship crossed the equator."]],
+ ie:{r:[["Temperatures stay high near the equator.","赤道附近气温居高不下。"],["The equator divides the globe into two halves.","赤道把地球分成两半。"]],w:[["Countries on the equator face similar climate challenges.","赤道国家面临相似气候挑战。"],["Rainforests cluster around the equator.","雨林集中在赤道一带。"]],s:[["We crossed the equator on the flight.","我们在飞行中穿越了赤道。"],["It is always warm near the equator.","赤道附近总是很热。"]]}},
+{w:"arctic",ipa:"/ˈɑːktɪk/",pos:"adj. n.",cn:"极冷的；[A~] 北极的；[the A~] 北极地区，北极",scene:"地球顶部的白色北极冰盖",
+ rel:{s:["polar 极地的"],a:["tropical 热带的"],d:[],r:["Antarctic","pole","ice 冰","cold 寒冷"],c:["arctic 指北极或极冷；Antarctic 指南极"]},
+ co:[["the Arctic Circle","北极圈","The Arctic Circle lies far north."],["arctic conditions","极寒条件","The team worked in arctic conditions."],["the Arctic region","北极地区","The Arctic region is warming quickly."]],
+ ie:{r:[["The Arctic ice is shrinking each summer.","北极冰盖每年夏天都在缩小。"],["Arctic wildlife faces changing habitats.","北极野生动物面临栖息地变化。"]],w:[["The Arctic needs international protection.","北极需要国际保护。"],["Arctic shipping raises environmental concerns.","北极航运引发环境担忧。"]],s:[["I would love to visit the Arctic.","我很想去北极。"],["It was arctic cold outside.","外面冷得刺骨。"]]}},
+{w:"Antarctic",ipa:"/ænˈtɑːktɪk/",pos:"adj. n.",cn:"南极的；[the ~] 南极地区，南极洲",scene:"地球底部的南极洲与白色冰盖",
+ rel:{s:["polar 极地的"],a:["arctic 北极的"],d:[],r:["arctic","pole","ice 冰","continent 大陆"],c:["Antarctic 指南极；arctic 指北极，两者首字母大小写按原书区分"]},
+ co:[["the Antarctic Circle","南极圈","The Antarctic Circle is near the pole."],["the Antarctic continent","南极大陆","The Antarctic continent is covered in ice."],["Antarctic research","南极研究","Antarctic research stations collect data."]],
+ ie:{r:[["The Antarctic ice sheet holds vast amounts of water.","南极冰盖储存大量水分。"],["Few people live in the Antarctic region.","南极地区少有人居住。"]],w:[["The Antarctic needs strict environmental rules.","南极需要严格环保规定。"],["Research in Antarctic is costly and difficult.","南极研究成本高、难度大。"]],s:[["I saw a documentary about the Antarctic.","我看了一部关于南极的纪录片。"],["Antarctic weather is extreme.","南极天气极端。"]]}},
+{w:"pole",ipa:"/pəʊl/",pos:"n.",cn:"（地）极；截然相反的两极之一",scene:"地轴两端与地球相交的红色极点",
+ rel:{s:[],a:[],d:["polar adj. 极地的"],r:["axis","arctic","Antarctic","north 北"],c:["pole 指地轴的端点；axis 指贯穿两点的轴线"]},
+ co:[["the North Pole","北极","Explorers reached the North Pole."],["the South Pole","南极","The South Pole is on the Antarctic continent."],["pole to pole","从北极到南极","The expedition travelled pole to pole."]],
+ ie:{r:[["The North Pole is covered by sea ice.","北极被海冰覆盖。"],["The axis runs between the two poles.","地轴贯穿两极之间。"]],w:[["Melting ice near the pole affects sea levels.","极点附近融冰影响海平面。"],["Pole regions are sensitive to climate change.","极地地区对气候变化敏感。"]],s:[["We marked the pole on the globe.","我们在地球仪上标出极点。"],["It is very cold at the pole.","极点非常冷。"]]}},
+{w:"polar",ipa:"/ˈpəʊlə/",pos:"adj.",cn:"极地的，近极地的；对立的",scene:"南极点附近的极地区域",
+ rel:{s:["arctic 极地的"],a:["temperate 温带的"],d:["polarity n. 极性"],r:["pole","arctic","Antarctic","climate 气候"],c:["polar 泛指极地或对立；arctic 特指北极"]},
+ co:[["polar regions","极地地区","Polar regions are warming fast."],["polar bear","北极熊","The polar bear lives on the ice."],["polar climate","极地气候","A polar climate means long cold winters."]],
+ ie:{r:[["Polar regions receive little sunlight in winter.","极地冬季日照很少。"],["The species is found in polar waters.","该物种见于极地水域。"]],w:[["Polar ecosystems are fragile and need protection.","极地生态脆弱，需要保护。"],["Polar ice affects global sea levels.","极地冰影响全球海平面。"]],s:[["Polar bears live in the north.","北极熊生活在北方。"],["The weather here is almost polar.","这里天气简直像极地。"]]}},
+{w:"axis",ipa:"/ˈæksɪs/",pos:"n.",cn:"轴，轴线",scene:"贯穿地球南北两极的倾斜地轴",
+ rel:{s:[],a:[],d:["axial adj. 轴的"],r:["pole","equator","rotation 旋转","tilt 倾斜"],c:["axis 是假想的旋转轴线；pole 是轴线与地表的交点"]},
+ co:[["the earth's axis","地轴","The earth's axis is tilted."],["axis of rotation","自转轴","The planet spins on its axis of rotation."],["tilted axis","倾斜的轴","A tilted axis creates the seasons."]],
+ ie:{r:[["The Earth rotates on its axis once a day.","地球每天绕地轴自转一圈。"],["The tilt of the axis causes seasons.","地轴倾斜造成季节变化。"]],w:[["The axis tilt affects how sunlight is distributed.","地轴倾角影响阳光分布。"],["Scientists measure changes in the planet's axis.","科学家测量行星地轴的变化。"]],s:[["The earth spins on an axis.","地球绕轴自转。"],["We drew the axis on the globe.","我们在地球仪上画了地轴。"]]}},
+{w:"deteriorate",ipa:"/dɪˈtɪəriəreɪt/",pos:"v.",cn:"恶化，变坏",scene:"趋势带上第一条向下滑落的曲线",
+ rel:{s:["worsen 恶化","decline 衰退"],a:["improve 改善"],d:["deterioration n. 恶化"],r:["aggravate","degrade","upgrade","condition 状况"],c:["deteriorate 强调状况整体变差；aggravate 强调使已有问题加重"]},
+ co:[["conditions deteriorate","状况恶化","Working conditions deteriorated rapidly."],["health deteriorate","健康恶化","His health deteriorated last year."],["deteriorate over time","随时间恶化","The materials deteriorate over time."]],
+ ie:{r:[["Air quality deteriorated during the dry season.","旱季空气质量恶化。"],["The building's condition has deteriorated.","建筑状况已经恶化。"]],w:[["Poor management can make services deteriorate.","管理不善会让服务变差。"],["Habitats deteriorate when forests are cleared.","森林被砍伐后栖息地会退化。"]],s:[["My eyesight has deteriorated a bit.","我视力有点变差。"],["The weather deteriorated in the afternoon.","下午天气变坏了。"]]}},
+{w:"aggravate",ipa:"/ˈægrəveɪt/",pos:"v.",cn:"加重，加剧，使恶化",scene:"趋势带上第二条更陡的下降曲线",
+ rel:{s:["worsen 使恶化","intensify 加剧"],a:["relieve 缓解"],d:["aggravation n. 加重"],r:["deteriorate","degrade","problem 问题","risk 风险"],c:["aggravate 指让问题更严重；deteriorate 多指自身状况下滑"]},
+ co:[["aggravate the problem","使问题加剧","The delay aggravated the problem."],["aggravate a situation","恶化局势","Rain aggravated the situation."],["be aggravated by","因……加重","The pain was aggravated by movement."]],
+ ie:{r:[["The report warns that noise can aggravate stress.","报告提醒噪音会加重压力。"],["Overcrowding aggravates the spread of disease.","过度拥挤加剧疾病传播。"]],w:[["Policies should not aggravate existing inequality.","政策不应加剧现有的不平等。"],["Poor drainage aggravates urban flooding.","排水不良加剧城市洪水。"]],s:[["That comment only aggravated things.","那句话只会让情况更糟。"],["The heat aggravated my headache.","高温加重了我的头痛。"]]}},
+{w:"degrade",ipa:"/dɪˈgreɪd/",pos:"v.",cn:"降解；降低……的身份；使恶化，使退化",scene:"土地剖面里由绿转褐的退化土壤",
+ rel:{s:["degrade 降解（近义）","deteriorate 退化"],a:["upgrade 改善"],d:["degradation n. 退化；降解"],r:["erode","deteriorate","soil 土壤","environment 环境"],c:["degrade 可用于降解与退化；erode 特指被水风等侵蚀"]},
+ co:[["soil degrades","土壤退化","Soil degrades after years of overuse."],["degrade the environment","破坏环境","Waste can degrade the environment."],["biodegradable material","可降解材料","The packaging uses biodegradable material."]],
+ ie:{r:[["Plastic does not degrade quickly in the ocean.","塑料在海里降解很慢。"],["Overfarming degrades the soil.","过度耕作使土壤退化。"]],w:[["Governments should stop policies that degrade ecosystems.","政府应停止破坏生态系统的政策。"],["Land can degrade when trees are removed.","树木被砍后土地会退化。"]],s:[["The path degraded after heavy rain.","大雨后小路变糟了。"],["Some plastics degrade very slowly.","有些塑料降解很慢。"]]}},
+{w:"upgrade",ipa:"/ʌpˈgreɪd/",pos:"v.",cn:"使升级；提高，改善",scene:"趋势带上第三条向上攀升的绿色曲线",
+ rel:{s:["improve 改善","enhance 提升"],a:["downgrade 降级","degrade 退化"],d:["upgrade n. 升级"],r:["deteriorate","degrade","improve","system 系统"],c:["upgrade 强调等级或质量提升；improve 泛指变好"]},
+ co:[["upgrade a system","升级系统","The company upgraded its system."],["upgrade facilities","改善设施","The school upgraded its facilities."],["upgrade to a better version","升级到更好版本","Users can upgrade to a better version."]],
+ ie:{r:[["The report suggests upgrading the rail network.","报告建议升级铁路网。"],["Upgraded sensors collect more accurate data.","升级后的传感器采集更精确的数据。"]],w:[["Cities should upgrade public transport to cut pollution.","城市应升级公共交通以减少污染。"],["Upgrading skills helps workers find better jobs.","提升技能有助工人找到更好的工作。"]],s:[["I upgraded my phone last month.","我上月升级了手机。"],["The hotel room was upgraded for free.","酒店房间免费升级了。"]]}},
+{w:"erode",ipa:"/ɪˈrəʊd/",pos:"v.",cn:"侵蚀，腐蚀",scene:"土地剖面里雨滴冲刷带走的坡面泥土",
+ rel:{s:["corrode 腐蚀","wear away 磨损"],a:["build up 累积"],d:["erosion n. 侵蚀"],r:["degrade","soil 土壤","water 水","coast 海岸"],c:["erode 指被水风等逐渐侵蚀；corrode 多指化学腐蚀"]},
+ co:[["soil erosion","水土流失","Rain causes soil erosion."],["be eroded by water","被水侵蚀","The cliff was eroded by water."],["erode confidence","削弱信心","Delays eroded public confidence."]],
+ ie:{r:[["Waves erode the coastline each year.","海浪每年侵蚀海岸线。"],["Rainwater erodes loose soil on slopes.","雨水侵蚀坡上的松土。"]],w:[["Planting trees can stop soil from being eroded.","植树能防止土壤被侵蚀。"],["Coastal erosion threatens homes.","海岸侵蚀威胁住宅。"]],s:[["The sea has eroded the beach.","海水侵蚀了海滩。"],["Time eroded the old painting.","时间侵蚀了那幅旧画。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

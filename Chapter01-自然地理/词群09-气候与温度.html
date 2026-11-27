@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 9</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 9 · 气候与温度（原书 p.010）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Climate and Temperature</div>
+      <h1>气候与温度</h1>
+      <p>画面是一条横向气候剖面，从左侧寒带雪原走到右侧热带地热，用温度与干湿两条线索串起本组词。天空里的气象站、温度刻度带与太阳对应气象学和由冷到暖的气温梯度；地面依次铺开雪原与霜、干旱沙漠、温带房屋、湿热雨林与地热热气。湿度用云下的水汽、落雨浸润的地面和热带浓云分别标出 moist、damp 与 humid，房屋剖面的暖气片对应 heating，地下升腾的热气对应 thermal。</p>
+      <div class="goals">
+        <div class="goal"><b>气象与温度</b><span>meteorology / mild / moderate / warm</span></div>
+        <div class="goal"><b>热量与供暖</b><span>heating / thermal</span></div>
+        <div class="goal"><b>干湿对照</b><span>arid / moist / damp / humid</span></div>
+        <div class="goal"><b>热带与寒带</b><span>tropics / snowy / frost</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="气候与温度横向剖面图，含13个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dbe5f0"/><stop offset=".52" stop-color="#edf0f1"/><stop offset="1" stop-color="#f8ecD6"/></linearGradient>
+          <linearGradient id="thermoBar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fc9e2"/><stop offset=".5" stop-color="#e7e3b0"/><stop offset="1" stop-color="#e9a978"/></linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a4"/><stop offset="1" stop-color="#f0bd57"/></radialGradient>
+          <linearGradient id="snowField" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f8fb"/><stop offset="1" stop-color="#cddbe6"/></linearGradient>
+          <linearGradient id="desert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efdcaa"/><stop offset="1" stop-color="#d3b476"/></linearGradient>
+          <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd9a8"/><stop offset="1" stop-color="#9fb582"/></linearGradient>
+          <linearGradient id="jungle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbf7c"/><stop offset="1" stop-color="#5c8a58"/></linearGradient>
+          <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a98b64"/><stop offset="1" stop-color="#74593f"/></linearGradient>
+          <linearGradient id="hotRock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98a63"/><stop offset="1" stop-color="#7d5842"/></linearGradient>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <!-- 天空：冷到暖 -->
+        <rect width="1200" height="760" fill="url(#sky)"/>
+
+        <!-- 右上：太阳与暖光 -->
+        <g transform="translate(1000,128)">
+          <circle r="40" fill="url(#sun)" opacity=".95" filter="url(#soft)"/>
+          <circle r="27" fill="url(#sun)"/>
+          <g stroke="#e8b246" stroke-width="3.4" stroke-linecap="round"><path d="M0-36v-9M0 36v9M-36 0h-9M36 0h9M-25-25l-6-6M25-25l6-6M-25 25l-6 6M25 25l6 6"/></g>
+        </g>
+
+        <!-- 左上：气象站（百叶箱 + 风向标） -->
+        <g transform="translate(140,150)">
+          <rect x="-30" y="-6" width="60" height="46" rx="3" fill="#fbfcfd" stroke="#9aa7b1" stroke-width="1.5"/>
+          <g stroke="#b7c2ca" stroke-width="2"><path d="M-24 2h48M-24 10h48M-24 18h48M-24 26h48"/></g>
+          <rect x="-34" y="-12" width="68" height="7" rx="2" fill="#c7d0d7"/>
+          <path d="M-8-14v-58" stroke="#8e9aa4" stroke-width="3"/>
+          <g transform="translate(-8,-72)" stroke="#8e9aa4" stroke-width="2.5" fill="none"><path d="M-26 0h52M0-9l16 9-16 9z"/><path d="M-26-8v16"/></g>
+          <circle cx="-8" cy="-72" r="2.5" fill="#8e9aa4"/>
+        </g>
+
+        <!-- 中部云层：水汽、湿热云、降雨 -->
+        <g transform="translate(620,150)">
+          <g fill="#fff" opacity=".93"><ellipse cx="0" cy="0" rx="48" ry="15"/><ellipse cx="-20" cy="-9" rx="26" ry="14"/><ellipse cx="16" cy="-11" rx="30" ry="15"/></g>
+          <g fill="none" stroke="#a9c8d8" stroke-width="2" opacity=".8"><path d="M-22 16q-7 12 0 22M4 16q-7 12 0 22M26 16q-7 12 0 22"/></g>
+        </g>
+        <g transform="translate(792,148)">
+          <g fill="#f3f6f2" opacity=".95"><ellipse cx="0" cy="0" rx="52" ry="17"/><ellipse cx="-24" cy="-10" rx="28" ry="16"/><ellipse cx="20" cy="-12" rx="32" ry="17"/></g>
+          <g fill="#fff" opacity=".7"><ellipse cx="-8" cy="-16" rx="22" ry="10"/></g>
+          <g stroke="#8fb6a6" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M-24 18l-4 14M0 18l-4 14M24 18l-4 14"/></g>
+        </g>
+
+        <!-- 温度刻度带：cold → mild → warm -->
+        <g>
+          <rect x="300" y="182" width="520" height="30" rx="15" fill="url(#thermoBar)" stroke="#dbe2e8"/>
+          <g stroke="#fff" stroke-width="1.5" opacity=".85"><path d="M380 188v18M460 188v18M540 188v18M620 188v18M700 188v18M780 188v18"/></g>
+          <g font-size="11" fill="#4b5a64"><text x="300" y="228">cold</text><text x="544" y="228">mild</text><text x="788" y="228">warm</text></g>
+        </g>
+
+        <!-- 地面分区基础 -->
+        <!-- 寒带雪原 -->
+        <path d="M0 330h270v430H0z" fill="url(#snowField)"/>
+        <path d="M40 360l70-90 60 90z" fill="#eef4f9" stroke="#c6d6e2" stroke-width="1.5"/>
+        <path d="M92 296l18-24 18 24-10-5-8 8-8-8z" fill="#fff"/>
+        <path d="M0 330h270" stroke="#fff" stroke-width="3"/>
+        <g stroke="#bcd0dd" stroke-width="1.2" fill="none" opacity=".8"><path d="M20 400q40-12 80 0t80 0"/><path d="M20 440q40-12 80 0t80 0"/></g>
+        <!-- 霜晶 -->
+        <g transform="translate(150,508)" stroke="#a9c6da" stroke-width="1.6" fill="none" opacity=".95"><path d="M0-16v32M-16 0h32M-11-11l22 22M-11 11l22-22"/><path d="M0-16l-4 5M0-16l4 5M16 0l-5-4M16 0l-5 4"/></g>
+        <g stroke="#bcd0dd" stroke-width="1" fill="none" opacity=".7"><path d="M110 520l6-6M196 528l6-6M170 500l5-5"/></g>
+
+        <!-- 干旱沙漠 -->
+        <path d="M270 330h240v430H270z" fill="url(#desert)"/>
+        <path d="M270 372q60-30 120-6 60 24 120-10v38q-60 34-120 10-60-24-120 6z" fill="#e7cd94" opacity=".9"/>
+        <g stroke="#c4a364" stroke-width="1.2" fill="none" opacity=".7"><path d="M300 430q40-10 80 0t80 0M300 462q40-10 80 0t80 0M300 494q40-10 80 0t80 0"/></g>
+        <path d="M270 330h240" stroke="#f6e7c2" stroke-width="3"/>
+
+        <!-- 温带草地 -->
+        <path d="M510 330h280v430H510z" fill="url(#grass)"/>
+        <path d="M510 330h280" stroke="#e4efc6" stroke-width="3"/>
+        <g stroke="#7f9a63" stroke-width="1.6" fill="none" opacity=".8"><path d="M540 348l4-12M560 348l4-12M580 348l4-12M700 348l4-12M720 348l4-12M740 348l4-12M760 348l4-12"/></g>
+
+        <!-- 房屋剖面 + 暖气片 -->
+        <g transform="translate(628,410)">
+          <path d="M-58 0v-64h116v64" fill="#f5f1e6" stroke="#b7ab90" stroke-width="2"/>
+          <path d="M-68-64L0-104 68-64z" fill="#a9805f" stroke="#8a6949" stroke-width="2"/>
+          <rect x="-30" y="-54" width="26" height="24" fill="#cfe0e8" stroke="#9fb6c2" stroke-width="1.5"/>
+          <rect x="8" y="-54" width="26" height="24" fill="#cfe0e8" stroke="#9fb6c2" stroke-width="1.5"/>
+          <!-- 暖气片 -->
+          <g transform="translate(0,-24)">
+            <rect x="-26" y="-6" width="52" height="34" rx="3" fill="#e8e2d4" stroke="#9b9a8c" stroke-width="1.5"/>
+            <g stroke="#9b9a8c" stroke-width="2"><path d="M-14-6v34M-2-6v34M10-6v34M22-6v34" opacity=".7"/></g>
+            <g stroke="#d98c55" stroke-width="2" stroke-linecap="round" opacity=".85"><path d="M-18-14q-5-8 0-16M0-14q-5-8 0-16M18-14q-5-8 0-16"/></g>
+          </g>
+        </g>
+
+        <!-- 湿热雨林 -->
+        <path d="M790 330h410v430H790z" fill="url(#jungle)"/>
+        <path d="M790 330h410" stroke="#cfe0ad" stroke-width="3"/>
+        <!-- 棕榈树 -->
+        <g transform="translate(930,300)">
+          <path d="M0 70q-8-40 8-72" fill="none" stroke="#8a6b45" stroke-width="7" stroke-linecap="round"/>
+          <g fill="#3f7a52">
+            <path d="M8-2q-40-22-58 4 34-10 58-4z"/><path d="M8-2q40-22 58 4-34-10-58-4z"/>
+            <path d="M8-2q-30-38-52-26 30 6 52 26z"/><path d="M8-2q30-38 52-26-30 6-52 26z"/>
+            <path d="M8-2q-6-42 4-50 6 22-4 50z"/>
+          </g>
+        </g>
+        <g transform="translate(1110,320)">
+          <path d="M0 50q6-34-6-60" fill="none" stroke="#8a6b45" stroke-width="6" stroke-linecap="round"/>
+          <g fill="#4a8559"><path d="M-6-10q-34-18-50 4 30-8 50-4z"/><path d="M-6-10q34-18 50 4-30-8-50-4z"/><path d="M-6-10q-4-34 6-42 4 18-6 42z"/></g>
+        </g>
+        <g stroke="#356b46" stroke-width="2" fill="none" opacity=".7"><path d="M820 380q10-20 22 0M840 384q10-20 22 0M1000 400q10-20 22 0M1060 400q10-20 22 0"/></g>
+
+        <!-- 落雨浸润的湿地（damp） -->
+        <g transform="translate(720,300)">
+          <g stroke="#7fa9c4" stroke-width="2.2" stroke-linecap="round" opacity=".85"><path d="M-12 14l-4 16M6 14l-4 16M24 14l-4 16"/></g>
+        </g>
+        <ellipse cx="720" cy="470" rx="70" ry="14" fill="#6f8a6a" opacity=".55"/>
+        <g stroke="#57715a" stroke-width="1.4" fill="none" opacity=".7"><path d="M676 470q12-8 24 0t24 0t24 0"/></g>
+
+        <!-- 地热热气（thermal） -->
+        <path d="M1000 470q50-36 130-24 50 8 70-6v320h-200z" fill="url(#hotRock)" opacity=".9"/>
+        <ellipse cx="1080" cy="472" rx="46" ry="12" fill="#bcd9dc" stroke="#8db4b8" stroke-width="1.5"/>
+        <g fill="none" stroke="#eef6f4" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M1062 464q-12-18 0-36 12-18 0-34"/><path d="M1084 462q-12-18 0-36 12-18 0-34"/><path d="M1104 466q-12-18 0-36 12-18 0-34"/></g>
+
+        <!-- 地下土层 -->
+        <path d="M0 760V520h1200v240z" fill="url(#soil)" opacity=".55"/>
+
+        <!-- 引线 -->
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M140 76L140 112"/>
+          <path class="leader" d="M620 74L620 132"/>
+          <path class="leader" d="M792 74L792 128"/>
+          <path class="leader" d="M1060 88L1018 106"/>
+          <path class="leader" d="M458 270L536 208"/>
+          <path class="leader" d="M602 270L660 208"/>
+          <path class="leader" d="M96 302L110 348"/>
+          <path class="leader" d="M204 458L166 496"/>
+          <path class="leader" d="M327 270L384 356"/>
+          <path class="leader" d="M538 330L620 400"/>
+          <path class="leader" d="M918 288L934 320"/>
+          <path class="leader" d="M772 590L730 484"/>
+          <path class="leader" d="M1064 588L1080 484"/>
+        </g>
+        <g fill="#8e9aa4">
+          <circle cx="140" cy="112" r="2.5"/><circle cx="620" cy="132" r="2.5"/>
+          <circle cx="792" cy="128" r="2.5"/><circle cx="1018" cy="106" r="2.5"/>
+          <circle cx="536" cy="208" r="2.5"/><circle cx="660" cy="208" r="2.5"/>
+          <circle cx="110" cy="348" r="2.5"/><circle cx="166" cy="496" r="2.5"/>
+          <circle cx="384" cy="356" r="2.5"/><circle cx="620" cy="400" r="2.5"/>
+          <circle cx="934" cy="320" r="2.5"/><circle cx="730" cy="484" r="2.5"/>
+          <circle cx="1080" cy="484" r="2.5"/>
+        </g>
+
+        <!-- 标签 -->
+        <g class="tag" data-word="meteorology" transform="translate(40,44)"><rect width="104" height="30" rx="5"/><text x="10" y="19">meteorology</text></g>
+        <g class="tag" data-word="moist" transform="translate(566,52)"><rect width="64" height="30" rx="5"/><text x="10" y="19">moist</text></g>
+        <g class="tag" data-word="humid" transform="translate(696,52)"><rect width="66" height="30" rx="5"/><text x="10" y="19">humid</text></g>
+        <g class="tag" data-word="warm" transform="translate(1060,58)"><rect width="58" height="30" rx="5"/><text x="10" y="19">warm</text></g>
+        <g class="tag" data-word="mild" transform="translate(430,240)"><rect width="56" height="30" rx="5"/><text x="10" y="19">mild</text></g>
+        <g class="tag" data-word="moderate" transform="translate(560,240)"><rect width="84" height="30" rx="5"/><text x="10" y="19">moderate</text></g>
+        <g class="tag" data-word="snowy" transform="translate(40,276)"><rect width="66" height="30" rx="5"/><text x="10" y="19">snowy</text></g>
+        <g class="tag" data-word="arid" transform="translate(300,240)"><rect width="54" height="30" rx="5"/><text x="10" y="19">arid</text></g>
+        <g class="tag" data-word="heating" transform="translate(500,300)"><rect width="76" height="30" rx="5"/><text x="10" y="19">heating</text></g>
+        <g class="tag" data-word="tropics" transform="translate(888,262)"><rect width="74" height="30" rx="5"/><text x="10" y="19">tropics</text></g>
+        <g class="tag" data-word="frost" transform="translate(168,470)"><rect width="60" height="30" rx="5"/><text x="10" y="19">frost</text></g>
+        <g class="tag" data-word="damp" transform="translate(744,592)"><rect width="58" height="30" rx="5"/><text x="10" y="19">damp</text></g>
+        <g class="tag" data-word="thermal" transform="translate(1040,592)"><rect width="76" height="30" rx="5"/><text x="10" y="19">thermal</text></g>
+
+        <g font-size="10">
+          <rect x="40" y="738" width="388" height="16" rx="3" fill="#fff" opacity=".7"/>
+          <rect x="1090" y="738" width="70" height="16" rx="3" fill="#fff" opacity=".7"/>
+          <text x="46" y="750" fill="#5b6873">温度带自 cold 到 warm，干湿与供暖按原书释义分区标注</text>
+          <text x="1100" y="750" fill="#5b6873">原书 p.010</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。天空用气象站、温度刻度带与太阳表示气象与暖度，地面自左向右铺开雪原、霜、沙漠、温带房屋、湿热雨林与地热热气；云下水汽、落雨湿地与热带浓云分别对应 moist、damp 与 humid。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"meteorology",ipa:"/ˌmiːtiəˈrɒlədʒi/",pos:"n.",cn:"气象学",scene:"天空左上方标出的气象观测站",
+ rel:{s:[],a:[],d:["meteorological adj. 气象的","meteorologist n. 气象学家"],r:["weather 天气","climate 气候","forecast 预报","atmosphere 大气"],c:["meteorology 指气象学；weather 指具体天气"]},
+ co:[["study meteorology","研究气象学","He decided to study meteorology at university."],["meteorology department","气象系","The meteorology department issued a warning."],["modern meteorology","现代气象学","Modern meteorology relies on satellites."]],
+ ie:{r:[["Meteorology uses data from satellites and radar.","气象学利用卫星和雷达的数据。"],["The course covers basic meteorology.","课程涵盖基础气象学。"]],w:[["Advances in meteorology have improved forecasts.","气象学的进步改进了预报。"],["Meteorology plays a role in disaster planning.","气象学在灾害规划中发挥作用。"]],s:[["I find meteorology fascinating.","我觉得气象学很吸引人。"],["We learned a bit of meteorology in class.","我们在课上学了点气象学。"]]}},
+{w:"mild",ipa:"/maɪld/",pos:"adj.",cn:"温和的；不严重的",scene:"温度带上偏凉的温和区间",
+ rel:{s:["gentle 温和的","temperate 温和的"],a:["severe 严重的","harsh 严酷的"],d:["mildly adv. 温和地"],r:["moderate","warm","climate 气候","winter 冬天"],c:["mild 指气候温和或程度轻；warm 指温度较高"]},
+ co:[["a mild climate","温和的气候","The island has a mild climate."],["a mild winter","暖和的冬天","We had a mild winter this year."],["mild symptoms","轻微症状","The patient showed only mild symptoms."]],
+ ie:{r:[["The coast enjoys a mild climate all year.","海岸全年气候温和。"],["The illness usually causes mild symptoms.","这种病通常引起轻微症状。"]],w:[["A mild climate attracts retirees.","温和的气候吸引退休人群。"],["The policy had a mild effect on prices.","政策对价格影响轻微。"]],s:[["The weather is mild today.","今天天气温和。"],["It was a mild winter here.","这里冬天暖和。"]]}},
+{w:"heating",ipa:"/ˈhiːtɪŋ/",pos:"n.",cn:"供暖；暖气装置",scene:"温带房屋剖面的暖气片",
+ rel:{s:[],a:[],d:["heat n./v. 热；加热","heater n. 加热器"],r:["warm","thermal","temperature 温度","insulation 保温"],c:["heating 指供暖系统；warm 是形容词，指暖的"]},
+ co:[["central heating","集中供暖","The house has central heating."],["heating bill","暖气费","Heating bills rise in winter."],["heating system","供暖系统","The heating system needs repair."]],
+ ie:{r:[["Central heating keeps the house warm.","集中供暖让房子保持温暖。"],["The flat includes heating in the rent.","公寓租金含供暖。"]],w:[["Better insulation reduces heating costs.","更好的保温降低供暖成本。"],["Heating accounts for much of household energy use.","供暖占家庭能耗很大一部分。"]],s:[["Is the heating on?","暖气开了吗？"],["The heating is quite weak here.","这里暖气挺弱。"]]}},
+{w:"moderate",ipa:"/ˈmɒdərət/",pos:"adj. v.",cn:"适度的；温和的；中等的；（使）缓和",scene:"温度刻度带正中的适中区间",
+ rel:{s:["temperate 适度的","reasonable 合理的"],a:["extreme 极端的","excessive 过度的"],d:["moderately adv. 适度地","moderation n. 适度"],r:["mild","warm","temperature 温度","amount 数量"],c:["moderate 强调程度适中；mild 强调温和"]},
+ co:[["a moderate temperature","适中的温度","The city has a moderate temperature."],["moderate exercise","适度的运动","Moderate exercise is good for health."],["moderate growth","温和的增长","The economy saw moderate growth."]],
+ ie:{r:[["The region has a moderate climate.","该地区气候温和。"],["Patients are advised to take moderate exercise.","建议病人适度运动。"]],w:[["The plan achieved moderate success.","计划取得中等程度的成功。"],["Moderate spending helps control debt.","适度支出有助控制债务。"]],s:[["I do moderate exercise every day.","我每天适度运动。"],["The price seems moderate to me.","我觉得价格适中。"]]}},
+{w:"warm",ipa:"/wɔːm/",pos:"adj. v.",cn:"温暖的；（使）变暖",scene:"天空右上方照射大地的太阳",
+ rel:{s:["hot 热的","mild 温和的"],a:["cold 冷的","cool 凉的"],d:["warmth n. 温暖","warmly adv. 温暖地"],r:["heating","thermal","temperature 温度","sun 太阳"],c:["warm 指温暖；hot 指炎热，程度更强"]},
+ co:[["warm weather","温暖的天气","We had warm weather all week."],["warm up","变暖；热身","The room warmed up quickly."],["a warm climate","温暖的气候","The south has a warm climate."]],
+ ie:{r:[["Warm air rises and creates clouds.","暖空气上升形成云。"],["The region is known for its warm springs.","该地区以温泉闻名。"]],w:[["Warmer temperatures shorten the heating season.","温度升高缩短供暖季。"],["A warm welcome helps build trust.","热情欢迎有助于建立信任。"]],s:[["It's getting warm outside.","外面变暖和了。"],["This coat keeps me warm.","这件外套让我很暖和。"]]}},
+{w:"thermal",ipa:"/ˈθɜːməl/",pos:"adj.",cn:"热量的",scene:"热带区地下升腾的地热热气",
+ rel:{s:["heated 加热的"],a:[],d:["thermometer n. 温度计","thermostat n. 恒温器"],r:["heating","warm","temperature 温度","energy 能量"],c:["thermal 指热量的、热力的；warm 指温暖的感受"]},
+ co:[["thermal energy","热能","Thermal energy can be stored."],["thermal spring","温泉","The area has natural thermal springs."],["thermal power","火力发电","Thermal power stations burn fuel."]],
+ ie:{r:[["Thermal springs are common near volcanoes.","火山附近常见温泉。"],["The building uses thermal insulation.","建筑使用隔热材料。"]],w:[["Thermal power still supplies much electricity.","火力发电仍供应大量电力。"],["Thermal imaging helps detect heat loss.","热成像有助检测热量流失。"]],s:[["We bathed in a thermal spring.","我们在温泉里泡澡。"],["The water is thermal here.","这里的水是热的。"]]}},
+{w:"tropics",ipa:"/ˈtrɒpɪks/",pos:"n.",cn:"热带地区",scene:"右侧生长棕榈的湿热地带",
+ rel:{s:[],a:[],d:["tropical adj. 热带的"],r:["humid","warm","equator 赤道","rainforest 雨林"],c:["tropics 指热带地区；tropical 是其形容词"]},
+ co:[["the tropics","热带地区","Crops grow well in the tropics."],["tropical rainforest","热带雨林","The tropical rainforest is rich in species."],["tropical climate","热带气候","The island has a tropical climate."]],
+ ie:{r:[["The tropics receive strong sunlight year-round.","热带地区全年日照强烈。"],["Many species live only in the tropics.","许多物种只生活在热带。"]],w:[["Deforestation in the tropics is a major concern.","热带毁林是重大议题。"],["Tourism in the tropics depends on good weather.","热带旅游依赖好天气。"]],s:[["I'd love to visit the tropics.","我很想去热带地区。"],["It rains a lot in the tropics.","热带降雨很多。"]]}},
+{w:"arid",ipa:"/ˈærɪd/",pos:"adj.",cn:"干燥的，干旱的；枯燥的",scene:"中段偏左的干旱沙漠",
+ rel:{s:["dry 干燥的","parched 干渴的"],a:["humid 湿热的","moist 潮湿的"],d:["aridity n. 干旱"],r:["desert 沙漠","drought 干旱","moist","humid"],c:["arid 指气候干旱或内容枯燥；dry 泛指干燥"]},
+ co:[["an arid climate","干旱的气候","The region has an arid climate."],["arid land","干旱土地","Little grows on arid land."],["an arid region","干旱地区","The arid region relies on irrigation."]],
+ ie:{r:[["The arid landscape supports little plant life.","干旱地貌几乎养不活植物。"],["Arid conditions force farmers to irrigate.","干旱条件迫使农民灌溉。"]],w:[["Arid regions face water shortages.","干旱地区面临缺水。"],["The report was long and arid.","报告冗长又枯燥。"]],s:[["The climate here is very arid.","这里气候很干燥。"],["It's arid most of the year.","一年里大部分时间都很干。"]]}},
+{w:"moist",ipa:"/mɔɪst/",pos:"adj.",cn:"潮湿的，湿润的",scene:"中部云层下方漂浮的水汽",
+ rel:{s:["damp 潮湿的","wet 湿的"],a:["dry 干燥的","arid 干旱的"],d:["moisture n. 水分","moisturise v. 使湿润"],r:["damp","humid","cloud 云","air 空气"],c:["moist 指令人舒服的微湿；damp 指湿重、略显阴冷"]},
+ co:[["moist air","湿润的空气","Moist air rises from the sea."],["moist soil","湿润的土壤","Seeds grow well in moist soil."],["keep it moist","保持湿润","Keep the soil moist."]],
+ ie:{r:[["Moist air from the ocean brings rain.","来自海洋的湿润空气带来降雨。"],["The cave walls are cool and moist.","洞穴墙壁凉爽潮湿。"]],w:[["Moist soil helps crops survive drought.","湿润土壤帮助作物度过干旱。"],["Keep the sample moist during transport.","运输中保持样本湿润。"]],s:[["The air feels moist today.","今天空气有点潮。"],["The cake is nice and moist.","蛋糕湿润可口。"]]}},
+{w:"damp",ipa:"/dæmp/",pos:"adj.",cn:"潮湿的，湿气重的",scene:"云雨落下浸润的地面",
+ rel:{s:["moist 潮湿的","wet 湿的"],a:["dry 干燥的"],d:["dampness n. 潮湿"],r:["moist","humid","rain 雨","ground 地面"],c:["damp 指湿重阴冷；moist 指微湿宜人"]},
+ co:[["damp ground","潮湿的地面","The damp ground was slippery."],["a damp cloth","湿布","Wipe it with a damp cloth."],["damp air","潮湿的空气","The basement has damp air."]],
+ ie:{r:[["The old house felt cold and damp.","老房子又冷又潮。"],["Damp conditions encourage mould.","潮湿环境容易滋生霉菌。"]],w:[["Damp walls need proper ventilation.","潮湿的墙壁需要通风。"],["The goods were damaged by damp packaging.","货物因包装受潮受损。"]],s:[["The ground is damp after the rain.","雨后地面很湿。"],["My socks are damp.","我的袜子湿了。"]]}},
+{w:"humid",ipa:"/ˈhjuːmɪd/",pos:"adj.",cn:"潮湿的，湿热的",scene:"热带上方浓重的湿热云团",
+ rel:{s:["moist 潮湿的","damp 潮湿的"],a:["dry 干燥的","arid 干旱的"],d:["humidity n. 湿度"],r:["tropics","moist","damp","heat 热"],c:["humid 强调湿热；moist 只表示湿润，不含热意"]},
+ co:[["a humid climate","湿热的气候","The city has a humid climate."],["hot and humid","又热又湿","Summer here is hot and humid."],["humid air","湿热空气","Humid air feels heavy."]],
+ ie:{r:[["The tropics are hot and humid.","热带又热又湿。"],["Humid conditions suit rice farming.","湿热条件适合种水稻。"]],w:[["Humid summers strain the power grid.","湿热夏季给电网带来压力。"],["High humidity makes work uncomfortable.","高湿度让工作不舒服。"]],s:[["It's really humid today.","今天真闷热。"],["The air is humid near the coast.","海边空气湿热。"]]}},
+{w:"snowy",ipa:"/ˈsnəʊi/",pos:"adj.",cn:"下雪多的；被雪覆盖的",scene:"左侧被积雪覆盖的山峰",
+ rel:{s:[],a:[],d:["snow n./v. 雪；下雪"],r:["frost","cold 寒冷","mountain 山","winter 冬天"],c:["snowy 指多雪或被雪覆盖；frost 指霜"]},
+ co:[["a snowy mountain","雪山","We climbed a snowy mountain."],["snowy weather","下雪天气","Snowy weather closed the roads."],["a snowy day","下雪天","It was a snowy day."]],
+ ie:{r:[["The snowy peak attracted climbers.","雪山吸引登山者。"],["Snowy winters are common in the north.","北方冬天多雪。"]],w:[["Snowy roads disrupt transport.","积雪道路扰乱交通。"],["The region relies on snowy tourism.","该地区依赖雪上旅游。"]],s:[["It was a snowy morning.","那是个下雪的早晨。"],["The mountain looks snowy.","山看起来覆着雪。"]]}},
+{w:"frost",ipa:"/frɒst/",pos:"n.",cn:"霜；霜冻；严寒",scene:"寒带地面凝结的白色霜晶",
+ rel:{s:[],a:[],d:["frosty adj. 结霜的"],r:["snowy","cold 寒冷","freeze 结冰","winter 冬天"],c:["frost 指地面结的霜；snow 指从天而降的雪"]},
+ co:[["ground frost","地面霜冻","Ground frost damaged the crops."],["a heavy frost","严霜","A heavy frost covered the fields."],["frost damage","霜冻损害","Frost damage reduced the harvest."]],
+ ie:{r:[["Early frost ruined the harvest.","早霜毁了收成。"],["Frost formed on the grass overnight.","夜里草上结了霜。"]],w:[["Farmers protect crops from frost.","农民保护作物免受霜冻。"],["Frost risk rises in early spring.","初春霜冻风险上升。"]],s:[["There was frost on the window.","窗户上有霜。"],["It's frosty outside.","外面结霜了。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

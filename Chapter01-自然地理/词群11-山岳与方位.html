@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 11</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 11 · 山岳与方位（原书 p.012）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Mountains and Directions</div>
+      <h1>山岳与方位</h1>
+      <p>画面是一条横向山地剖面。左侧云下同时出现阵雨与彩虹，气象预报板和温度计立在天空中；中部群山层叠，远处的连绵山脉、近处的主峰、山脊线、山坡、山腰与两峰之间的山谷依次排开，登山者沿坡上行，观景者站在峰顶俯瞰；右上角的方位罗盘标出南、东南、西南、东北、西北与东方。地形词落在对应山体部位，方位词集中进罗盘。</p>
+      <div class="goals">
+        <div class="goal"><b>气象与温度</b><span>Celsius / temperature / shower / rainbow</span></div>
+        <div class="goal"><b>天气预报</b><span>forecast</span></div>
+        <div class="goal"><b>山体部位</b><span>peak / mountain / range / ridge / slope / valley / hillside</span></div>
+        <div class="goal"><b>登山与俯瞰</b><span>mount / overlook</span></div>
+        <div class="goal"><b>方位表达</b><span>southern</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="山岳与方位横向山地剖面图，含15个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe9f2"/><stop offset="1" stop-color="#f5f8fa"/></linearGradient>
+          <linearGradient id="farHill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9b8c4"/><stop offset="1" stop-color="#c3d0d8"/></linearGradient>
+          <linearGradient id="mainHill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7e9a7a"/><stop offset="1" stop-color="#56705a"/></linearGradient>
+          <linearGradient id="sideHill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93ae8c"/><stop offset="1" stop-color="#6d8869"/></linearGradient>
+          <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b4a98b"/><stop offset="1" stop-color="#8e8368"/></linearGradient>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+
+        <rect width="1200" height="760" fill="url(#sky)"/>
+
+        <!-- 左上：阵雨云与彩虹 -->
+        <g transform="translate(180,118)">
+          <g fill="#b8c5d0"><ellipse cx="0" cy="0" rx="62" ry="22"/><ellipse cx="-28" cy="-12" rx="36" ry="20"/><ellipse cx="26" cy="-14" rx="40" ry="21"/><ellipse cx="56" cy="-2" rx="28" ry="16"/></g>
+          <g fill="#d6dfe6" opacity=".65"><ellipse cx="-10" cy="-18" rx="30" ry="11"/><ellipse cx="30" cy="-20" rx="26" ry="10"/></g>
+        </g>
+        <g stroke="#9dbdd0" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+          <path d="M140 146l-8 40M162 150l-8 44M184 146l-8 38M206 150l-8 42M228 146l-8 38"/>
+        </g>
+        <g fill="none" stroke-width="11" opacity=".92">
+          <path d="M74 264a106 106 0 0 1 212 0" stroke="#e07b6a"/>
+          <path d="M85 264a95 95 0 0 1 190 0" stroke="#e9b25c"/>
+          <path d="M96 264a84 84 0 0 1 168 0" stroke="#e6d879"/>
+          <path d="M107 264a73 73 0 0 1 146 0" stroke="#8dbe8c"/>
+          <path d="M118 264a62 62 0 0 1 124 0" stroke="#82b0cf"/>
+          <path d="M129 264a51 51 0 0 1 102 0" stroke="#a892c6"/>
+        </g>
+        <g fill="#fff" opacity=".75"><ellipse cx="106" cy="252" rx="34" ry="12"/><ellipse cx="262" cy="250" rx="30" ry="11"/></g>
+
+        <!-- 中上：气象预报板与温度计 -->
+        <g transform="translate(492,96)">
+          <rect x="-8" y="-4" width="172" height="106" rx="4" fill="#fff" stroke="#a8b5c0" stroke-width="2"/>
+          <rect x="-8" y="-4" width="172" height="22" fill="#e8edf2"/>
+          <text x="4" y="12" font-size="11" fill="#5b6874" font-weight="600">WEATHER FORECAST</text>
+          <g transform="translate(24,58)" fill="#e0b45e"><circle cx="0" cy="0" r="13"/><g stroke="#e0b45e" stroke-width="2"><path d="M0-19v-5M0 19v5M-19 0h-5M19 0h5M-13-13l-4-4M13 13l4 4M13-13l4-4M-13 13l-4 4"/></g></g>
+          <g transform="translate(74,54)" fill="#b7c6d1"><ellipse cx="0" cy="6" rx="22" ry="9"/><ellipse cx="-10" cy="0" rx="14" ry="10"/><ellipse cx="10" cy="1" rx="16" ry="10"/></g>
+          <g stroke="#9dbdd0" stroke-width="1.8"><path d="M60 70l-3 16M72 70l-3 16M84 70l-3 16M96 70l-3 16"/></g>
+          <text x="118" y="66" font-size="20" fill="#c2612c" font-weight="700">24°</text>
+        </g>
+        <g transform="translate(764,140)">
+          <rect x="-14" y="0" width="28" height="112" rx="14" fill="#fff" stroke="#a8b5c0" stroke-width="2"/>
+          <circle cx="0" cy="104" r="19" fill="#d97059" stroke="#b95643" stroke-width="2"/>
+          <rect x="-5" y="42" width="10" height="62" rx="5" fill="#d97059"/>
+          <g stroke="#b9c3cb" stroke-width="1.4"><path d="M7 18h10M7 38h10M7 58h10M7 78h10M7 98h10"/></g>
+          <text x="22" y="24" font-size="12" fill="#5b6874">°C</text>
+        </g>
+
+        <!-- 右上：方位罗盘 -->
+        <g transform="translate(1030,150)">
+          <circle r="94" fill="#fbfcfd" stroke="#9aa9b5" stroke-width="3"/>
+          <circle r="78" fill="none" stroke="#d6dee5" stroke-width="1.5"/>
+          <path d="M0-84L12-8 0 0 -12-8Z" fill="#9aa9b5"/>
+          <path d="M0 84L12 8 0 0 -12 8Z" fill="#6a5a9c"/>
+          <path d="M84 0L8-12 0 0 8 12Z" fill="#b9c4cd"/>
+          <path d="M-84 0L-8-12 0 0 -8 12Z" fill="#b9c4cd"/>
+          <text x="0" y="-62" text-anchor="middle" font-size="15" fill="#5b6874" font-weight="700">N</text>
+          <text x="0" y="72" text-anchor="middle" font-size="16" fill="#6a5a9c" font-weight="700">S</text>
+          <text x="64" y="5" text-anchor="middle" font-size="14" fill="#5b6874" font-weight="700">E</text>
+          <text x="-64" y="5" text-anchor="middle" font-size="14" fill="#5b6874" font-weight="700">W</text>
+          <g font-size="10" fill="#6c7885">
+            <text x="40" y="-46" text-anchor="middle">NE</text>
+            <text x="-40" y="-46" text-anchor="middle">NW</text>
+            <text x="40" y="56" text-anchor="middle">SE</text>
+            <text x="-40" y="56" text-anchor="middle">SW</text>
+          </g>
+          <circle r="5" fill="#4a5561"/>
+        </g>
+
+        <!-- 远景群山 -->
+        <path d="M0 470L80 400 140 440 220 360 300 430 380 372 470 452 560 388 650 456 740 396 830 460 920 380 1010 450 1100 402 1200 468V760H0Z" fill="url(#farHill)" opacity=".78"/>
+
+        <!-- 主山 -->
+        <path d="M356 628L560 280 764 628Z" fill="url(#mainHill)" stroke="#4c644f" stroke-width="2"/>
+        <path d="M560 280L500 380 528 372 486 456 520 444 470 548 560 628Z" fill="#f4f7f8" opacity=".9"/>
+        <path d="M560 280L636 384 612 376 656 452 622 442 682 548 560 628Z" fill="#6b8568" opacity=".55"/>
+
+        <!-- 次峰 -->
+        <path d="M742 628L884 356 1058 628Z" fill="url(#sideHill)" stroke="#5e785d" stroke-width="2"/>
+        <path d="M884 356L840 430 862 424 826 490 856 482 818 556 884 628Z" fill="#f4f7f8" opacity=".85"/>
+
+        <!-- 山脊线 -->
+        <path d="M560 280L640 348 724 330 812 390 884 356" fill="none" stroke="#4b634d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- 山腰平台：右侧次峰山坡 -->
+        <path d="M944 500q22-8 44 0" fill="none" stroke="#d9e3d8" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- 两峰之间的山谷 -->
+        <path d="M764 628Q812 566 742 560Q782 600 742 628Z" fill="#6f8a6b" opacity=".9"/>
+
+        <!-- 地面 -->
+        <path d="M0 628h1200v132H0Z" fill="url(#ground)"/>
+        <g stroke="#9a8e70" stroke-width="1.2" opacity=".6"><path d="M0 664h1200M0 702h1200M120 628v132M420 628v132M720 628v132M1020 628v132"/></g>
+
+        <!-- 登山者：沿左坡上行 -->
+        <g transform="translate(668,452)">
+          <circle cx="0" cy="-16" r="7" fill="#d6a17c"/>
+          <path d="M0-9v20M0-4l-11 10M0-4l12 8M0 11l-9 17M0 11l9 17" stroke="#33445a" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M-14-24l14-8 14 8" fill="none" stroke="#c2612c" stroke-width="3"/>
+        </g>
+
+        <!-- 观景者：站在主峰俯瞰 -->
+        <g transform="translate(560,270)">
+          <circle cx="0" cy="-14" r="7" fill="#d6a17c"/>
+          <path d="M0-7v20M0-2l-10 9M0-2l11 8M0 13l-8 16M0 13l8 16" stroke="#2e5f78" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M11-4l22-8" stroke="#2e5f78" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+
+        <!-- 引线与落点 -->
+        <g class="leader">
+          <path d="M76 70L144 122"/><path d="M174 70L196 112"/>
+          <path d="M473 70L520 92"/><path d="M690 70L750 118"/><path d="M806 70L774 168"/>
+          <path d="M1044 70L1032 84"/>
+          <path d="M430 280L548 286"/><path d="M664 280L586 258"/>
+          <path d="M98 350L236 438"/><path d="M124 402L462 518"/><path d="M96 454L404 518"/>
+          <path d="M1090 350L724 346"/>
+          <path d="M516 660L782 596"/><path d="M761 660L682 470"/><path d="M1120 576L968 502"/>
+        </g>
+        <g fill="#6c7885">
+          <circle cx="144" cy="122" r="2.5"/><circle cx="196" cy="112" r="2.5"/>
+          <circle cx="520" cy="92" r="2.5"/><circle cx="750" cy="118" r="2.5"/><circle cx="774" cy="168" r="2.5"/>
+          <circle cx="1032" cy="84" r="2.5"/>
+          <circle cx="548" cy="286" r="2.5"/><circle cx="586" cy="258" r="2.5"/>
+          <circle cx="236" cy="438" r="2.5"/><circle cx="462" cy="518" r="2.5"/><circle cx="404" cy="518" r="2.5"/>
+          <circle cx="724" cy="346" r="2.5"/>
+          <circle cx="782" cy="596" r="2.5"/><circle cx="682" cy="470" r="2.5"/><circle cx="968" cy="502" r="2.5"/>
+        </g>
+
+        <!-- 标签 -->
+        <g class="tag" data-word="rainbow" transform="translate(36,40)"><rect width="80" height="30" rx="5"/><text x="10" y="19">rainbow</text></g>
+        <g class="tag" data-word="shower" transform="translate(136,40)"><rect width="76" height="30" rx="5"/><text x="10" y="19">shower</text></g>
+        <g class="tag" data-word="forecast" transform="translate(430,40)"><rect width="84" height="30" rx="5"/><text x="10" y="19">forecast</text></g>
+        <g class="tag" data-word="Celsius" transform="translate(650,40)"><rect width="78" height="30" rx="5"/><text x="10" y="19">Celsius</text></g>
+        <g class="tag" data-word="temperature" transform="translate(750,40)"><rect width="112" height="30" rx="5"/><text x="10" y="19">temperature</text></g>
+        <g class="tag" data-word="southern" transform="translate(1000,40)"><rect width="88" height="30" rx="5"/><text x="10" y="19">southern</text></g>
+        <g class="tag" data-word="peak" transform="translate(400,250)"><rect width="60" height="30" rx="5"/><text x="10" y="19">peak</text></g>
+        <g class="tag" data-word="overlook" transform="translate(620,250)"><rect width="88" height="30" rx="5"/><text x="10" y="19">overlook</text></g>
+        <g class="tag" data-word="range" transform="translate(30,320)"><rect width="68" height="30" rx="5"/><text x="10" y="19">range</text></g>
+        <g class="tag" data-word="mountain" transform="translate(30,372)"><rect width="94" height="30" rx="5"/><text x="10" y="19">mountain</text></g>
+        <g class="tag" data-word="slope" transform="translate(30,424)"><rect width="66" height="30" rx="5"/><text x="10" y="19">slope</text></g>
+        <g class="tag" data-word="ridge" transform="translate(1090,320)"><rect width="66" height="30" rx="5"/><text x="10" y="19">ridge</text></g>
+        <g class="tag" data-word="valley" transform="translate(480,660)"><rect width="72" height="30" rx="5"/><text x="10" y="19">valley</text></g>
+        <g class="tag" data-word="mount" transform="translate(700,660)"><rect width="62" height="30" rx="5"/><text x="10" y="19">mount</text></g>
+        <g class="tag" data-word="hillside" transform="translate(1040,546)"><rect width="86" height="30" rx="5"/><text x="10" y="19">hillside</text></g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。左侧云下的彩虹与阵雨对应 rainbow、shower，预报板与温度计对应 forecast、Celsius、temperature；中部主峰与群山对应 peak、mountain、range，山脊线、山坡、山谷对应 ridge、slope、valley；登山者与峰顶俯瞰者对应 mount、overlook；右侧次峰的山腰平台对应 hillside；右上罗盘南向箭头对应 southern。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"rainbow",ipa:"/ˈreɪnbəʊ/",pos:"n.",cn:"虹，彩虹",scene:"左侧云下架起的七色圆弧",
+ rel:{s:[],a:[],d:[],r:["rain 雨","shower 阵雨","sky 天空","sunlight 阳光"],c:["rainbow 指雨后天空的彩色圆弧；rain 指降水本身"]},
+ co:[["a double rainbow","双彩虹","A double rainbow appeared after the rain."],["rainbow colours","彩虹色","The flag has rainbow colours."],["over the rainbow","在彩虹之上","The birds flew over the rainbow."]],
+ ie:{r:[["A rainbow stretched across the valley.","一道彩虹横跨山谷。"],["Rainbows form when sunlight passes through raindrops.","阳光穿过雨滴时形成彩虹。"]],w:[["The report uses rainbow colours to show diversity.","报告用彩虹色代表多样性。"],["A rainbow appeared over the coast.","海岸上空出现一道彩虹。"]],s:[["I saw a rainbow this morning.","我今天早上看到彩虹了。"],["Look, there's a double rainbow!","看，双彩虹！"]]}},
+{w:"shower",ipa:"/ˈʃaʊə/",pos:"n.",cn:"阵雨；（一）阵；淋浴",scene:"左侧云下斜落的短时降雨",
+ rel:{s:["rain shower 阵雨"],a:[],d:["showery adj. 阵雨的"],r:["rainbow 彩虹","rain 雨","rainfall 降雨量","storm 暴风雨"],c:["shower 指短时阵雨或淋浴；rain 泛指雨"]},
+ co:[["a shower of rain","一阵雨","There was a shower of rain."],["take a shower","洗淋浴","She takes a shower every morning."],["a shower of criticism","一连串批评","The plan drew a shower of criticism."]],
+ ie:{r:[["A brief shower cooled the air.","一阵短雨让空气凉爽下来。"],["Showers are common in spring.","春天常有阵雨。"]],w:[["Light showers are expected in the afternoon.","下午预计有小雨。"],["A shower of complaints followed the decision.","决定之后引来一连串抱怨。"]],s:[["There was a quick shower earlier.","刚才下了一阵短雨。"],["I take a shower before work.","我上班前洗个澡。"]]}},
+{w:"Celsius",ipa:"/ˈselsiəs/",pos:"adj. n.",cn:"摄氏的；摄氏温度",scene:"中上温度计旁标出的摄氏度刻度",
+ rel:{s:[],a:[],d:[],r:["temperature 温度","degree 度","Fahrenheit 华氏温度","scale 刻度"],c:["Celsius 指摄氏温标；Fahrenheit 指华氏温标"]},
+ co:[["degrees Celsius","摄氏度","Water boils at 100 degrees Celsius."],["the Celsius scale","摄氏温标","The Celsius scale is used worldwide."],["in Celsius","按摄氏","The forecast is given in Celsius."]],
+ ie:{r:[["Temperatures are measured in degrees Celsius.","气温以摄氏度计量。"],["The Celsius scale sets freezing at zero.","摄氏温标把冰点定为零度。"]],w:[["The data are reported in Celsius.","数据以摄氏度报告。"],["A rise of two degrees Celsius matters.","升高两摄氏度也很关键。"]],s:[["It's twenty degrees Celsius today.","今天二十摄氏度。"],["Do you use Celsius here?","这里用摄氏温度吗？"]]}},
+{w:"temperature",ipa:"/ˈtemprətʃə/",pos:"n.",cn:"气温；体温；温度",scene:"中上温度计里升降的红色液柱",
+ rel:{s:[],a:[],d:[],r:["Celsius 摄氏的","forecast 预报","warm 温暖的","cold 寒冷的"],c:["temperature 指温度数值；climate 指长期气候状况"]},
+ co:[["room temperature","室温","Serve it at room temperature."],["body temperature","体温","His body temperature is normal."],["a rise in temperature","气温上升","A rise in temperature melts the ice."]],
+ ie:{r:[["Temperatures rise sharply in July.","七月气温急剧上升。"],["The temperature dropped below zero.","气温降到零度以下。"]],w:[["Rising temperature affects crop yields.","气温上升影响作物产量。"],["Keep the sample at a stable temperature.","把样本保持在稳定温度。"]],s:[["What's the temperature today?","今天气温多少？"],["The temperature is perfect outside.","外面温度正合适。"]]}},
+{w:"forecast",ipa:"/ˈfɔːkɑːst/",pos:"n. v.",cn:"预测，预报；预测，预言",scene:"中上立在天空中的气象预报板",
+ rel:{s:["predict 预测","foretell 预言"],a:[],d:["forecaster n. 预报员"],r:["weather 天气","temperature 温度","rain 雨","outlook 前景"],c:["forecast 指对天气或趋势的预报；prediction 泛指预测"]},
+ co:[["weather forecast","天气预报","The weather forecast says it will rain."],["forecast for","对……的预测","The forecast for next week is uncertain."],["forecast growth","预测增长","Economists forecast slow growth."]],
+ ie:{r:[["The forecast predicted heavy snow.","预报预测有大雪。"],["Weather forecasts have improved greatly.","天气预报已大幅改进。"]],w:[["The report forecasts a rise in demand.","报告预测需求上升。"],["Sales were below the forecast.","销售额低于预测。"]],s:[["Did you check the forecast?","你看天气预报了吗？"],["The forecast says sunny.","预报说是晴天。"]]}},
+{w:"peak",ipa:"/piːk/",pos:"n. v.",cn:"山峰；顶点；达到最大值",scene:"中部主山的最高点",
+ rel:{s:["summit 山顶","top 顶部"],a:["bottom 底部"],d:[],r:["mountain 山","ridge 山脊","climb 攀登","height 高度"],c:["peak 指尖顶或最高点；ridge 指连绵的山脊线"]},
+ co:[["at its peak","处于顶峰","The industry was at its peak."],["peak season","旺季","Summer is the peak season."],["peak at","达到峰值","Temperatures peak at noon."]],
+ ie:{r:[["Snow covers the peak all year.","山顶终年积雪。"],["The climbers reached the peak at dawn.","登山者黎明时到达山顶。"]],w:[["Demand peaks during the holiday.","节日期间需求达到峰值。"],["The company is at its peak.","公司正处于鼎盛期。"]],s:[["We hiked to the peak.","我们徒步到了山顶。"],["Traffic peaks around six.","交通在六点左右达到高峰。"]]}},
+{w:"mount",ipa:"/maʊnt/",pos:"v. n.",cn:"渐渐增加；爬上，登上；山",scene:"中部沿山坡向上攀登的登山者",
+ rel:{s:["climb 攀爬","ascend 登上"],a:["dismount 下马；下来"],d:["mountain n. 山","mounting adj. 增长的"],r:["peak 山峰","slope 斜坡","hillside 山腰","rise 上升"],c:["mount 作动词指登上或增加；mountain 作名词指山"]},
+ co:[["mount a horse","上马","He mounted his horse."],["mount a campaign","发起运动","They mounted a campaign."],["mount up","增加","Costs mount up quickly."]],
+ ie:{r:[["The party mounted the steep path.","一行人登上陡峭的小路。"],["Pressure mounted on the team.","团队压力不断增大。"]],w:[["The firm mounted a defence of its policy.","公司为政策辩护。"],["Costs mounted as the project dragged on.","项目拖长，成本不断增加。"]],s:[["He mounted the stairs two at a time.","他一次跨两级上楼。"],["Mount the photo on the wall.","把照片装裱到墙上。"]]}},
+{w:"mountain",ipa:"/ˈmaʊntɪn/",pos:"n.",cn:"山，山岳，高山",scene:"中部覆盖雪线的大山体",
+ rel:{s:[],a:[],d:["mountainous adj. 多山的"],r:["peak 山峰","range 山脉","ridge 山脊","valley 山谷"],c:["mountain 指单座高山；range 指一连串山脉"]},
+ co:[["mountain range","山脉","The mountain range stretches north."],["mountain climbing","登山","Mountain climbing needs training."],["a mountain of work","一大堆工作","She has a mountain of work."]],
+ ie:{r:[["The mountain rises above the clouds.","山高耸入云。"],["Mountain villages rely on tourism.","山村依靠旅游业。"]],w:[["The road crosses a mountain pass.","公路穿过山口。"],["Mountain ecosystems are fragile.","山地生态系统脆弱。"]],s:[["I climbed a mountain last summer.","我去年夏天爬了一座山。"],["That's a high mountain.","那是座高山。"]]}},
+{w:"range",ipa:"/reɪndʒ/",pos:"n.",cn:"山脉；范围",scene:"远景里层叠起伏的连绵群山",
+ rel:{s:["series 系列","chain 山脉"],a:[],d:[],r:["mountain 山","ridge 山脊","scope 范围","chain 山系"],c:["range 指成排山脉或变化范围；mountain 指单座山"]},
+ co:[["a mountain range","山脉","The Andes are a mountain range."],["a wide range of","广泛的","There is a wide range of options."],["within range","在范围内","The target is within range."]],
+ ie:{r:[["A low range lies behind the town.","镇后有一道低矮山脉。"],["The species lives across a wide range.","该物种分布在广阔区域。"]],w:[["The product comes in a wide range.","产品种类丰富。"],["Prices range from ten to fifty.","价格从十到五十不等。"]],s:[["We walked along the range.","我们沿着山脉走。"],["That's outside my range.","那超出我的范围。"]]}},
+{w:"ridge",ipa:"/rɪdʒ/",pos:"n. v.",cn:"山脊，山脉；使隆起",scene:"沿主峰向右延伸的山脊线",
+ rel:{s:["crest 山脊","spine 山脊线"],a:[],d:["ridged adj. 有脊的"],r:["peak 山峰","mountain 山","slope 斜坡","valley 山谷"],c:["ridge 指山脊线；peak 指山的最高点"]},
+ co:[["a mountain ridge","山脊","They followed the mountain ridge."],["on the ridge","在山脊上","A path runs along the ridge."],["ridge of sand","沙脊","A ridge of sand blocks the path."]],
+ ie:{r:[["The ridge offers views of the valley.","山脊上可以看到山谷。"],["A narrow ridge leads to the summit.","一条狭窄山脊通向顶峰。"]],w:[["The pipeline runs along the ridge.","管道沿山脊铺设。"],["Sand ridges shift with the wind.","沙脊随风向移动。"]],s:[["We walked along the ridge.","我们沿山脊走。"],["The ridge is quite steep.","山脊很陡。"]]}},
+{w:"slope",ipa:"/sləʊp/",pos:"v. n.",cn:"倾斜；有坡度；山坡；斜坡",scene:"主山左侧向下倾斜的坡面",
+ rel:{s:["incline 斜坡","slant 倾斜"],a:[],d:["sloping adj. 倾斜的"],r:["mountain 山","hillside 山腰","peak 山峰","angle 角度"],c:["slope 指坡面或倾斜；hillside 指山腰地带"]},
+ co:[["a steep slope","陡坡","The slope is too steep to climb."],["slope down","向下倾斜","The land slopes down to the sea."],["on the slope","在山坡上","She lives on the slope."]],
+ ie:{r:[["The slope is covered with grass.","坡上长满草。"],["The path slopes gently upward.","小路缓缓向上倾斜。"]],w:[["A gentle slope helps drainage.","缓坡有利于排水。"],["Buildings on slopes need extra support.","坡上的建筑需要额外支撑。"]],s:[["It's a steep slope.","这是个陡坡。"],["The ground slopes to the river.","地面向河边倾斜。"]]}},
+{w:"valley",ipa:"/ˈvæli/",pos:"n.",cn:"山谷，溪谷",scene:"两峰之间低凹的谷地",
+ rel:{s:[],a:[],d:[],r:["mountain 山","ridge 山脊","river 河流","slope 斜坡"],c:["valley 指两山间的低地；slope 指山坡面"]},
+ co:[["a deep valley","深谷","A river runs through the deep valley."],["in the valley","在山谷里","The village lies in the valley."],["valley floor","谷底","The valley floor is fertile."]],
+ ie:{r:[["The valley is surrounded by hills.","山谷被群山环绕。"],["Farmers work the fertile valley.","农民在肥沃的山谷耕作。"]],w:[["The valley offers shelter from strong winds.","山谷可遮挡强风。"],["A road was built across the valley.","一条路穿过山谷。"]],s:[["We camped in the valley.","我们在山谷里露营。"],["The valley is really beautiful.","山谷很美。"]]}},
+{w:"hillside",ipa:"/ˈhɪlsaɪd/",pos:"n.",cn:"（小山的）山腰，山坡",scene:"右侧次峰山坡上的山腰平台",
+ rel:{s:["slope 山坡"],a:[],d:["hill n. 小山"],r:["mountain 山","slope 斜坡","valley 山谷","climb 攀登"],c:["hillside 指山腰一带；slope 指倾斜的坡面"]},
+ co:[["on the hillside","在山腰","Vines grow on the hillside."],["a steep hillside","陡峭的山坡","The house sits on a steep hillside."],["hillside terraces","山坡梯田","Hillside terraces prevent erosion."]],
+ ie:{r:[["Sheep graze on the hillside.","羊在山腰吃草。"],["The hillside is covered in wild flowers.","山坡上开满野花。"]],w:[["Terraces stabilise the hillside.","梯田稳固山坡。"],["The hillside faces south.","山坡朝南。"]],s:[["There's a path up the hillside.","有一条小路上山腰。"],["We sat on the hillside.","我们坐在山坡上。"]]}},
+{w:"overlook",ipa:"/ˌəʊvəˈlʊk/",pos:"v.",cn:"俯瞰，远眺；未注意到",scene:"主峰顶上向下方远望的观景者",
+ rel:{s:["survey 俯瞰","ignore 忽略"],a:[],d:[],r:["peak 山峰","valley 山谷","view 景色","notice 注意"],c:["overlook 指从高处俯瞰，也可指疏忽；ignore 指有意无视"]},
+ co:[["overlook the valley","俯瞰山谷","The hotel overlooks the valley."],["overlook a detail","忽略细节","Don't overlook small details."],["easily overlooked","容易被忽视","This fact is easily overlooked."]],
+ ie:{r:[["The tower overlooks the whole city.","塔楼俯瞰全城。"],["Visitors overlook the harbour.","游客远眺港口。"]],w:[["Firms often overlook local demand.","公司常忽视本地需求。"],["The site overlooks a busy road.","场地俯瞰一条繁忙道路。"]],s:[["You can overlook the lake from here.","从这里可以俯瞰湖面。"],["I overlooked that point.","我忽略了那一点。"]]}},
+{w:"southern",ipa:"/ˈsʌðən/",pos:"adj.",cn:"南部的；南方的",scene:"右上方位罗盘指向南的深色箭头",
+ rel:{s:[],a:["northern 北部的"],d:["south n. 南方"],r:["southeast 东南方","southwest 西南方","eastern 东部的","direction 方向"],c:["southern 指南部的；south 作名词指南方"]},
+ co:[["southern hemisphere","南半球","Australia is in the southern hemisphere."],["southern coast","南部海岸","The southern coast is warmer."],["southern part","南部地区","The southern part gets more rain."]],
+ ie:{r:[["The southern slope gets more sun.","南坡日照更多。"],["Southern Europe has a mild climate.","南欧气候温和。"]],w:[["The company expanded into the southern region.","公司向南部地区扩张。"],["Southern winds bring rain.","南风带来降雨。"]],s:[["I'm from the southern part.","我来自南方。"],["It faces southern directions.","它朝南。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

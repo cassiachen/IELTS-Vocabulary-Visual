@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 15</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 15 · 荒地与天体时间（原书 p.016）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Barren Land and Celestial Time</div>
+      <h1>荒地与天体时间</h1>
+      <p>画面把土地状态与天体时间并置。左侧森林被砍后留下树桩与贫瘠荒地，右侧农田肥沃并撒下肥料；上方太阳、月亮、日历与交叠的天体构成时间线索，日出、日落与黄昏沿左侧弧线排开。土地词落在地面，天体与时间词落在天空。</p>
+      <div class="goals"><div class="goal"><b>土地状态</b><span>deforest / barren / fertile / fertilise</span></div>
+        <div class="goal"><b>天体</b><span>solar / lunar / eclipse</span></div>
+        <div class="goal"><b>时间与历法</b><span>calendar / sunrise / sunset / dusk</span></div>
+        <div class="goal"><b>乐园意象</b><span>heaven / paradise</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="荒地与天体时间横向剖面图，含13个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f1"/><stop offset="1" stop-color="#f7f4ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b79a72"/><stop offset="1" stop-color="#7a5f45"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd9a8"/><stop offset="1" stop-color="#9fb582"/></linearGradient><linearGradient id="barren" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ded3b0"/><stop offset="1" stop-color="#bda97e"/></linearGradient><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa6c4"/><stop offset="1" stop-color="#c9d6e2"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<g transform="translate(200,110)">
+  <circle r="38" fill="url(#sun)" opacity=".35" filter="url(#soft)"/>
+  <circle r="24" fill="url(#sun)"/>
+  <g stroke="#e8b246" stroke-width="3" stroke-linecap="round"><path d="M0-32v-8M032v8M-320h-8M320h8M-30-30l-6-6M30-30l6-6M-3030l-6 6M3030l6 6"/></g>
+</g>
+<g transform="translate(980,110)">
+  <circle r="24" fill="#f4f1d8" stroke="#d5d0a8" stroke-width="1.5"/>
+  <path d="M8-20a20 20 0 1 0 12 34 22 22 0 0 1-12-34z" fill="#cfcba6" opacity=".6"/>
+</g>
+<g transform="translate(640,96)">
+  <circle r="30" fill="#f2c45c"/><circle cx="9" cy="-6" r="28" fill="#cdd9e2"/>
+  <circle r="30" fill="none" stroke="#e8b246" stroke-width="2" opacity=".6"/>
+</g>
+<path d="M200 110q200 130 440-14" fill="none" stroke="#b8c8d6" stroke-width="1.5" stroke-dasharray="6 7"/>
+<path d="M640 96q200 100 340 14" fill="none" stroke="#b8c8d6" stroke-width="1.5" stroke-dasharray="6 7"/>
+<g transform="translate(1080,250)">
+  <rect x="-42" y="-34" width="84" height="70" rx="4" fill="#fff" stroke="#b7c2ca" stroke-width="1.5"/>
+  <path d="M-42-16h84" stroke="#c8d1d8" stroke-width="1.5"/>
+  <g fill="#9aa7b1"><rect x="-28" y="-8" width="10" height="8"/><rect x="-10" y="-8" width="10" height="8"/><rect x="8" y="-8" width="10" height="8"/><rect x="-28" y="8" width="10" height="8"/><rect x="-10" y="8" width="10" height="8"/><rect x="8" y="8" width="10" height="8"/></g>
+</g>
+<path d="M0 320l180-60 150 50 160-70 180 80 160-50 200 60 170-40v270H0z" fill="#c6d5dd" opacity=".6"/>
+<rect x="0" y="330" width="480" height="230" fill="url(#barren)"/>
+<rect x="480" y="330" width="720" height="230" fill="url(#land)"/>
+<path d="M0 330h1200" stroke="#e6efd0" stroke-width="3"/>
+<g transform="translate(80,330)"><path d="M-9 0v-26h18v26z" fill="#8a6b45"/><ellipse cy="-26" rx="9" ry="3" fill="#b09270"/></g>
+<g transform="translate(160,330)"><path d="M-9 0v-26h18v26z" fill="#8a6b45"/><ellipse cy="-26" rx="9" ry="3" fill="#b09270"/></g>
+<g transform="translate(240,330)"><path d="M-9 0v-26h18v26z" fill="#8a6b45"/><ellipse cy="-26" rx="9" ry="3" fill="#b09270"/></g>
+<g transform="translate(320,330)"><path d="M-9 0v-26h18v26z" fill="#8a6b45"/><ellipse cy="-26" rx="9" ry="3" fill="#b09270"/></g>
+<path d="M620 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<path d="M700 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<path d="M780 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<path d="M860 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<path d="M940 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<path d="M1020 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<path d="M1100 380q-14-24 0-36 14 12 0 36" fill="#6f9a5c" stroke="#5c844c" stroke-width="1"/>
+<circle cx="660" cy="420" r="3" fill="#a9895f" opacity=".8"/>
+<circle cx="820" cy="414" r="3" fill="#a9895f" opacity=".8"/>
+<circle cx="980" cy="422" r="3" fill="#a9895f" opacity=".8"/>
+<circle cx="1080" cy="416" r="3" fill="#a9895f" opacity=".8"/>
+<rect x="0" y="560" width="1200" height="200" fill="url(#soil)"/>
+<path d="M0 598q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 638q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 680q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 720q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M179.0 78L200 86"/><path class="leader" d="M959.0 78L980 86"/><path class="leader" d="M624.5 78L640 68"/><path class="leader" d="M316.5 210L300 150"/><path class="leader" d="M1162.5 198L1140 150"/><path class="leader" d="M925.0 226L960 150"/><path class="leader" d="M1080.0 262L1080 250"/><path class="leader" d="M792.5 210L840 230"/><path class="leader" d="M800.0 250L880 250"/><path class="leader" d="M100.0 308L160 320"/><path class="leader" d="M232.5 308L320 330"/><path class="leader" d="M736.5 308L860 350"/><path class="leader" d="M924.0 308L980 416"/></g><g fill="#8e9aa4"><circle cx="200" cy="86" r="2.5"/><circle cx="980" cy="86" r="2.5"/><circle cx="640" cy="68" r="2.5"/><circle cx="300" cy="150" r="2.5"/><circle cx="1140" cy="150" r="2.5"/><circle cx="960" cy="150" r="2.5"/><circle cx="1080" cy="250" r="2.5"/><circle cx="840" cy="230" r="2.5"/><circle cx="880" cy="250" r="2.5"/><circle cx="160" cy="320" r="2.5"/><circle cx="320" cy="330" r="2.5"/><circle cx="860" cy="350" r="2.5"/><circle cx="980" cy="416" r="2.5"/></g>
+<g class="tag" data-word="solar" transform="translate(150,48)"><rect width="58" height="30" rx="5"/><text x="10" y="19">solar</text></g><g class="tag" data-word="lunar" transform="translate(930,48)"><rect width="58" height="30" rx="5"/><text x="10" y="19">lunar</text></g><g class="tag" data-word="eclipse" transform="translate(588,48)"><rect width="73" height="30" rx="5"/><text x="10" y="19">eclipse</text></g><g class="tag" data-word="sunrise" transform="translate(280,180)"><rect width="73" height="30" rx="5"/><text x="10" y="19">sunrise</text></g><g class="tag" data-word="sunset" transform="translate(1130,168)"><rect width="65" height="30" rx="5"/><text x="10" y="19">sunset</text></g><g class="tag" data-word="dusk" transform="translate(900,196)"><rect width="50" height="30" rx="5"/><text x="10" y="19">dusk</text></g><g class="tag" data-word="calendar" transform="translate(1040,232)"><rect width="80" height="30" rx="5"/><text x="10" y="19">calendar</text></g><g class="tag" data-word="heaven" transform="translate(760,180)"><rect width="65" height="30" rx="5"/><text x="10" y="19">heaven</text></g><g class="tag" data-word="paradise" transform="translate(760,220)"><rect width="80" height="30" rx="5"/><text x="10" y="19">paradise</text></g><g class="tag" data-word="deforest" transform="translate(60,278)"><rect width="80" height="30" rx="5"/><text x="10" y="19">deforest</text></g><g class="tag" data-word="barren" transform="translate(200,278)"><rect width="65" height="30" rx="5"/><text x="10" y="19">barren</text></g><g class="tag" data-word="fertile" transform="translate(700,278)"><rect width="73" height="30" rx="5"/><text x="10" y="19">fertile</text></g><g class="tag" data-word="fertilise" transform="translate(880,278)"><rect width="88" height="30" rx="5"/><text x="10" y="19">fertilise</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">天空标出太阳、月亮、日食、日出日落与黄昏，日历与天界词置于上方；地面左侧砍伐后荒地，右侧施肥后的 fertile 农田。</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.016</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。左侧树桩与荒地对应 deforest、barren，右侧农田与肥料对应 fertile、fertilise；右上太阳、月亮、日历与交叠天体对应 solar、lunar、calendar、eclipse；日出、日落、黄昏对应 sunrise、sunset、dusk；天空与乐园对应 heaven、paradise。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"deforest",ipa:"/ˌdiːˈfɒrɪst/",pos:"v.",cn:"毁掉……森林",scene:"左侧被砍伐后留下的树桩",
+ rel:{s:["clear forest 砍伐森林"],a:["afforest 造林"],d:["deforestation n. 毁林"],r:["barren 贫瘠的","desert 荒漠","forest 森林","logging 伐木"],c:["deforest 指毁掉森林；logging 指伐木作业"]},
+ co:[["deforest an area","毁掉一片森林","The company deforested a large area."],["deforest land","清理林地","Land was deforested for farming."],["be deforested","被砍伐","The hillside was deforested."]],
+ ie:{r:[["The forest was deforested for cattle.","森林被砍伐用来养牛。"],["Deforested slopes erode quickly.","砍伐后的山坡侵蚀很快。"]],w:[["Deforesting land raises emissions.","毁林增加排放。"],["The firm stopped deforesting.","公司停止毁林。"]],s:[["They deforested the whole hill.","他们把整座山的树砍光了。"],["Don't deforest the area.","别毁掉这片林子。"]]}},
+{w:"barren",ipa:"/ˈbærən/",pos:"adj.",cn:"贫瘠的，荒芜的；不结果实的",scene:"左侧树木被砍光后的荒芜土地",
+ rel:{s:["infertile 贫瘠的","desolate 荒凉的"],a:["fertile 肥沃的"],d:["barrenness n. 贫瘠"],r:["deforest 毁林","desolate 荒凉的","soil 土壤","land 土地"],c:["barren 指土地贫瘠或不结果；desolate 指无人烟的荒凉"]},
+ co:[["barren land","贫瘠土地","Barren land covers the region."],["barren soil","贫瘠土壤","Barren soil needs fertiliser."],["a barren landscape","荒芜景观","A barren landscape lay ahead."]],
+ ie:{r:[["The soil is barren after years of farming.","多年耕种后土壤贫瘠。"],["Barren hills surround the town.","荒山环绕小镇。"]],w:[["Barren land can be restored.","贫瘠土地可以修复。"],["Deforestation leaves barren ground.","毁林留下贫瘠土地。"]],s:[["The land is barren.","这地很贫瘠。"],["It looks barren.","看起来荒芜。"]]}},
+{w:"fertile",ipa:"/ˈfɜːtaɪl/",pos:"adj.",cn:"肥沃的，富饶的",scene:"右侧长满作物的肥沃农田",
+ rel:{s:["rich 肥沃的","productive 多产的"],a:["barren 贫瘠的","infertile 贫瘠的"],d:["fertility n. 肥力","fertilise v. 施肥"],r:["fertilise 施肥","soil 土壤","crop 作物","land 土地"],c:["fertile 指土地肥沃；fruitful 指成果丰硕"]},
+ co:[["fertile soil","肥沃土壤","Fertile soil supports crops."],["fertile land","肥沃土地","The valley has fertile land."],["fertile ground","沃土","Seeds grow in fertile ground."]],
+ ie:{r:[["The river valley has fertile soil.","河谷土壤肥沃。"],["Fertile land attracts farmers.","肥沃土地吸引农民。"]],w:[["Fertile regions produce more grain.","肥沃地区产粮更多。"],["The soil here is fertile.","这里土壤肥沃。"]],s:[["The land is very fertile.","这地很肥沃。"],["It's fertile farmland.","这是肥沃农田。"]]}},
+{w:"fertilise",ipa:"/ˈfɜːtəlaɪz/",pos:"v.",cn:"施肥于",scene:"右侧农田里撒下的黄色肥料颗粒",
+ rel:{s:["feed 施肥"],a:["deplete 耗尽"],d:["fertiliser n. 肥料","fertile adj. 肥沃的"],r:["fertile 肥沃的","soil 土壤","crop 作物","nutrient 养分"],c:["fertilise 指施肥；enrich 指使丰富"]},
+ co:[["fertilise the soil","给土壤施肥","Farmers fertilise the soil each spring."],["fertilise with","用……施肥","The field is fertilised with compost."],["be fertilised","被施肥","The crops were fertilised."]],
+ ie:{r:[["Farmers fertilise fields before planting.","农民播种前给田地施肥。"],["The soil was fertilised last month.","土壤上月施过肥。"]],w:[["Fertilising increases yields.","施肥提高产量。"],["The scheme helps farmers fertilise cheaply.","计划帮助农民低成本施肥。"]],s:[["We fertilise the garden in spring.","我们春天给花园施肥。"],["Have you fertilised it?","你施肥了吗？"]]}},
+{w:"solar",ipa:"/ˈsəʊlə/",pos:"adj.",cn:"太阳的，日光的",scene:"右上轨道上的太阳",
+ rel:{s:[],a:["lunar 月球的"],d:[],r:["sun 太阳","sunrise 日出","sunset 日落","energy 能源"],c:["solar 指太阳的；lunar 指月球的"]},
+ co:[["solar energy","太阳能","Solar energy is renewable."],["solar system","太阳系","Earth is in the solar system."],["solar panel","太阳能板","Solar panels cover the roof."]],
+ ie:{r:[["Solar power is growing fast.","太阳能发展迅速。"],["The solar system has eight planets.","太阳系有八颗行星。"]],w:[["Solar panels reduce energy bills.","太阳能板降低能源账单。"],["Solar energy is clean.","太阳能清洁。"]],s:[["It runs on solar power.","它靠太阳能运行。"],["I like solar energy.","我喜欢太阳能。"]]}},
+{w:"lunar",ipa:"/ˈluːnə/",pos:"adj.",cn:"月亮的，月球的",scene:"右上轨道上的月亮",
+ rel:{s:[],a:["solar 太阳的"],d:[],r:["moon 月亮","eclipse 月食","calendar 历法","orbit 轨道"],c:["lunar 指月球的；solar 指太阳的"]},
+ co:[["lunar cycle","月相周期","The lunar cycle affects tides."],["lunar eclipse","月食","A lunar eclipse was visible."],["lunar calendar","农历","The lunar calendar marks festivals."]],
+ ie:{r:[["The lunar cycle lasts about a month.","月相周期约一个月。"],["A lunar eclipse occurs at night.","月食发生在夜晚。"]],w:[["Lunar phases affect some crops.","月相影响某些作物。"],["The lunar calendar guides festivals.","农历指导节日。"]],s:[["It's a lunar eclipse.","这是月食。"],["Do you use the lunar calendar?","你用农历吗？"]]}},
+{w:"calendar",ipa:"/ˈkælɪndə/",pos:"n.",cn:"日历；历法",scene:"右上轨道下方标着数字的日历",
+ rel:{s:["almanac 历书"],a:[],d:[],r:["lunar 月球的","date 日期","month 月份","year 年"],c:["calendar 指日历或历法；schedule 指日程安排"]},
+ co:[["a lunar calendar","农历","The lunar calendar is still used."],["calendar year","日历年","The calendar year ends in December."],["on the calendar","在日历上","Mark it on the calendar."]],
+ ie:{r:[["The calendar shows all the festivals.","日历显示所有节日。"],["The lunar calendar differs from the solar one.","农历与公历不同。"]],w:[["The project follows a strict calendar.","项目遵循严格日程。"],["The calendar year was busy.","这一年很忙。"]],s:[["Check the calendar.","查一下日历。"],["It's on the calendar.","日历上有。"]]}},
+{w:"sunrise",ipa:"/ˈsʌnraɪz/",pos:"n.",cn:"日出",scene:"左上升起的太阳",
+ rel:{s:["dawn 黎明"],a:["sunset 日落"],d:[],r:["sun 太阳","solar 太阳的","morning 早晨","dusk 黄昏"],c:["sunrise 指太阳升起；dawn 指天亮时段"]},
+ co:[["at sunrise","日出时","We set off at sunrise."],["sunrise over","……上的日出","Sunrise over the sea is beautiful."],["before sunrise","日出前","The market opens before sunrise."]],
+ ie:{r:[["Sunrise is around six in summer.","夏天日出约六点。"],["The sunrise painted the sky red.","日出把天空染红。"]],w:[["The tour starts at sunrise.","行程日出时开始。"],["Sunrise times change with the season.","日出时间随季节变化。"]],s:[["I watched the sunrise.","我看了日出。"],["It's before sunrise.","还没日出。"]]}},
+{w:"sunset",ipa:"/ˈsʌnset/",pos:"n.",cn:"日落",scene:"左上落下的太阳",
+ rel:{s:["dusk 黄昏"],a:["sunrise 日出"],d:[],r:["sun 太阳","dusk 黄昏","evening 傍晚","sky 天空"],c:["sunset 指太阳落下；dusk 指天色变暗的黄昏"]},
+ co:[["at sunset","日落时","The boat returns at sunset."],["sunset over","……上的日落","Sunset over the hills is stunning."],["before sunset","日落前","We arrived before sunset."]],
+ ie:{r:[["Sunset comes early in winter.","冬天日落很早。"],["The sunset was orange.","日落是橙色的。"]],w:[["The cruise includes a sunset dinner.","游轮含日落晚餐。"],["Sunset views attract visitors.","日落景色吸引游客。"]],s:[["Let's watch the sunset.","我们看日落吧。"],["It's after sunset.","日落之后了。"]]}},
+{w:"eclipse",ipa:"/ɪˈklɪps/",pos:"n.",cn:"日食；月食",scene:"右上一个天体遮住另一个的交叠",
+ rel:{s:[],a:[],d:["eclipsed adj. 被遮掩的"],r:["solar 太阳的","lunar 月球的","sun 太阳","moon 月亮"],c:["eclipse 指天体遮掩；solar eclipse 日食，lunar eclipse 月食"]},
+ co:[["a solar eclipse","日食","A solar eclipse darkened the sky."],["a lunar eclipse","月食","A lunar eclipse turned the moon red."],["total eclipse","全食","The total eclipse lasted minutes."]],
+ ie:{r:[["A solar eclipse occurs rarely.","日食很少见。"],["The eclipse drew large crowds.","日食吸引大量人群。"]],w:[["The eclipse affected solar power output.","日食影响太阳能输出。"],["Scientists study eclipses.","科学家研究日食。"]],s:[["Did you see the eclipse?","你看日食了吗？"],["That was a lunar eclipse.","那是月食。"]]}},
+{w:"dusk",ipa:"/dʌsk/",pos:"n.",cn:"黄昏，傍晚",scene:"左上太阳落下后的昏暗天色",
+ rel:{s:["twilight 暮色"],a:["dawn 黎明"],d:["dusky adj. 昏暗的"],r:["sunset 日落","evening 傍晚","dark 黑暗","night 夜晚"],c:["dusk 指天色渐暗；sunset 指太阳落下的时刻"]},
+ co:[["at dusk","黄昏时","The lamps come on at dusk."],["from dawn to dusk","从早到晚","They work from dawn to dusk."],["dusk light","暮光","The dusk light is soft."]],
+ ie:{r:[["Bats appear at dusk.","蝙蝠黄昏时出现。"],["The sky turned grey at dusk.","黄昏时天空变灰。"]],w:[["Streetlights switch on at dusk.","路灯黄昏时亮起。"],["Work continues until dusk.","工作持续到黄昏。"]],s:[["We walked home at dusk.","我们黄昏时走回家。"],["It's getting dusk.","天快黑了。"]]}},
+{w:"heaven",ipa:"/ˈhevn/",pos:"n.",cn:"天堂；极乐（之地）；[the ~s] 天空",scene:"右上天体轨道上方的天空",
+ rel:{s:["paradise 天堂"],a:["hell 地狱"],d:["heavenly adj. 天上的"],r:["paradise 乐园","sky 天空","star 星","afterlife 来世"],c:["heaven 指天堂或天空；paradise 指乐园或极乐之地"]},
+ co:[["in heaven","在天堂","They believe she is in heaven."],["heaven on earth","人间天堂","The island is heaven on earth."],["the heavens","天空","The heavens were full of stars."]],
+ ie:{r:[["The heavens are clear tonight.","今晚天空晴朗。"],["The story describes heaven.","故事描述天堂。"]],w:[["The region is a heaven for hikers.","该地区是徒步者天堂。"],["The idea of heaven varies by culture.","天堂观念因文化而异。"]],s:[["It's heaven here.","这里像天堂。"],["Oh heavens!","天哪！"]]}},
+{w:"paradise",ipa:"/ˈpærədaɪs/",pos:"n.",cn:"天堂；乐园，福地",scene:"右侧肥沃农田构成的理想乐园",
+ rel:{s:["heaven 天堂","utopia 乌托邦"],a:["hell 地狱"],d:["paradisiacal adj. 天堂般的"],r:["heaven 天堂","ideal 理想","island 岛屿","garden 花园"],c:["paradise 指乐园或福地；heaven 多指宗教天堂"]},
+ co:[["a paradise for","……的天堂","The coast is a paradise for swimmers."],["paradise island","天堂岛","They visited a paradise island."],["earthly paradise","人间乐园","The valley is an earthly paradise."]],
+ ie:{r:[["The valley is a paradise for birds.","山谷是鸟类的乐园。"],["The garden was a paradise.","花园是片乐土。"]],w:[["The resort markets itself as paradise.","度假村把自己宣传为乐园。"],["The area is a paradise for investors.","该地区是投资者福地。"]],s:[["This place is paradise.","这地方是天堂。"],["It's a paradise for kids.","这是孩子的乐园。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

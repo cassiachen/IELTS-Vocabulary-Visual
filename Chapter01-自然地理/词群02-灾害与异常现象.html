@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 2</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#215f80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.meta{font-size:13px;color:var(--muted)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f7fafb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#215f80;stroke:#215f80}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.dot{fill:#8e9aa4}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 2 · 灾害与异常现象（原书 p.003）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Disasters and Anomalous Phenomena</div>
+      <h1>灾害与异常现象</h1>
+      <p>一张连贯的海岸剖面：从天空中的异常天气，到被暖海水波及的近岸，再到受损的聚落与温室。灾害的强弱沿天空的色带由浅入深，危及的方向用红色虚线箭头标出，热量的滞留画在玻璃温室内。</p>
+      <div class="goals">
+        <div class="goal"><b>灾害程度</b><span>mishap → calamity → catastrophic</span></div>
+        <div class="goal"><b>危及方向</b><span>endanger / jeopardise 指向谁</span></div>
+        <div class="goal"><b>异常与应对</b><span>El Niño、phenomenon、greenhouse</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 720" role="img" aria-label="海岸灾害与异常现象全景图，含11个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfeaf1"/><stop offset="1" stop-color="#f3f5f3"/></linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4cf"/><stop offset="1" stop-color="#3b7ea4"/></linearGradient>
+          <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c193" stop-opacity=".95"/><stop offset="1" stop-color="#dd815d" stop-opacity=".55"/></linearGradient>
+          <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8d8b9"/><stop offset="1" stop-color="#d4bf99"/></linearGradient>
+          <linearGradient id="sev" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7e6b0"/><stop offset=".34" stop-color="#f5c895"/><stop offset=".67" stop-color="#e98e6d"/><stop offset="1" stop-color="#c75a4b"/></linearGradient>
+          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf5f7" stop-opacity=".92"/><stop offset="1" stop-color="#bcd9df" stop-opacity=".72"/></linearGradient>
+          <radialGradient id="sunG"><stop offset="0" stop-color="#ffe7a3"/><stop offset="1" stop-color="#f4c65f"/></radialGradient>
+          <pattern id="grain" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".8" fill="#b39c72" opacity=".35"/><circle cx="12" cy="11" r=".7" fill="#b39c72" opacity=".28"/></pattern>
+          <pattern id="brick" width="20" height="10" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#efe0c9"/><path d="M0 0h20M0 10h20M10 0v10" stroke="#d6c1a2" stroke-width=".8" fill="none"/></pattern>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c14136"/></marker>
+          <marker id="as" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dda13d"/></marker>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="cloudShadow" x="-20%" y="-40%" width="140%" height="190%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#4a6272" flood-opacity=".22"/></filter>
+        </defs>
+
+        <rect width="1200" height="720" fill="url(#sky)"/>
+
+        <g opacity=".65">
+          <circle cx="1052" cy="78" r="30" fill="url(#sunG)"/>
+          <g stroke="#e9bf62" stroke-width="2" stroke-linecap="round">
+            <path d="M1052 32v-9M1052 133v9M1006 78h-9M1107 78h9M1020 46l-6-6M1090 116l6 6M1020 110l-6 6M1090 40l6-6"/>
+          </g>
+        </g>
+
+        <g filter="url(#cloudShadow)">
+          <ellipse cx="352" cy="86" rx="112" ry="30" fill="#93a8b6"/>
+          <circle cx="288" cy="80" r="34" fill="#9fb2be"/>
+          <circle cx="348" cy="64" r="44" fill="#8ea4b3"/>
+          <circle cx="412" cy="80" r="37" fill="#9fb2be"/>
+          <ellipse cx="352" cy="96" rx="128" ry="20" fill="#8499a8"/>
+        </g>
+        <g stroke="#78a6c0" stroke-width="1.6" stroke-linecap="round" opacity=".8">
+          <path d="M292 118l-8 26M330 122l-8 28M368 120l-8 26M404 116l-8 24M258 114l-6 22M440 114l-6 22"/>
+        </g>
+
+        <text x="140" y="218" font-size="11" fill="#6c7885" letter-spacing="1.2">SEVERITY · 灾害程度</text>
+        <rect x="140" y="228" width="920" height="10" rx="5" fill="url(#sev)"/>
+        <g fill="#fff" stroke="#c75a4b" stroke-width="1">
+          <circle cx="182" cy="233" r="4.5"/><circle cx="460" cy="233" r="4.5"/><circle cx="760" cy="233" r="4.5"/><circle cx="1058" cy="233" r="4.5"/>
+        </g>
+        <g font-size="10" fill="#6c7885" text-anchor="middle"><text x="182" y="256">轻微</text><text x="460" y="256">中等</text><text x="760" y="256">严重</text><text x="1058" y="256">灾难性</text></g>
+
+        <path d="M0 268 Q160 258 330 270 T700 266 Q900 258 1200 268 L1200 470 L0 470Z" fill="url(#sea)"/>
+        <g stroke="#dff0f6" stroke-width="1.4" fill="none" opacity=".5">
+          <path d="M40 310q26-7 52 0t52 0M210 330q26-7 52 0t52 0M430 300q26-7 52 0t52 0M560 350q26-7 52 0t52 0"/>
+          <path d="M90 410q30-8 60 0t60 0M300 440q30-8 60 0t60 0M480 420q30-8 60 0t60 0"/>
+        </g>
+        <path d="M52 344q104-30 206-4t162-10l-4 122q-152 24-356 2z" fill="url(#warm)"/>
+        <g stroke="#d36c4c" stroke-width="2" fill="none" opacity=".9">
+          <path d="M118 330q-16-34 4-58" marker-end="url(#ar)"/>
+          <path d="M206 320q-14-36 6-64" marker-end="url(#ar)"/>
+          <path d="M296 332q-16-32 2-56" marker-end="url(#ar)"/>
+        </g>
+
+        <path d="M0 468q180-14 336 4t332-4q168-16 532 8v244H0z" fill="url(#sand)"/>
+        <path d="M0 468q180-14 336 4t332-4q168-16 532 8v244H0z" fill="url(#grain)"/>
+        <path d="M0 470q180-14 336 4t332-4q168-16 532 8" fill="none" stroke="#f5ead3" stroke-width="3"/>
+
+        <g>
+          <path d="M700 470l16-118h142l14 118z" fill="#f3e8d5" stroke="#bda887" stroke-width="1.5"/>
+          <path d="M700 470l16-118h142l14 118z" fill="url(#brick)" opacity=".55"/>
+          <path d="M706 352l72-38 88 38-8 8-80-34-66 34z" fill="#b4745c" stroke="#8f5a47" stroke-width="1.5"/>
+          <path d="M770 316l30-14 20 12-22 6z" fill="#c98a6d" stroke="#8f5a47" stroke-width="1"/>
+          <rect x="730" y="390" width="34" height="42" fill="#9ec3cf" stroke="#7796a3" stroke-width="1.5"/>
+          <path d="M730 390l34 42M764 390l-34 42" stroke="#f3fafb" stroke-width="1"/>
+          <rect x="800" y="404" width="30" height="66" fill="#a8815f" stroke="#84634a" stroke-width="1.5"/>
+          <path d="M746 366l-10 22 14 10-12 20" stroke="#9d8870" stroke-width="1.6" fill="none"/>
+          <path d="M818 366l8 18-10 12" stroke="#9d8870" stroke-width="1.6" fill="none"/>
+          <g transform="translate(864,452) rotate(-14)">
+            <path d="M0 0V-74" stroke="#8d704c" stroke-width="9" stroke-linecap="round"/>
+            <path d="M0-48l-26-20M0-58l24-22" stroke="#8d704c" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="-30" cy="-72" r="19" fill="#7d9a6a"/><circle cx="28" cy="-84" r="20" fill="#86a471"/><circle cx="2" cy="-92" r="17" fill="#799767"/>
+          </g>
+        </g>
+
+        <g>
+          <path d="M944 452l14-108h148l14 108z" fill="url(#glass)" stroke="#7ba3b0" stroke-width="2"/>
+          <g stroke="#9cbec8" stroke-width="1.3" fill="none">
+            <path d="M968 344v108M1018 344v108M1068 344v108M958 380h150M952 414h162"/>
+            <path d="M944 452l14-108M1106 452l-14-108"/>
+          </g>
+          <path d="M980 450q6-34 0-52M1000 450q-6-30 0-50M1040 450q6-32 0-50M1074 450q-6-30 0-48" fill="none" stroke="#6e9a5b" stroke-width="3"/>
+          <path d="M966 440h132" stroke="#9d8b68" stroke-width="3"/>
+          <g stroke="#dfa63f" stroke-width="2" stroke-dasharray="7 5" fill="none">
+            <path d="M1052 112L1006 344" marker-end="url(#as)"/>
+            <path d="M1082 128L1060 344" marker-end="url(#as)"/>
+          </g>
+          <g stroke="#c46b3e" stroke-width="2" fill="none">
+            <path d="M984 372q38 16 76 0" marker-end="url(#ar)"/>
+            <path d="M1060 408q-38 16-76 0" marker-end="url(#ar)"/>
+          </g>
+        </g>
+
+        <g>
+          <path d="M390 396Q540 388 690 402" stroke="#c14136" stroke-width="2.4" stroke-dasharray="9 6" fill="none" marker-end="url(#ar)"/>
+          <path d="M706 448Q822 440 940 452" stroke="#c14136" stroke-width="2.4" stroke-dasharray="9 6" fill="none" marker-end="url(#ar)"/>
+        </g>
+
+        <g fill="#a99a80" stroke="#88795f" stroke-width=".8">
+          <ellipse cx="150" cy="606" rx="22" ry="12"/><ellipse cx="196" cy="622" rx="18" ry="10"/><ellipse cx="240" cy="602" rx="24" ry="13"/>
+          <ellipse cx="288" cy="626" rx="17" ry="9"/><ellipse cx="332" cy="604" rx="21" ry="11"/><ellipse cx="376" cy="628" rx="16" ry="9"/>
+          <ellipse cx="120" cy="638" rx="19" ry="10"/><ellipse cx="214" cy="652" rx="16" ry="8"/>
+        </g>
+        <g fill="#fff" opacity=".35"><ellipse cx="144" cy="601" rx="9" ry="3"/><ellipse cx="234" cy="597" rx="10" ry="3"/></g>
+
+        <g>
+          <rect x="806" y="534" width="228" height="126" rx="8" fill="#fff" stroke="#dbe2e8"/>
+          <text x="820" y="554" font-size="10" fill="#6c7885" letter-spacing=".8">AFTER THE STORM · 灾后清理</text>
+          <path d="M872 586v36a24 24 0 0 0 48 0v-36" fill="none" stroke="#c14136" stroke-width="12" stroke-linecap="round"/>
+          <rect x="866" y="574" width="14" height="26" fill="#ccd2d7" stroke="#9aa4ac"/>
+          <rect x="912" y="574" width="14" height="26" fill="#ccd2d7" stroke="#9aa4ac"/>
+          <g stroke="#9aa4ac" stroke-width="3" stroke-linecap="round"><path d="M898 562v16M908 558v18M886 562v16"/></g>
+          <path d="M888 552q-8-10 0-18" stroke="#c14136" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+          <text x="950" y="640" font-size="10" fill="#6c7885">铁钉被吸起</text>
+        </g>
+
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M206 156L182 223"/>
+          <path class="leader" d="M498 156L460 223"/>
+          <path class="leader" d="M1000 158L1058 223"/>
+          <path class="leader" d="M336 74L352 96"/>
+          <path class="leader" d="M148 314L208 366"/>
+          <path class="leader" d="M536 322L596 398"/>
+          <path class="leader" d="M720 440L800 445"/>
+          <path class="leader" d="M744 264L790 318"/>
+          <path class="leader" d="M1054 258L1052 336"/>
+          <path class="leader" d="M190 578L210 600"/>
+          <path class="leader" d="M960 522L924 574"/>
+        </g>
+        <g fill="#8e9aa4"><circle cx="182" cy="223" r="2.5"/><circle cx="460" cy="223" r="2.5"/><circle cx="1058" cy="223" r="2.5"/><circle cx="352" cy="96" r="2.5"/><circle cx="208" cy="366" r="2.5"/><circle cx="596" cy="398" r="2.5"/><circle cx="800" cy="445" r="2.5"/><circle cx="790" cy="318" r="2.5"/><circle cx="1052" cy="336" r="2.5"/><circle cx="210" cy="600" r="2.5"/><circle cx="924" cy="574" r="2.5"/></g>
+
+        <g class="tag" data-word="mishap" transform="translate(150,128)"><rect width="112" height="30" rx="5"/><text x="10" y="19">mishap</text></g>
+        <g class="tag" data-word="calamity" transform="translate(438,128)"><rect width="120" height="30" rx="5"/><text x="10" y="19">calamity</text></g>
+        <g class="tag" data-word="catastrophic" transform="translate(844,128)"><rect width="140" height="30" rx="5"/><text x="10" y="19">catastrophic</text></g>
+        <g class="tag" data-word="phenomenon" transform="translate(258,38)"><rect width="138" height="30" rx="5"/><text x="10" y="19">phenomenon</text></g>
+        <g class="tag" data-word="El Niño" transform="translate(56,288)"><rect width="104" height="30" rx="5"/><text x="10" y="19">El Niño</text></g>
+        <g class="tag" data-word="endanger" transform="translate(466,296)"><rect width="116" height="30" rx="5"/><text x="10" y="19">endanger</text></g>
+        <g class="tag" data-word="jeopardise" transform="translate(584,418)"><rect width="124" height="30" rx="5"/><text x="10" y="19">jeopardise</text></g>
+        <g class="tag" data-word="destructive" transform="translate(690,238)"><rect width="128" height="30" rx="5"/><text x="10" y="19">destructive</text></g>
+        <g class="tag" data-word="greenhouse" transform="translate(982,232)"><rect width="132" height="30" rx="5"/><text x="10" y="19">greenhouse</text></g>
+        <g class="tag" data-word="pebble" transform="translate(112,550)"><rect width="92" height="30" rx="5"/><text x="10" y="19">pebble</text></g>
+        <g class="tag" data-word="magnet" transform="translate(916,492)"><rect width="96" height="30" rx="5"/><text x="10" y="19">magnet</text></g>
+
+        <g font-size="10" fill="#6c7885">
+          <path d="M36 690h34" stroke="#c14136" stroke-width="2" stroke-dasharray="7 4"/><text x="78" y="693">危及方向</text>
+          <path d="M160 690h34" stroke="#dda13d" stroke-width="2"/><text x="202" y="693">太阳辐射</text>
+          <path d="M282 690h34" stroke="#c46b3e" stroke-width="2"/><text x="324" y="693">热量滞留</text>
+          <text x="1120" y="693">原书 p.003</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。色带由浅到深表示灾害程度，红色虚线指向被危及的对象。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"mishap",ipa:"/ˈmɪshæp/",pos:"n.",cn:"小灾难",scene:"天空色带最左一段，程度轻微的事故",
+ rel:{s:["accident 事故","minor incident 小事件"],a:["catastrophe 大灾难（程度相对）"],d:[],r:["disaster","calamity","misfortune 不幸"],c:["mishap 程度轻；calamity 与 catastrophe 程度重"]},
+ co:[["a minor mishap","一次小事故","The trip passed off without a single mishap."],["a slight mishap","一点小意外","A slight mishap delayed the train for ten minutes."],["without mishap","平安无事","The whole expedition was completed without mishap."]],
+ ie:{r:[["The journey continued without mishap despite the storm warning.","尽管有风暴预警，旅程仍平安完成。"],["What began as a minor mishap developed into a serious problem.","起初的小意外后来变成了严重问题。"]],w:[["Minor mishaps should be reported before they become serious.","小事故应在变严重前上报。"],["The company tries to deal with every mishap transparently.","公司力求公开处理每一起小事故。"]],s:[["We had a small mishap on the way here, but nothing serious.","我们来这儿的路上出了点小意外，不过不严重。"],["Nothing went wrong apart from one small mishap.","除了一次小意外，一切顺利。"]]}},
+{w:"catastrophic",ipa:"/ˌkætəˈstrɒfɪk/",pos:"adj.",cn:"灾难性的",scene:"天空色带最右一段，颜色最深的一级",
+ rel:{s:["devastating 毁灭性的","disastrous 灾难性的"],a:["minor 轻微的"],d:["catastrophe n. 大灾难","catastrophically adv. 灾难性地"],r:["calamity","destructive","damage 破坏"],c:["catastrophic 是形容词；catastrophe 是名词"]},
+ co:[["catastrophic damage","灾难性破坏","The storm caused catastrophic damage to the coastline."],["catastrophic failure","灾难性故障","A catastrophic failure shut down the whole system."],["catastrophic consequences","灾难性后果","Ignoring the warning could have catastrophic consequences."]],
+ ie:{r:[["The report describes the flood as catastrophic for local farmers.","报告把这场洪水描述为对当地农民是灾难性的。"],["A catastrophic collapse of the ice shelf was recorded that year.","那年记录到冰架的灾难性崩塌。"]],w:[["Failure to prepare for disasters can have catastrophic consequences.","不做好灾害准备可能带来灾难性后果。"],["Governments must act before the damage becomes catastrophic.","政府必须在破坏变得灾难性之前行动。"]],s:[["The effects were catastrophic for the whole village.","影响对整个村庄是灾难性的。"],["It was a catastrophic decision, in my view.","在我看来，那是个灾难性的决定。"]]}},
+{w:"calamity",ipa:"/kəˈlæmɪti/",pos:"n.",cn:"灾难，不幸的事",scene:"天空色带中偏右一段，强调不幸的事件",
+ rel:{s:["disaster 灾难","misfortune 不幸"],a:["fortune 幸运（语义相对）"],d:["calamitous adj. 灾难性的"],r:["mishap","catastrophic","tragedy 悲剧"],c:["calamity 侧重不幸遭遇；catastrophe 侧重毁灭性规模"]},
+ co:[["a natural calamity","自然灾害","Earthquakes are among the worst natural calamities."],["a series of calamities","一连串灾祸","The region suffered a series of calamities."],["financial calamity","财务灾难","The closure was a financial calamity for the town."]],
+ ie:{r:[["The novel follows a family through a series of calamities.","这部小说讲述一家经历一连串不幸。"],["Locals still remember the calamity of the great flood.","当地人仍记得那场大洪灾。"]],w:[["A single calamity can undo years of development work.","一场灾难就能毁掉多年的发展成果。"],["Communities need savings to recover from a calamity.","社区需要储蓄以便从灾难中恢复。"]],s:[["For the village it was a real calamity.","对村子来说，那是一场真正的灾难。"],["Losing all my documents felt like a calamity at the time.","当时丢失全部文件感觉像一场灾难。"]]}},
+{w:"endanger",ipa:"/ɪnˈdeɪndʒə/",pos:"v.",cn:"使遭受危险，危及",scene:"从暖海水域指向聚落的红色虚线箭头",
+ rel:{s:["jeopardise 危及","threaten 威胁"],a:["protect 保护","safeguard 保障"],d:["endangerment n. 危害","endangered adj. 濒危的"],r:["jeopardise","hazard 隐患","risk 风险"],c:["endangered species 指濒危物种，endanger 的宾语常是人或生态"]},
+ co:[["endanger wildlife","危及野生动物","Rising temperatures endanger wildlife in the region."],["endanger lives","危及生命","Reckless driving endangers lives."],["be endangered by","受到……的威胁","The species is endangered by habitat loss."]],
+ ie:{r:[["Coastal development endangers the nesting sites of seabirds.","海岸开发危及海鸟的筑巢地。"],["The rise in sea level endangers low-lying islands.","海平面上升危及低洼岛屿。"]],w:[["Policies that ignore the environment endanger future generations.","忽视环境的政策会危及后代。"],["We should protect wetlands instead of endangering them.","我们应保护湿地，别让它们陷入危险。"]],s:[["Plastic waste endangers marine animals.","塑料垃圾危及海洋动物。"],["Smoking really endangers your health.","吸烟确实危害你的健康。"]]}},
+{w:"jeopardise",ipa:"/ˈdʒepədaɪz/",pos:"v.",cn:"危害，危及",scene:"从受损海岸指向农田的红色虚线箭头",
+ rel:{s:["endanger 危及","threaten 威胁"],a:["secure 保障"],d:["jeopardy n. 危险"],r:["endanger","risk 风险","safety 安全"],c:["jeopardise 为英式拼写，美式拼写为 jeopardize；名词均为 jeopardy"]},
+ co:[["jeopardise the future","危及未来","Debt could jeopardise the future of the project."],["jeopardise safety","危害安全","Poor maintenance can jeopardise safety."],["jeopardise chances","断送机会","A late application may jeopardise your chances."]],
+ ie:{r:[["Flooding could jeopardise the harvest in the south.","洪水可能危及南方的收成。"],["The delay jeopardised the whole research schedule.","延误危及整个研究进度。"]],w:[["Short-term profit should not jeopardise long-term safety.","短期利益不应危害长期安全。"],["Cutting the budget may jeopardise the quality of teaching.","削减预算可能危及教学质量。"]],s:[["Being late might jeopardise my chances of getting the job.","迟到可能断送我得到这份工作的机会。"],["I don't want to jeopardise my place on the course.","我不想让自己的课程名额处于危险中。"]]}},
+{w:"destructive",ipa:"/dɪˈstrʌktɪv/",pos:"adj.",cn:"破坏性的，有害的",scene:"墙体开裂、屋顶掀开的受损房屋与倒下的树",
+ rel:{s:["devastating 毁灭性的","damaging 有害的"],a:["constructive 建设性的"],d:["destroy v. 破坏","destruction n. 破坏"],r:["catastrophic","damage 损害","impact 影响"],c:["destructive 破坏性的；constructive 建设性的，前缀含义相反"]},
+ co:[["destructive power","破坏力","The storm revealed the destructive power of the sea."],["destructive behaviour","破坏性行为","Destructive behaviour needs to be addressed early."],["destructive effects","有害影响","The report examines the destructive effects of erosion."]],
+ ie:{r:[["The article analyses the destructive effects of the wildfire.","文章分析了野火的破坏性影响。"],["Wind is the most destructive force in this region.","风是该地区最具破坏力的力量。"]],w:[["Unchecked urban growth can be destructive to wetlands.","不受控制的城市扩张会破坏湿地。"],["We need constructive policies rather than destructive ones.","我们需要建设性的政策。破坏性的政策解决不了问题。"]],s:[["The wind was incredibly destructive.","那场风破坏力极大。"],["It was a destructive storm, but nobody was hurt.","那是一场破坏性风暴，不过没人受伤。"]]}},
+{w:"El Niño",ipa:"/el ˈniːnjəʊ/",pos:"n.",cn:"厄尔尼诺现象（赤道附近东太平洋水域大范围海水反常增温、鱼群大量死亡的现象）",scene:"近岸海面的橙色暖水区与上升暖气流",
+ rel:{s:[],a:["La Niña 拉尼娜现象（海水异常降温）"],d:[],r:["phenomenon","climate anomaly 气候异常","monsoon 季风","fish stock 鱼群资源"],c:["El Niño 指海水异常增温；La Niña 指异常降温，两者方向相反"]},
+ co:[["an El Niño event","一次厄尔尼诺事件","An El Niño event changed rainfall patterns across the region."],["during El Niño","在厄尔尼诺期间","Fish catches fall during El Niño."],["El Niño-related flooding","厄尔尼诺相关洪灾","The country faced El Niño-related flooding."]],
+ ie:{r:[["El Niño warms the eastern Pacific and alters weather far inland.","厄尔尼诺使东太平洋变暖，并改变远处内陆的天气。"],["The study links El Niño to changes in fish populations.","该研究把厄尔尼诺与鱼群数量变化联系起来。"]],w:[["Governments should plan ahead for El Niño events.","政府应提前为厄尔尼诺事件做好准备。"],["El Niño can damage harvests and raise food prices.","厄尔尼诺会损害收成并推高粮价。"]],s:[["My country often has floods during El Niño.","我的国家在厄尔尼诺期间常有洪水。"],["People talk about El Niño when the weather is strange.","天气反常时，人们会谈到厄尔尼诺。"]]}},
+{w:"greenhouse",ipa:"/ˈɡriːnhaʊs/",pos:"n.",cn:"温室，暖房",scene:"右侧玻璃温室，金色虚线为太阳辐射，橙色弧线为滞留的热量",
+ rel:{s:["glasshouse 温室"],a:[],d:["greenhouse effect 温室效应（相关短语）"],r:["carbon dioxide","emission 排放","climate change 气候变化"],c:["greenhouse 是名词「温室」；greenhouse effect 是短语「温室效应」"]},
+ co:[["greenhouse gas","温室气体","Carbon dioxide is the best-known greenhouse gas."],["greenhouse effect","温室效应","The greenhouse effect keeps the Earth warm."],["in a greenhouse","在温室里","Tomatoes grow well in a greenhouse."]],
+ ie:{r:[["Greenhouse gases trap heat in the lower atmosphere.","温室气体把热量滞留于低层大气。"],["The article explains how a greenhouse is ventilated.","文章解释温室如何通风。"]],w:[["Countries should cut greenhouse gas emissions gradually.","各国应逐步削减温室气体排放。"],["The greenhouse effect is a natural process made stronger by human activity.","温室效应是自然过程，人类活动使其增强。"]],s:[["We grow herbs in a small greenhouse at home.","我们在家的小温室里种香草。"],["Cars produce greenhouse gases, so I cycle when I can.","汽车产生温室气体，所以我尽量骑车。"]]}},
+{w:"phenomenon",ipa:"/fɪˈnɒmɪnən/",pos:"n.",cn:"现象",scene:"天空中异常聚集的乌云与降雨，统领整幅异常天气",
+ rel:{s:["occurrence 发生的事","event 事件"],a:[],d:["phenomena 复数","phenomenal adj. 非凡的"],r:["El Niño","climate pattern 气候模式","observation 观察"],c:["phenomenon 单数，phenomena 复数；phenomenal 在口语中常表示极好的"]},
+ co:[["a natural phenomenon","自然现象","Aurora is a natural phenomenon."],["a common phenomenon","常见现象","Remote work has become a common phenomenon."],["explain the phenomenon","解释这一现象","Scientists still debate how to explain the phenomenon."]],
+ ie:{r:[["The article describes a rare weather phenomenon.","文章描述了一种罕见天气现象。"],["This phenomenon has been observed in several regions.","这一现象已在多个地区被观察到。"]],w:[["Urban heat is a phenomenon that planners can no longer ignore.","城市热岛是规划者不能再忽视的现象。"],["The report examines the phenomenon of rural migration.","报告考察了乡村人口迁移这一现象。"]],s:[["It's a strange phenomenon, but it happens every year.","这是一种奇怪的现象，不过每年都会发生。"],["I've read about this phenomenon online.","我在网上读到过这种现象。"]]}},
+{w:"pebble",ipa:"/ˈpebəl/",pos:"n.",cn:"鹅卵石",scene:"前景海滩上散落的圆形小石",
+ rel:{s:["stone 石头"],a:[],d:["pebbly adj. 铺满鹅卵石的"],r:["beach 海滩","gravel 沙砾","rock 岩石"],c:["pebble 指被水磨圆的卵石；rock 泛指岩石，大小和形状不同"]},
+ co:[["a smooth pebble","光滑的鹅卵石","She picked up a smooth pebble from the shore."],["a pebble beach","鹅卵石海滩","The coast here is a pebble beach."],["a handful of pebbles","一把鹅卵石","The child held a handful of pebbles."]],
+ ie:{r:[["The beach is covered with rounded pebbles.","海滩覆盖着圆润的鹅卵石。"],["Pebbles on the shore record the movement of waves.","岸上的鹅卵石记录了海浪的运动。"]],w:[["The path was surfaced with local pebbles.","小路用当地鹅卵石铺成。"],["Pebble beaches erode more slowly than sandy ones.","鹅卵石海滩比沙滩侵蚀得慢。"]],s:[["We skipped pebbles across the water.","我们打水漂。"],["The beach is all pebbles, so it hurts to walk barefoot.","海滩全是鹅卵石，光脚走会疼。"]]}},
+{w:"magnet",ipa:"/ˈmægnɪt/",pos:"n.",cn:"磁铁，吸铁石",scene:"右下角灾后清理框中的 U 形磁铁，正吸起散落的铁钉",
+ rel:{s:[],a:[],d:["magnetic adj. 磁性的","magnetism n. 磁性"],r:["magnetic field 磁场","attraction 吸引","iron 铁"],c:["magnet 是名词；magnetic 是形容词，拼写和词性不同"]},
+ co:[["a strong magnet","强力磁铁","A strong magnet can lift heavy iron objects."],["magnetic field","磁场","The magnetic field is strongest near the poles."],["magnetic attraction","磁力吸引","Magnetic attraction holds the pieces together."]],
+ ie:{r:[["The device uses a magnet to separate iron from waste.","该设备用磁铁把铁从废料中分离出来。"],["Researchers mapped the magnetic field around the object.","研究者绘制了该物体周围的磁场。"]],w:[["Recycling plants use magnets to sort metal waste.","回收站用磁铁分拣金属废料。"],["The plan has a strong magnetic appeal for young investors.","该计划对年轻投资者有很强吸引力。"]],s:[["I use a magnet to pick up the nails I drop.","我用磁铁捡起掉落的钉子。"],["The fridge magnet is a souvenir from my trip.","冰箱贴是我旅行的纪念品。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

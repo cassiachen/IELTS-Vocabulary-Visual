@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 8</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 8 · 地表形态与气候（原书 p.009）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Surface Forms and Climate</div>
+      <h1>地表形态与气候</h1>
+      <p>画面从海洋浅滩过渡到陆地剖面，用形态对照串起一组形容词：深浅、平坦与陡峭、光滑与粗糙、沙质与多石、垂直崖壁与平行层理，还有伸入海中的半岛与阻隔两岸的狭窄海峡。天空部分区分当下的天气与长期的气候，并用地表薄层标出 superficial 的表层含义。</p>
+      <div class="goals">
+        <div class="goal"><b>深浅与质地</b><span>shallow / superficial / sandy / stony</span></div>
+        <div class="goal"><b>形态与线条</b><span>flat / smooth / rough / vertical / steep / parallel / narrow</span></div>
+        <div class="goal"><b>地理单元</b><span>Oceania / mainland / peninsula</span></div>
+        <div class="goal"><b>气候与天气</b><span>climate / weather</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="地表形态与气候剖面图，含16个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7eaf3"/><stop offset=".62" stop-color="#eef1f0"/><stop offset="1" stop-color="#f5f1e7"/></linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd9e6"/><stop offset="1" stop-color="#4f8dab"/></linearGradient>
+          <linearGradient id="shallowSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe7ea"/><stop offset="1" stop-color="#93c3c6"/></linearGradient>
+          <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2e4c2"/><stop offset="1" stop-color="#dbc493"/></linearGradient>
+          <linearGradient id="plain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d9a9"/><stop offset="1" stop-color="#9fb582"/></linearGradient>
+          <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8845c"/><stop offset="1" stop-color="#6e553e"/></linearGradient>
+          <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa3ab"/><stop offset="1" stop-color="#697680"/></linearGradient>
+          <linearGradient id="cliffG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#87939c"/><stop offset="1" stop-color="#5e6c77"/></linearGradient>
+          <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbe8f2"/><stop offset="1" stop-color="#7fbcd4"/></linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f2c25a"/></radialGradient>
+          <pattern id="sandDot" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".9" fill="#b49a63" opacity=".6"/><circle cx="10" cy="9" r=".8" fill="#b49a63" opacity=".5"/></pattern>
+          <pattern id="strata" width="18" height="12" patternUnits="userSpaceOnUse"><path d="M0 6h18" stroke="#4c5a64" stroke-width="1" opacity=".35"/></pattern>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+        </defs>
+
+        <!-- 天空 -->
+        <rect width="1200" height="760" fill="url(#sky)"/>
+        <!-- 天气：太阳、云、雨 -->
+        <g transform="translate(150,128)">
+          <circle r="26" fill="url(#sun)"/>
+          <g stroke="#e8b94a" stroke-width="3" stroke-linecap="round"><path d="M0-34v-8M0 34v8M-34 0h-8M34 0h8M-24-24l-6-6M24-24l6-6M-24 24l-6 6M24 24l6 6"/></g>
+        </g>
+        <g transform="translate(250,150)">
+          <g fill="#fff" opacity=".92"><ellipse cx="0" cy="0" rx="40" ry="14"/><ellipse cx="-16" cy="-8" rx="22" ry="12"/><ellipse cx="14" cy="-10" rx="26" ry="14"/></g>
+          <g stroke="#6f9fc0" stroke-width="2.4" stroke-linecap="round" opacity=".8"><path d="M-18 20l-4 14M0 20l-4 14M18 20l-4 14"/></g>
+        </g>
+        <!-- 气候带示意 -->
+        <g>
+          <rect x="430" y="86" width="470" height="30" rx="4" fill="#fff" opacity=".55" stroke="#dbe2e8"/>
+          <rect x="434" y="90" width="150" height="22" fill="#9fd0e6" opacity=".85"/>
+          <rect x="588" y="90" width="150" height="22" fill="#cfe0a0" opacity=".85"/>
+          <rect x="742" y="90" width="152" height="22" fill="#e9c98d" opacity=".85"/>
+          <g font-size="10" fill="#4b5a64"><text x="452" y="105">寒</text><text x="646" y="105">温</text><text x="804" y="105">热</text></g>
+        </g>
+        <!-- Oceania 虚线框 -->
+        <rect x="1006" y="70" width="150" height="96" rx="6" fill="#fff" opacity=".28" stroke="#8d7cbe" stroke-width="1.5" stroke-dasharray="6 5"/>
+        <g fill="#8d7cbe" opacity=".55"><circle cx="1044" cy="128" r="4"/><circle cx="1078" cy="146" r="3"/><circle cx="1108" cy="120" r="3.5"/><circle cx="1132" cy="140" r="3"/></g>
+
+        <!-- 海洋 与 浅海 -->
+        <path d="M0 300h430v460H0z" fill="url(#sea)"/>
+        <path d="M0 300h180q30 120 8 220-16 74-24 240H0z" fill="url(#shallowSea)" opacity=".9"/>
+        <path d="M0 300h430" stroke="#f4fbfd" stroke-width="2.5" opacity=".85"/>
+        <g fill="none" stroke="#fff" stroke-width="1" opacity=".18"><path d="M20 340q30-8 60 0t60 0M40 400q30-8 60 0t60 0M20 470q30-8 60 0t60 0"/></g>
+        <!-- 海底浅滩轮廓 -->
+        <path d="M0 470q60-30 120-6 60 24 120-10" fill="none" stroke="#7fb0b6" stroke-width="1.6" opacity=".7"/>
+
+        <!-- 半岛：伸入海中的陆地 -->
+        <path d="M430 300q-40 6-78 34-30 22-22 40 10 18 48 12 44-8 76-40 12-12-24-46z" fill="url(#plain)" stroke="#8fa272" stroke-width="1.5"/>
+        <!-- 狭窄海峡：半岛与下方小岛之间的窄水道 -->
+        <path d="M330 374q34 12 74 4" fill="none" stroke="#bfe0ec" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+        <path d="M298 392q40-6 84 4-40 16-84-4z" fill="url(#rock)" opacity=".9"/>
+
+        <!-- 陆地主体与剖面 -->
+        <path d="M430 300q60 8 120 8 60 0 120 22 70 26 130 26 60 0 110-30 40-24 90-20l200 0v454H430z" fill="url(#plain)"/>
+        <!-- 沙质海滩 -->
+        <path d="M430 300q60 8 120 8 34 0 68 8l-8 26q-38-10-78-10-58 0-112-8z" fill="url(#sand)"/>
+        <path d="M430 300q60 8 120 8 34 0 68 8l-8 26q-38-10-78-10-58 0-112-8z" fill="url(#sandDot)"/>
+        <!-- 地表薄层 superficial -->
+        <path d="M618 336q60 2 120 22 70 26 130 26 60 0 110-30l6 18q-56 32-122 32-64 0-134-26-56-20-114-22z" fill="url(#soil)" opacity=".9"/>
+        <!-- 平坦平原 -->
+        <path d="M620 338q50 4 96 20" fill="none" stroke="#7f9a63" stroke-width="2"/>
+        <!-- 光滑河床 -->
+        <path d="M716 360q28 22 78 28 40 4 74 0" fill="none" stroke="url(#river)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M716 360q28 22 78 28 40 4 74 0" fill="none" stroke="#eaf6fa" stroke-width="1.8" stroke-linecap="round" opacity=".6"/>
+        <!-- 粗糙乱石地表 -->
+        <g fill="#8d979e" stroke="#6a767f" stroke-width="1">
+          <path d="M770 372l14-10 12 12-10 8z"/><path d="M800 380l12-8 10 10-12 6z"/><path d="M742 368l10-8 9 9-9 7z"/>
+        </g>
+        <!-- 陡坡 -->
+        <path d="M858 392l64 118" fill="none" stroke="url(#cliffG)" stroke-width="18" stroke-linecap="round" opacity=".9"/>
+        <path d="M858 392l64 118" fill="none" stroke="#aeb8bf" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+        <!-- 垂直崖壁 -->
+        <path d="M1000 318v220" fill="none" stroke="url(#cliffG)" stroke-width="22" stroke-linecap="butt"/>
+        <path d="M996 318v220" fill="none" stroke="#b6c0c6" stroke-width="2" opacity=".5"/>
+        <!-- 平行层理山体 -->
+        <path d="M1024 396q60-30 116-26 40 2 60 20v370h-176z" fill="url(#rock)"/>
+        <path d="M1024 396q60-30 116-26 40 2 60 20v370h-176z" fill="url(#strata)"/>
+        <!-- 多石坡 -->
+        <g fill="#7d8890" stroke="#5e6b75" stroke-width="1">
+          <path d="M900 520l20-12 16 16-18 12z"/><path d="M944 546l18-10 14 14-16 10z"/><path d="M880 566l16-10 12 12-14 8z"/>
+        </g>
+
+        <!-- 引线 -->
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M126 82L150 102"/>
+          <path class="leader" d="M380 82L470 100"/>
+          <path class="leader" d="M1064 122L1044 128"/>
+          <path class="leader" d="M444 190L382 288"/>
+          <path class="leader" d="M88 262L150 372"/>
+          <path class="leader" d="M336 366L364 378"/>
+          <path class="leader" d="M438 410L460 322"/>
+          <path class="leader" d="M540 292L560 340"/>
+          <path class="leader" d="M656 316L706 376"/>
+          <path class="leader" d="M770 280L784 378"/>
+          <path class="leader" d="M886 262L890 400"/>
+          <path class="leader" d="M1010 292L1000 330"/>
+          <path class="leader" d="M1122 382L1116 430"/>
+          <path class="leader" d="M652 482L700 402"/>
+          <path class="leader" d="M914 496L922 536"/>
+          <path class="leader" d="M746 690L720 590"/>
+        </g>
+        <g fill="#8e9aa4">
+          <circle cx="150" cy="102" r="2.5"/><circle cx="470" cy="100" r="2.5"/><circle cx="1044" cy="128" r="2.5"/>
+          <circle cx="382" cy="288" r="2.5"/><circle cx="150" cy="372" r="2.5"/><circle cx="364" cy="378" r="2.5"/>
+          <circle cx="460" cy="322" r="2.5"/><circle cx="560" cy="340" r="2.5"/><circle cx="706" cy="376" r="2.5"/>
+          <circle cx="784" cy="378" r="2.5"/><circle cx="890" cy="400" r="2.5"/><circle cx="1000" cy="330" r="2.5"/>
+          <circle cx="1116" cy="430" r="2.5"/><circle cx="700" cy="402" r="2.5"/><circle cx="922" cy="536" r="2.5"/>
+          <circle cx="720" cy="590" r="2.5"/>
+        </g>
+
+        <!-- 标签 -->
+        <g class="tag" data-word="weather" transform="translate(86,52)"><rect width="80" height="30" rx="5"/><text x="10" y="19">weather</text></g>
+        <g class="tag" data-word="climate" transform="translate(340,52)"><rect width="80" height="30" rx="5"/><text x="10" y="19">climate</text></g>
+        <g class="tag" data-word="Oceania" transform="translate(1014,92)"><rect width="100" height="30" rx="5"/><text x="10" y="19">Oceania</text></g>
+        <g class="tag" data-word="peninsula" transform="translate(392,160)"><rect width="104" height="30" rx="5"/><text x="10" y="19">peninsula</text></g>
+        <g class="tag" data-word="shallow" transform="translate(46,232)"><rect width="84" height="30" rx="5"/><text x="10" y="19">shallow</text></g>
+        <g class="tag" data-word="narrow" transform="translate(296,336)"><rect width="80" height="30" rx="5"/><text x="10" y="19">narrow</text></g>
+        <g class="tag" data-word="sandy" transform="translate(364,410)"><rect width="76" height="30" rx="5"/><text x="10" y="19">sandy</text></g>
+        <g class="tag" data-word="flat" transform="translate(500,262)"><rect width="56" height="30" rx="5"/><text x="10" y="19">flat</text></g>
+        <g class="tag" data-word="smooth" transform="translate(616,286)"><rect width="80" height="30" rx="5"/><text x="10" y="19">smooth</text></g>
+        <g class="tag" data-word="rough" transform="translate(736,250)"><rect width="68" height="30" rx="5"/><text x="10" y="19">rough</text></g>
+        <g class="tag" data-word="steep" transform="translate(852,232)"><rect width="68" height="30" rx="5"/><text x="10" y="19">steep</text></g>
+        <g class="tag" data-word="vertical" transform="translate(966,262)"><rect width="88" height="30" rx="5"/><text x="10" y="19">vertical</text></g>
+        <g class="tag" data-word="parallel" transform="translate(1080,352)"><rect width="86" height="30" rx="5"/><text x="10" y="19">parallel</text></g>
+        <g class="tag" data-word="superficial" transform="translate(600,452)"><rect width="104" height="30" rx="5"/><text x="10" y="19">superficial</text></g>
+        <g class="tag" data-word="stony" transform="translate(878,466)"><rect width="72" height="30" rx="5"/><text x="10" y="19">stony</text></g>
+        <g class="tag" data-word="mainland" transform="translate(700,660)"><rect width="92" height="30" rx="5"/><text x="10" y="19">mainland</text></g>
+
+        <g font-size="10">
+          <rect x="40" y="738" width="300" height="16" rx="3" fill="#fff" opacity=".7"/>
+          <rect x="1090" y="738" width="70" height="16" rx="3" fill="#fff" opacity=".7"/>
+          <text x="46" y="750" fill="#5b6873">形态形容词对照地表形态，地理单元按原书释义标注</text>
+          <text x="1100" y="750" fill="#5b6873">原书 p.009</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。海陆剖面用形态对照标注深浅、平坦陡峭、光滑粗糙、沙质多石、垂直与平行；天空区分天气与气候，半岛、海峡与大陆各按原书释义对应。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"shallow",ipa:"/ˈʃæləʊ/",pos:"adj.",cn:"浅的；肤浅的，浅薄的",scene:"左侧水色较浅的浅海区",
+ rel:{s:["not deep 不深的"],a:["deep 深的"],d:["shallowly adv. 浅地"],r:["deep","beach","coast","water 水"],c:["shallow 多指水浅；superficial 指表层或肤浅"]},
+ co:[["shallow water","浅水","Children played in the shallow water."],["shallow sea","浅海","The shallow sea is rich in fish."],["a shallow argument","肤浅的论点","The article offers a shallow argument."]],
+ ie:{r:[["The boat moved into shallow water near the shore.","船驶入岸边浅水区。"],["Shallow lakes warm up quickly in summer.","浅湖夏天升温很快。"]],w:[["Shallow coastal waters are easily polluted.","浅海沿岸水域容易被污染。"],["The report gives only a shallow analysis.","报告只给出肤浅的分析。"]],s:[["The pool is shallow enough to stand in.","泳池浅到可以站着。"],["His knowledge of the topic is shallow.","他对这个话题了解肤浅。"]]}},
+{w:"superficial",ipa:"/ˌsuːpəˈfɪʃəl/",pos:"adj.",cn:"表皮的，表层的",scene:"陆地表面薄薄的一层表土",
+ rel:{s:["surface 表面的","outer 外层的"],a:["deep 深刻的","profound 深刻的"],d:["superficially adv. 表面地"],r:["shallow","surface 表面","layer 层","soil 土壤"],c:["superficial 强调表层或肤浅；shallow 多指水浅"]},
+ co:[["superficial layer","表层","The superficial layer is dry."],["superficial damage","表面损伤","The car had only superficial damage."],["a superficial understanding","肤浅的理解","He has a superficial understanding of the issue."]],
+ ie:{r:[["The wound was superficial and healed quickly.","伤口很浅，很快愈合。"],["The change appears superficial rather than structural.","这变化只停留在表面，并未触及结构。"]],w:[["Policy must address root causes, not superficial symptoms.","政策须处理根源，不能只顾表面症状。"],["A superficial fix will not solve the problem.","表面修补无法解决问题。"]],s:[["It was only a superficial cut.","只是表皮划伤。"],["Her interest in the subject seemed superficial.","她对这个话题的兴趣似乎很肤浅。"]]}},
+{w:"flat",ipa:"/flæt/",pos:"adj.",cn:"平坦的；扁平的；单调的",scene:"海岸后方开阔的平坦平原",
+ rel:{s:["level 水平的","even 平坦的"],a:["uneven 不平的","hilly 多丘的"],d:["flatten v. 使变平"],r:["smooth","rough","plain 平原","surface 表面"],c:["flat 指表面平坦；smooth 强调光滑无阻"]},
+ co:[["flat land","平地","The farm sits on flat land."],["flat surface","平面","Place the book on a flat surface."],["a flat voice","单调的声音","She read in a flat voice."]],
+ ie:{r:[["The region is flat and easy to farm.","该地区地势平坦，易于耕作。"],["Flat terrain makes cycling pleasant.","平坦地形让骑行愉快。"]],w:[["Flat land is easier to build on.","平地更易建设。"],["The proposal received a flat refusal.","提议遭到断然拒绝。"]],s:[["The road was flat all the way.","这条路一路平坦。"],["The battery has gone flat.","电池没电了。"]]}},
+{w:"smooth",ipa:"/smuːð/",pos:"adj.",cn:"光滑的；平稳的；流畅的",scene:"平原间平滑流淌的河床水面",
+ rel:{s:["even 平滑的","sleek 光滑的"],a:["rough 粗糙的"],d:["smoothly adv. 平滑地"],r:["flat","rough","surface 表面","flow 流动"],c:["smooth 指表面光滑或过程顺畅；flat 只强调平坦"]},
+ co:[["a smooth surface","光滑表面","The stone has a smooth surface."],["a smooth ride","平稳的旅程","The train offered a smooth ride."],["smooth flow","顺畅流动","The design allows smooth flow."]],
+ ie:{r:[["The river has a smooth flow through the valley.","河水流过山谷十分平稳。"],["The new road gives a smooth ride.","新路行车平稳。"]],w:[["A smooth process saves both time and money.","顺畅的流程节省时间和成本。"],["The plan needs a smooth transition.","计划需要平稳过渡。"]],s:[["The paper feels smooth.","这纸摸起来很光滑。"],["The flight was very smooth.","飞行非常平稳。"]]}},
+{w:"rough",ipa:"/rʌf/",pos:"adj.",cn:"粗糙的；粗略的",scene:"河床旁凹凸不平的乱石地表",
+ rel:{s:["coarse 粗糙的","uneven 不平的"],a:["smooth 光滑的"],d:["roughly adv. 粗略地"],r:["smooth","stony","surface 表面","estimate 估计"],c:["rough 指表面粗糙或数据粗略；stony 专指多石"]},
+ co:[["a rough surface","粗糙表面","The bark has a rough surface."],["a rough estimate","粗略估计","A rough estimate puts the cost at 500."],["rough terrain","崎岖地形","They crossed rough terrain."]],
+ ie:{r:[["The path was rough and hard to walk on.","小路崎岖难行。"],["The sea became rough in the storm.","风暴中海面变得汹涌。"]],w:[["A rough estimate is enough for planning.","粗略估计足够用于规划。"],["The area has rough terrain and few roads.","该地区地形崎岖、道路稀少。"]],s:[["My hands got rough from the work.","干活把手弄粗糙了。"],["We had a rough crossing.","我们渡海过程很颠簸。"]]}},
+{w:"sandy",ipa:"/ˈsændi/",pos:"adj.",cn:"铺满沙的；含沙的",scene:"海岸边布满颗粒的沙质海滩",
+ rel:{s:[],a:["stony 多石的"],d:["sand n. 沙"],r:["stony","beach 海滩","coast 海岸","soil 土壤"],c:["sandy 指铺满沙的；stony 指多石的"]},
+ co:[["a sandy beach","沙滩","The children played on a sandy beach."],["sandy soil","沙质土","Sandy soil drains quickly."],["sandy desert","沙质沙漠","The region is a sandy desert."]],
+ ie:{r:[["The coast has long sandy beaches.","海岸有长长的沙滩。"],["Sandy soil does not hold water well.","沙质土保水能力差。"]],w:[["Sandy areas need careful water management.","沙质地区需谨慎管理用水。"],["The beach is wide and sandy.","海滩宽阔且多沙。"]],s:[["We walked on the sandy shore.","我们走在沙岸上。"],["The ground felt sandy underfoot.","脚下地面满是沙。"]]}},
+{w:"stony",ipa:"/ˈstəʊni/",pos:"adj.",cn:"石头的；多石的",scene:"山坡上散布碎石的多石地段",
+ rel:{s:["rocky 多岩石的"],a:["sandy 多沙的"],d:["stone n. 石头"],r:["sandy","rough","hill 山丘","ground 地面"],c:["stony 指多石的；rocky 多指布满大块岩石"]},
+ co:[["stony ground","多石地面","The path runs over stony ground."],["a stony hill","石头山","The stony hill is hard to climb."],["a stony stare","冷漠的凝视","She gave him a stony stare."]],
+ ie:{r:[["The field is stony and hard to plough.","田里多石，难以耕作。"],["A stony path led up the hill.","石头小路通向山顶。"]],w:[["Stony soil limits what farmers can grow.","多石土壤限制农民种植。"],["The route crosses stony ground.","路线穿过多石地带。"]],s:[["The ground was stony under our feet.","脚下地面多石。"],["He gave a stony look.","他冷冷地看了一眼。"]]}},
+{w:"vertical",ipa:"/ˈvɜːtɪkəl/",pos:"adj.",cn:"垂直的，直立的",scene:"中部近乎垂直的崖壁",
+ rel:{s:["upright 直立的"],a:["horizontal 水平的"],d:["vertically adv. 垂直地"],r:["horizontal","steep","cliff 悬崖","line 线"],c:["vertical 指与地面成直角；steep 指坡度大但未必垂直"]},
+ co:[["a vertical line","垂直线","Draw a vertical line on the page."],["vertical cliff","垂直峭壁","The vertical cliff is dangerous."],["vertical position","直立位置","Keep the bottle in a vertical position."]],
+ ie:{r:[["The rock face is almost vertical.","岩壁近乎垂直。"],["Vertical lines dominate the design.","设计中垂直线条占主导。"]],w:[["The building has a striking vertical facade.","建筑有醒目的垂直立面。"],["Vertical farming saves space.","垂直农业节省空间。"]],s:[["Hold the pole vertical.","把杆子竖直。"],["The wall was completely vertical.","墙完全是垂直的。"]]}},
+{w:"steep",ipa:"/stiːp/",pos:"adj.",cn:"陡峭的，陡直的",scene:"垂直崖旁坡度很大的山坡",
+ rel:{s:["sheer 陡峭的"],a:["gentle 平缓的","gradual 渐缓的"],d:["steeply adv. 陡峭地"],r:["vertical","slope 斜坡","hill 山","gradient 坡度"],c:["steep 指坡度大；vertical 指完全垂直"]},
+ co:[["a steep slope","陡坡","The steep slope is hard to climb."],["steep hill","陡峭的山","We cycled up a steep hill."],["a steep increase","急剧增长","There was a steep increase in prices."]],
+ ie:{r:[["The path becomes steep near the top.","小路接近山顶时变陡。"],["Steep slopes are prone to erosion.","陡坡易受侵蚀。"]],w:[["The plan faces a steep rise in costs.","计划面临成本急升。"],["Steep hills make farming difficult.","陡峭山丘使耕作困难。"]],s:[["The climb was steep but short.","攀登很陡但距离短。"],["Prices took a steep jump.","价格急升。"]]}},
+{w:"parallel",ipa:"/ˈpærəlel/",pos:"n. adj. v.",cn:"平行线；相似之物；相似之处；平行的；与……相似；比得上",scene:"右侧山体内平行排列的沉积层理",
+ rel:{s:["side by side 并排的"],a:["perpendicular 垂直的","intersecting 相交的"],d:["parallelism n. 平行"],r:["vertical","line 线","layer 层","similarity 相似"],c:["parallel 指平行或相似；similar 只表示相似，不含平行义"]},
+ co:[["parallel lines","平行线","The two lines are parallel."],["in parallel","并行地","The tasks were run in parallel."],["a parallel case","相似案例","The report draws a parallel case."]],
+ ie:{r:[["The rock shows parallel layers of sediment.","岩石呈现平行的沉积层。"],["The two roads run parallel to the coast.","两条路与海岸平行。"]],w:[["The project ran in parallel with the pilot study.","项目与试点研究并行。"],["There are clear parallels between the two cases.","两个案例有明显相似之处。"]],s:[["The lines are parallel.","这些线是平行的。"],["His case is parallel to ours.","他的情况与我们相似。"]]}},
+{w:"narrow",ipa:"/ˈnærəʊ/",pos:"adj. n. v.",cn:"狭窄的；有局限的；海峡；变窄",scene:"半岛与岛屿之间狭窄的海峡水道",
+ rel:{s:["thin 窄的"],a:["wide 宽的","broad 宽阔的"],d:["narrowly adv. 勉强地"],r:["strait 海峡","channel 水道","wide","gap 缺口"],c:["narrow 作名词指海峡；strait 更常用于地理海峡名"]},
+ co:[["a narrow street","狭窄街道","The narrow street is crowded."],["narrow down","缩小范围","We narrowed down the options."],["a narrow strait","狭窄海峡","The boat passed a narrow strait."]],
+ ie:{r:[["The channel narrows between the two lands.","水道在两块陆地之间变窄。"],["A narrow street leads to the market.","一条窄街通向市场。"]],w:[["We need to narrow the scope of the study.","我们需要缩小研究范围。"],["The gap between the two groups is narrowing.","两组之间的差距正在缩小。"]],s:[["The road is too narrow for two cars.","路太窄，过不了两辆车。"],["We narrowly missed the train.","我们差点错过火车。"]]}},
+{w:"Oceania",ipa:"/ˌəʊʃiˈeɪniə/",pos:"n.",cn:"大洋洲",scene:"右上方虚线框标出的大洋洲区域",
+ rel:{s:[],a:[],d:["Oceanian adj. 大洋洲的"],r:["continent 洲","Pacific 太平洋","island 岛屿","Australia 澳大利亚"],c:["Oceania 指大洋洲；Pacific 指太平洋"]},
+ co:[["Oceania region","大洋洲地区","The Oceania region includes many islands."],["Oceania and Asia","大洋洲与亚洲","Trade links Oceania and Asia."],["islands of Oceania","大洋洲岛屿","The islands of Oceania are scattered."]],
+ ie:{r:[["Oceania spans a vast area of the Pacific.","大洋洲横跨广阔的太平洋。"],["Oceania includes Australia and New Zealand.","大洋洲包括澳大利亚和新西兰。"]],w:[["Oceania faces rising sea levels.","大洋洲面临海平面上升。"],["Tourism matters to many Oceania islands.","旅游业对大洋洲许多岛屿很重要。"]],s:[["I studied the map of Oceania.","我研究过大洋洲地图。"],["Oceania has many island nations.","大洋洲有许多岛国。"]]}},
+{w:"mainland",ipa:"/ˈmeɪnlənd/",pos:"n.",cn:"大陆，本土",scene:"右侧连成大片的陆地主体",
+ rel:{s:["continent 大陆"],a:["island 岛屿"],d:[],r:["peninsula 半岛","island 岛屿","coast 海岸","continent 大陆"],c:["mainland 强调本土或大陆主体；continent 指大洲"]},
+ co:[["the mainland","本土","He moved to the mainland."],["mainland coast","大陆海岸","The mainland coast is long."],["from the island to the mainland","从岛屿到大陆","Ferries run from the island to the mainland."]],
+ ie:{r:[["The peninsula joins the mainland in the south.","半岛在南部与大陆相连。"],["Most people live on the mainland.","多数人住在本土。"]],w:[["Goods are shipped from the mainland to the islands.","货物从大陆运往岛屿。"],["The mainland market is much larger.","大陆市场大得多。"]],s:[["We took a ferry to the mainland.","我们坐渡轮去大陆。"],["He grew up on the mainland.","他在本土长大。"]]}},
+{w:"peninsula",ipa:"/pəˈnɪnsjələ/",pos:"n.",cn:"半岛",scene:"左侧伸入海中的舌状陆地",
+ rel:{s:[],a:[],d:["peninsular adj. 半岛的"],r:["mainland","coast 海岸","sea 海","island 岛屿"],c:["peninsula 指三面环水的陆地；island 指四面环水的岛"]},
+ co:[["a narrow peninsula","狭长半岛","A narrow peninsula sticks into the sea."],["peninsula coast","半岛海岸","The peninsula coast is rocky."],["on the peninsula","在半岛上","The town lies on the peninsula."]],
+ ie:{r:[["The peninsula extends far into the sea.","半岛远远伸入海中。"],["The peninsula is joined to the mainland.","半岛与大陆相连。"]],w:[["The peninsula needs better sea defences.","半岛需要更好的海防。"],["Tourism is growing on the peninsula.","半岛旅游业在增长。"]],s:[["We drove around the peninsula.","我们绕半岛开车。"],["The peninsula has lovely beaches.","半岛有漂亮的海滩。"]]}},
+{w:"climate",ipa:"/ˈklaɪmət/",pos:"n.",cn:"气候；风气，思潮，环境",scene:"天空中并列的寒温热气候带",
+ rel:{s:[],a:[],d:["climatic adj. 气候的"],r:["weather","temperature 温度","region 地区","season 季节"],c:["climate 指长期气候；weather 指短期天气"]},
+ co:[["a warm climate","温暖气候","The island has a warm climate."],["climate change","气候变化","Climate change affects us all."],["a dry climate","干燥气候","The region has a dry climate."]],
+ ie:{r:[["The climate here is mild all year.","这里全年气候温和。"],["Climate zones are shown on the map.","地图上标出气候带。"]],w:[["Climate change requires urgent action.","气候变化需要紧急行动。"],["The city has a humid subtropical climate.","这座城市属亚热带湿润气候。"]],s:[["I prefer a cool climate.","我喜欢凉爽的气候。"],["The climate here suits olives.","这里气候适合种橄榄。"]]}},
+{w:"weather",ipa:"/ˈweðə/",pos:"n.",cn:"天气，气象",scene:"天空中的太阳、云与降雨",
+ rel:{s:[],a:[],d:[],r:["climate","rain 雨","sun 太阳","forecast 预报"],c:["weather 指短期天气；climate 指长期气候"]},
+ co:[["good weather","好天气","We had good weather for the trip."],["weather forecast","天气预报","The weather forecast says rain."],["in bad weather","在恶劣天气中","Ships stay in port in bad weather."]],
+ ie:{r:[["The weather changed suddenly in the afternoon.","下午天气突变。"],["Bad weather delayed the flight.","恶劣天气延误了航班。"]],w:[["The weather report predicts heavy rain.","天气预报预测大雨。"],["Extreme weather events are increasing.","极端天气事件在增加。"]],s:[["What is the weather like today?","今天天气怎么样？"],["The weather is lovely today.","今天天气很好。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

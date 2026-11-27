@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 2</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 2 植物研究 · 词群 2 · 遗传与变异（原书 p.022）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Mutation and Variation</div>
+      <h1>遗传与变异</h1>
+      <p>画面是一张植物遗传与育种的剖面图。左上细胞核里画出双螺旋，一处碱基改变用红点标出；中部三朵颜色不同的花并排，展示同一物种内的差异与多样；右侧两株亲本花经箭头汇成一株子代花。画面中段依次是分类树、繁殖循环和进化时间轴。下方田地里，波浪曲线表示产量起伏，左端荒地被开垦，中部犁出田垄，右端撒下种子。</p>
+      <div class="goals"><div class="goal"><b>变异与多样</b><span>mutation / variation / diversity / hybridisation</span></div>
+        <div class="goal"><b>分类与繁衍</b><span>classify / reproduce / evolve</span></div>
+        <div class="goal"><b>农事动作</b><span>fluctuate / reclaim / cultivate / sow</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="植物遗传与育种场景图，含11个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f3ea"/><stop offset="1" stop-color="#faf7ed"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b09a72"/><stop offset="1" stop-color="#7d6849"/></linearGradient><linearGradient id="field" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9c9a0"/><stop offset="1" stop-color="#b9a274"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<text x="40" y="42" font-size="13" fill="#6f8f78" font-weight="600">遗传与变异</text>
+<path d="M118 37H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(175,178)"><circle r="90" fill="#ece5f5" stroke="#b9a8d4" stroke-width="2"/><circle r="76" fill="#f6f2fb" stroke="#d5cae8" stroke-width="1"/><g fill="none" stroke-width="3.5" stroke-linecap="round"><path d="M-34 -58 Q34 -30 -34 0 Q-102 30 -34 58" stroke="#8e7ab5"/><path d="M34 -58 Q-34 -30 34 0 Q102 30 34 58" stroke="#c98ca8"/></g><g stroke="#c9b9dd" stroke-width="2"><path d="M-22 -44H22"/><path d="M8 -22H-8"/><path d="M-34 0H34"/><path d="M-8 22H8"/><path d="M22 44H-22"/></g><circle cx="8" cy="-22" r="10" fill="#e05c5c" opacity=".28"/><circle cx="8" cy="-22" r="5" fill="#d94848"/><path d="M8 -38v-8M8 -6v8M-8 -22h-8M24 -22h8" stroke="#d94848" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M390 258H585" stroke="#bcd0b6" stroke-width="2"/>
+<g transform="translate(415,190)"><path d="M0 68V0" stroke="#6f9a6d" stroke-width="4"/><path d="M0 34 q-16 -10 -22 -4 q10 12 22 4" fill="#7fae70"/><ellipse cx="0" cy="-22" rx="9" ry="17" fill="#d97b7b" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-22" rx="9" ry="17" fill="#d97b7b" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-22" rx="9" ry="17" fill="#d97b7b" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-22" rx="9" ry="17" fill="#d97b7b" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-22" rx="9" ry="17" fill="#d97b7b" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g>
+<g transform="translate(485,182)"><path d="M0 76V0" stroke="#6f9a6d" stroke-width="4"/><path d="M0 38 q-16 -10 -22 -4 q10 12 22 4" fill="#7fae70"/><ellipse cx="0" cy="-24" rx="9" ry="19" fill="#a47bc0" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-24" rx="9" ry="19" fill="#a47bc0" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-24" rx="9" ry="19" fill="#a47bc0" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-24" rx="9" ry="19" fill="#a47bc0" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-24" rx="9" ry="19" fill="#a47bc0" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g>
+<g transform="translate(555,196)"><path d="M0 62V0" stroke="#6f9a6d" stroke-width="4"/><path d="M0 31 q-16 -10 -22 -4 q10 12 22 4" fill="#7fae70"/><ellipse cx="0" cy="-20" rx="9" ry="15" fill="#e8c25c" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-20" rx="9" ry="15" fill="#e8c25c" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-20" rx="9" ry="15" fill="#e8c25c" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-20" rx="9" ry="15" fill="#e8c25c" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-20" rx="9" ry="15" fill="#e8c25c" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g>
+<text x="485" y="292" font-size="11" fill="#7d8c83" text-anchor="middle">同一物种里的差异</text>
+<g transform="translate(770,150)">
+<g transform="translate(0,0)"><g transform="translate(0,0)"><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#d97b7b" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#d97b7b" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#d97b7b" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#d97b7b" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#d97b7b" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g></g>
+<g transform="translate(150,0)"><g transform="translate(0,0)"><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#e8c25c" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#e8c25c" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#e8c25c" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#e8c25c" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-15" rx="9" ry="10" fill="#e8c25c" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g></g>
+<g stroke="#a9bda6" stroke-width="2.5" fill="none"><path d="M12 18Q30 70 62 82"/><path d="M138 18Q120 70 88 82"/></g>
+<path d="M75 78l-8 -12h16z" fill="#a9bda6"/>
+<g transform="translate(75,118)"><g transform="translate(0,0)"><ellipse cx="0" cy="-18" rx="9" ry="13" fill="#e09c76" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-18" rx="9" ry="13" fill="#e09c76" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-18" rx="9" ry="13" fill="#e09c76" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-18" rx="9" ry="13" fill="#e09c76" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-18" rx="9" ry="13" fill="#e09c76" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g></g>
+<text x="75" y="158" font-size="11" fill="#7d8c83" text-anchor="middle">亲本 → 子代</text>
+</g>
+<text x="40" y="345" font-size="13" fill="#6f8f78" font-weight="600">分类、繁殖与进化</text>
+<path d="M165 340H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(175,440)"><path d="M0 96V10" stroke="#7a5f45" stroke-width="7" stroke-linecap="round"/><g stroke="#7a5f45" stroke-width="4" fill="none" stroke-linecap="round"><path d="M0 30q-26 -6 -42 -26M0 30q0 -14 0 -30M0 30q26 -6 42 -26"/><path d="M0 96q-18 14 -34 22M0 96q18 14 34 22"/></g><circle cx="-42" cy="4" r="13" fill="#e8f2e2" stroke="#8fbf84" stroke-width="1.5"/><text x="-42" y="7" font-size="9" fill="#5b7a58" text-anchor="middle">sp</text><circle cx="0" cy="-20" r="13" fill="#e8f2e2" stroke="#8fbf84" stroke-width="1.5"/><text x="0" y="-17" font-size="9" fill="#5b7a58" text-anchor="middle">gen</text><circle cx="42" cy="4" r="13" fill="#e8f2e2" stroke="#8fbf84" stroke-width="1.5"/><text x="42" y="7" font-size="9" fill="#5b7a58" text-anchor="middle">fam</text></g>
+<g transform="translate(500,440)"><circle r="58" fill="#f4f8ef" stroke="#bcd0b6" stroke-width="2" stroke-dasharray="5 5"/><g transform="translate(0,-42)"><ellipse cx="0" cy="-7" rx="4" ry="6" fill="#e08fa0" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="4" ry="6" fill="#e08fa0" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="4" ry="6" fill="#e08fa0" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="4" ry="6" fill="#e08fa0" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="4" ry="6" fill="#e08fa0" transform="rotate(288)"/><circle r="3.5" fill="#f2c45c"/></g><circle cx="42" cy="0" r="10" fill="#d97b6c" stroke="#b85f52" stroke-width="1"/><path d="M42 -10q6 -8 12 -4" fill="none" stroke="#6f9a6d" stroke-width="2"/><ellipse cx="0" cy="42" rx="8" ry="11" fill="#d9c27a" stroke="#b09a5f" stroke-width="1"/><g transform="translate(-42,0)"><path d="M0 8V-4" stroke="#6f9a6d" stroke-width="3"/><path d="M0 -4q-12 -8 -16 -2q8 10 16 2M0 -4q12 -8 16 -2q-8 10 -16 2" fill="#7fae70"/></g><g fill="#9bb496"><path d="M30 -30l10 -6-2 11z"/><path d="M30 30l10 6-11 2z"/><path d="M-30 30l-10 6 11 2z"/><path d="M-30 -30l-10 -6 2 11z"/></g></g>
+<g transform="translate(875,440)"><path d="M-95 22H100" stroke="#9bb496" stroke-width="3"/><path d="M100 22l-12 -7v14z" fill="#9bb496"/><ellipse cx="-78" cy="14" rx="12" ry="7" fill="#7fae70"/><g stroke="#6f9a6d" stroke-width="2" fill="none"><path d="M-24 14V2M-24 14l-8 -8M-24 14l8 -8"/></g><g transform="translate(28,14)"><path d="M0 0V-24" stroke="#6f9a6d" stroke-width="2.5"/><g stroke="#7fae70" stroke-width="2"><path d="M0 -4l-12 -8M0 -4l12 -8M0 -12l-10 -8M0 -12l10 -8"/></g></g><g transform="translate(86,6)"><ellipse cx="0" cy="-9" rx="9" ry="4" fill="#d98fa0" transform="rotate(0)" opacity=".95"/><ellipse cx="0" cy="-9" rx="9" ry="4" fill="#d98fa0" transform="rotate(72)" opacity=".95"/><ellipse cx="0" cy="-9" rx="9" ry="4" fill="#d98fa0" transform="rotate(144)" opacity=".95"/><ellipse cx="0" cy="-9" rx="9" ry="4" fill="#d98fa0" transform="rotate(216)" opacity=".95"/><ellipse cx="0" cy="-9" rx="9" ry="4" fill="#d98fa0" transform="rotate(288)" opacity=".95"/><circle r="7" fill="#f2c45c" stroke="#d9a83f" stroke-width="1"/></g><g font-size="10" fill="#7d8c83" text-anchor="middle"><text x="-78" y="46"> algae</text><text x="-24" y="46">moss</text><text x="28" y="46">fern</text><text x="86" y="46">flower</text></g></g>
+<rect x="0" y="600" width="1200" height="160" fill="url(#soil2)"/>
+<path d="M0 600H1200" stroke="#8a7355" stroke-width="3"/>
+<g stroke="#9aa98a" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M40 600q-6 -24 -16 -34M40 600q6 -26 18 -36M76 600q-4 -18 -12 -26M76 600q8 -20 16 -28M112 600q-6 -22 -14 -30M112 600q7 -18 14 -26"/>
+</g>
+<g fill="none" stroke="#9c8059" stroke-width="2" opacity=".8">
+<path d="M250 624Q600 616 950 624"/>
+<path d="M250 654Q600 646 950 654"/>
+<path d="M250 684Q600 676 950 684"/>
+<path d="M250 714Q600 706 950 714"/>
+</g>
+<path d="M250 585q40 -26 80 0t80 0t80 0t80 0t80 0t80 0t80 0" fill="none" stroke="#c98ca8" stroke-width="2.5"/>
+<text x="330" y="566" font-size="11" fill="#a4768c">产量起伏</text>
+<g transform="translate(620,650)"><path d="M-26 -34L6 -8" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/><path d="M-26 -34h-10" stroke="#7a5f45" stroke-width="5" stroke-linecap="round"/><path d="M6 -8l26 20-30 6-12-12z" fill="#b9c6d0" stroke="#8b9aa6" stroke-width="1.5"/><path d="M2 18l-4 18h36" fill="none" stroke="#8b9aa6" stroke-width="2"/></g>
+<g transform="translate(990,620)">
+<path d="M-30 -46q30 6 44 30" fill="none" stroke="#b98a63" stroke-width="9" stroke-linecap="round"/>
+<g fill="#d9c27a"><circle cx="10" cy="-4" r="3"/><circle cx="26" cy="10" r="3"/><circle cx="42" cy="26" r="3"/><circle cx="0" cy="18" r="3"/><circle cx="34" cy="40" r="3"/></g>
+</g>
+<text x="40" y="736" font-size="11" fill="#7d8c83">开垦前的荒地</text>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M143 122L183 156"/><path class="leader" d="M441 126L415 170"/><path class="leader" d="M578 126L485 162"/><path class="leader" d="M866 122L845 232"/><path class="leader" d="M136 410L175 418"/><path class="leader" d="M466 410L500 395"/><path class="leader" d="M843 410L875 412"/><path class="leader" d="M295 650L330 585"/><path class="leader" d="M99 670L76 568"/><path class="leader" d="M614 722L625 662"/><path class="leader" d="M960 720L1010 646"/></g><g fill="#8e9aa4"><circle cx="183" cy="156" r="2.5"/><circle cx="415" cy="170" r="2.5"/><circle cx="485" cy="162" r="2.5"/><circle cx="845" cy="232" r="2.5"/><circle cx="175" cy="418" r="2.5"/><circle cx="500" cy="395" r="2.5"/><circle cx="875" cy="412" r="2.5"/><circle cx="330" cy="585" r="2.5"/><circle cx="76" cy="568" r="2.5"/><circle cx="625" cy="662" r="2.5"/><circle cx="1010" cy="646" r="2.5"/></g>
+<g class="tag" data-word="mutation" transform="translate(100,92)"><rect width="86" height="30" rx="5"/><text x="10" y="19">mutation</text></g><g class="tag" data-word="diversity" transform="translate(398,96)"><rect width="86" height="30" rx="5"/><text x="10" y="19">diversity</text></g><g class="tag" data-word="variation" transform="translate(535,96)"><rect width="86" height="30" rx="5"/><text x="10" y="19">variation</text></g><g class="tag" data-word="hybridisation" transform="translate(805,92)"><rect width="122" height="30" rx="5"/><text x="10" y="19">hybridisation</text></g><g class="tag" data-word="classify" transform="translate(95,380)"><rect width="82" height="30" rx="5"/><text x="10" y="19">classify</text></g><g class="tag" data-word="reproduce" transform="translate(420,380)"><rect width="92" height="30" rx="5"/><text x="10" y="19">reproduce</text></g><g class="tag" data-word="evolve" transform="translate(810,380)"><rect width="66" height="30" rx="5"/><text x="10" y="19">evolve</text></g><g class="tag" data-word="fluctuate" transform="translate(250,620)"><rect width="90" height="30" rx="5"/><text x="10" y="19">fluctuate</text></g><g class="tag" data-word="reclaim" transform="translate(60,640)"><rect width="78" height="30" rx="5"/><text x="10" y="19">reclaim</text></g><g class="tag" data-word="cultivate" transform="translate(570,692)"><rect width="88" height="30" rx="5"/><text x="10" y="19">cultivate</text></g><g class="tag" data-word="sow" transform="translate(935,690)"><rect width="50" height="30" rx="5"/><text x="10" y="19">sow</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">遗传与变异 · 细胞核 / 花群 / 分类繁殖进化 / 农事动作</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.22</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。细胞核对应 mutation，花群对应 variation、diversity，杂交箭头对应 hybridisation；中部依次对应 classify、reproduce、evolve；下方田地对应 fluctuate、reclaim、cultivate、sow。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"mutation",ipa:"/mjuːˈteɪʃn/",pos:"n.",cn:"突变，变异",scene:"左上细胞核里 DNA 链上被红点标出的碱基改变",
+ rel:{s:["change 变化"],a:[],d:["mutate v. 发生突变","mutant n. 突变体"],r:["gene 基因","DNA 脱氧核糖核酸","variation 变异","genetics 遗传学"],c:["mutation 指遗传物质发生改变；variant 指由此产生的变体"]},
+ co:[["genetic mutation","基因突变","A genetic mutation changed the flower colour."],["a mutation in a gene","基因中的一处突变","Scientists found a mutation in a gene."],["mutation rate","突变率","The mutation rate is low."]],
+ ie:{r:[["A mutation can change a plant's traits.","突变可以改变植物的性状。"],["The mutation occurred in a single gene.","突变发生在单个基因上。"]],w:[["Researchers tracked the mutation over generations.","研究者跨代追踪这处突变。"],["The mutation helped the species survive.","这处突变帮助物种存活。"]],s:[["It's a genetic mutation.","这是基因突变。"],["The mutation made it different.","突变让它变得不同。"]]}},
+{w:"variation",ipa:"/ˌveəriˈeɪʃn/",pos:"n.",cn:"变种；变异",scene:"花群中颜色与另两朵不同的那朵花",
+ rel:{s:["difference 差异","variant 变体"],a:[],d:["vary v. 变化","various adj. 各种各样的"],r:["diversity 多样性","mutation 突变","species 物种","trait 性状"],c:["variation 指同种内的差异；mutation 指基因层面的改变"]},
+ co:[["genetic variation","遗传变异","Genetic variation helps a population adapt."],["natural variation","自然变异","Natural variation exists within the species."],["variation in","在……方面的差异","There is variation in flower colour."]],
+ ie:{r:[["Variation occurs within a single species.","同一物种内部存在变异。"],["The flowers show clear variation in colour.","这些花在颜色上有明显差异。"]],w:[["The study measured genetic variation.","研究测量了遗传变异。"],["Variation in traits supports breeding.","性状变异支持育种。"]],s:[["There's lots of variation.","差异很多。"],["I noticed the variation.","我注意到了变异。"]]}},
+{w:"diversity",ipa:"/daɪˈvɜːsəti/",pos:"n.",cn:"多样性",scene:"中部三朵颜色各异的花并排展示",
+ rel:{s:["variety 多样性"],a:["uniformity 单一性"],d:["diverse adj. 多样的","diversify v. 使多样化"],r:["variation 变异","biodiversity 生物多样性","species 物种","ecosystem 生态系统"],c:["diversity 指种类的丰富程度；variation 指同类中的差别"]},
+ co:[["genetic diversity","遗传多样性","Genetic diversity protects the crop."],["species diversity","物种多样性","The region has high species diversity."],["crop diversity","作物多样性","Crop diversity reduces risk."]],
+ ie:{r:[["The garden has great flower diversity.","花园里花卉种类丰富。"],["Diversity makes the ecosystem stable.","多样性让生态系统稳定。"]],w:[["The report measures crop diversity.","报告衡量作物多样性。"],["Diversity in genes improves resilience.","基因多样性提升抗逆性。"]],s:[["I like the diversity here.","我喜欢这里的多样性。"],["There's more diversity now.","现在多样性更高了。"]]}},
+{w:"hybridisation",ipa:"/ˌhaɪbrɪdaɪˈzeɪʃn/",pos:"n.",cn:"杂交",scene:"右上两株亲本花通过箭头汇成一株子代花",
+ rel:{s:[],a:[],d:["hybridise v. 杂交","hybrid n. 杂交种"],r:["cross 杂交","breed 育种","species 物种","gene 基因"],c:["hybridisation 指不同品种或物种间交配；cross 指具体的杂交操作"]},
+ co:[["plant hybridisation","植物杂交","Plant hybridisation creates new varieties."],["natural hybridisation","自然杂交","Natural hybridisation happens in the wild."],["hybridisation between species","物种间杂交","Hybridisation between species is rare."]],
+ ie:{r:[["Hybridisation combines traits from two parents.","杂交把两个亲本的性状结合起来。"],["The flower resulted from hybridisation.","这朵花来自杂交。"]],w:[["Breeders use hybridisation to improve yield.","育种者用杂交提高产量。"],["The programme studies hybridisation in crops.","项目研究作物杂交。"]],s:[["It's a hybrid.","这是杂交品种。"],["They did hybridisation.","他们做了杂交。"]]}},
+{w:"classify",ipa:"/ˈklæsɪfaɪ/",pos:"v.",cn:"分类",scene:"中部按种、属、科分层排列的分类树",
+ rel:{s:["categorise 归类"],a:[],d:["classification n. 分类","class n. 类别"],r:["category 类别","species 物种","taxonomy 分类学","group 类群"],c:["classify 指按标准归入类别；sort 指按次序整理"]},
+ co:[["classify into","分成","Botanists classify plants into families."],["classify as","归为","The plant is classified as a herb."],["be classified according to","按照……分类","Species are classified according to their traits."]],
+ ie:{r:[["Scientists classify plants by their features.","科学家按特征给植物分类。"],["The tree shows how species are classified.","这棵树展示物种如何分类。"]],w:[["The samples were classified by genus.","样本按属分类。"],["Plants are classified into groups.","植物被分成不同类群。"]],s:[["How do you classify it?","你怎么给它分类？"],["I classify them by colour.","我按颜色分类。"]]}},
+{w:"reproduce",ipa:"/ˌriːprəˈdjuːs/",pos:"v.",cn:"繁殖",scene:"中部花、果、种子、芽首尾相接的循环圈",
+ rel:{s:["breed 繁殖"],a:[],d:["reproduction n. 繁殖","reproductive adj. 繁殖的"],r:["offspring 后代","seed 种子","flower 花","cycle 周期"],c:["reproduce 指生物产生后代；replicate 指复制或重复"]},
+ co:[["reproduce sexually","有性繁殖","The plant reproduces sexually."],["reproduce by seed","靠种子繁殖","Ferns reproduce by spores."],["reproduce offspring","繁殖后代","The pair reproduced offspring."]],
+ ie:{r:[["The plant reproduces by seed.","这种植物靠种子繁殖。"],["Cells reproduce by dividing.","细胞通过分裂繁殖。"]],w:[["The study explains how the species reproduces.","研究解释该物种如何繁殖。"],["Conditions affect how plants reproduce.","条件影响植物繁殖方式。"]],s:[["Plants reproduce in spring.","植物在春天繁殖。"],["It reproduces very fast.","它繁殖得很快。"]]}},
+{w:"evolve",ipa:"/ɪˈvɒlv/",pos:"v.",cn:"进化；发展，逐步形成",scene:"中部由藻到苔、蕨、花的时间轴",
+ rel:{s:["develop 发展"],a:[],d:["evolution n. 进化","evolutionary adj. 进化的"],r:["adapt 适应","species 物种","natural selection 自然选择","ancestor 祖先"],c:["evolve 指物种长期演变；develop 指个体或事物成长"]},
+ co:[["evolve into","进化成","The ancestor evolved into a new species."],["evolve from","由……演化而来","Flowers evolved from earlier plants."],["evolve over time","随时间演变","The trait evolved over time."]],
+ ie:{r:[["Plants evolved from simple ancestors.","植物由简单祖先演化而来。"],["The species evolved in isolation.","该物种在隔绝环境中进化。"]],w:[["The theory explains how species evolve.","该理论解释物种如何进化。"],["The design evolved through testing.","设计在测试中逐步改进。"]],s:[["It evolved over millions of years.","它经过数百万年进化。"],["How did it evolve?","它是怎样进化的？"]]}},
+{w:"fluctuate",ipa:"/ˈflʌktʃueɪt/",pos:"v.",cn:"波动，起伏",scene:"下方田地上方标示产量起伏的波浪曲线",
+ rel:{s:["vary 变化","swing 摆动"],a:["stabilise 稳定"],d:["fluctuation n. 波动"],r:["change 变化","unstable 不稳定的","yield 产量","cycle 周期"],c:["fluctuate 指在一定范围内反复变化；change 泛指任何改变"]},
+ co:[["fluctuate between","在……之间波动","The yield fluctuates between two levels."],["fluctuate around","围绕……起伏","Prices fluctuate around the average."],["fluctuate in price","价格波动","Seed prices fluctuate in price."]],
+ ie:{r:[["The crop yield fluctuates each year.","作物产量每年波动。"],["Temperatures fluctuate at night.","夜间温度起伏。"]],w:[["The data fluctuates within a narrow range.","数据在较小范围内波动。"],["Yields fluctuated after the drought.","干旱后产量出现波动。"]],s:[["It fluctuates a lot.","它波动很大。"],["The numbers fluctuate.","数字有起伏。"]]}},
+{w:"reclaim",ipa:"/rɪˈkleɪm/",pos:"v.",cn:"开垦，开拓，利用",scene:"下方田地左端由荒地杂草转为耕地",
+ rel:{s:["recover 收回"],a:[],d:["reclamation n. 开垦"],r:["land 土地","cultivate 耕作","waste 荒地","irrigate 灌溉"],c:["reclaim 指把荒地或未利用地转为可用；cultivate 指在地里耕作种植"]},
+ co:[["reclaim land","开垦土地","The village reclaimed land for farming."],["reclaim waste land","开垦荒地","They reclaimed waste land near the river."],["reclaim from the sea","填海造地","The port was reclaimed from the sea."]],
+ ie:{r:[["Farmers reclaimed the marsh for crops.","农民把沼泽开垦成农田。"],["The land was reclaimed decades ago.","这片土地几十年前被开垦。"]],w:[["The project reclaimed degraded soil.","项目改良了退化土壤。"],["They reclaimed land from the sea.","他们填海造地。"]],s:[["They reclaimed the land.","他们开垦了这块地。"],["We can reclaim it.","我们可以利用它。"]]}},
+{w:"cultivate",ipa:"/ˈkʌltɪveɪt/",pos:"v.",cn:"耕作；培养",scene:"下方田地中部的犁与整理好的田垄",
+ rel:{s:["grow 种植","farm 耕耘"],a:[],d:["cultivation n. 耕作","cultivated adj. 耕作的"],r:["soil 土壤","crop 作物","plough 犁","seed 种子"],c:["cultivate 指翻土种植或培育；grow 指植物自然生长"]},
+ co:[["cultivate land","耕地","They cultivate land on the hillside."],["cultivate crops","种植作物","The family cultivates crops for sale."],["cultivate soil","翻整土壤","Ploughs cultivate the soil."]],
+ ie:{r:[["The field is cultivated each spring.","这块田每年春天耕作。"],["Farmers cultivate the soil before sowing.","农民播种前翻整土壤。"]],w:[["The region cultivates wheat and barley.","该地区种植小麦和大麦。"],["The lab cultivates cells for research.","实验室培养细胞用于研究。"]],s:[["I cultivate tomatoes.","我种番茄。"],["They cultivate the land.","他们耕种这块地。"]]}},
+{w:"sow",ipa:"/səʊ/",pos:"v.",cn:"播种",scene:"下方田地右端手撒的种子落向田垄",
+ rel:{s:["scatter 撒播"],a:["harvest 收割"],d:["sowing n. 播种","seed n. 种子"],r:["seed 种子","plant 种植","harvest 收获","field 田地"],c:["sow 指把种子撒入土中；plant 指栽种幼苗或种子"]},
+ co:[["sow seeds","播种","Farmers sow seeds in spring."],["sow in spring","春天播种","Barley is sown in spring."],["sow the field","在田里播种","They sow the field by hand."]],
+ ie:{r:[["Seeds are sown in rows.","种子按行播下。"],["The seeds were sown last week.","种子上周播下。"]],w:[["The field was sown with wheat.","这块田播了小麦。"],["Early sowing improves the harvest.","早播有助于收成。"]],s:[["We sow seeds in April.","我们四月播种。"],["It's time to sow.","该播种了。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

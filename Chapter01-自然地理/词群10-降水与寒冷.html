@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 10</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 10 · 降水与寒冷（原书 p.011）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Precipitation and Cold</div>
+      <h1>降水与寒冷</h1>
+      <p>画面是一条横向天气剖面，雨与雪在同一片天空里过渡。左侧雷雨云翻涌，闪电划破云层，雷声向外扩散；中部雨量从倾盆大雨减到细雨，雨量计站在雨中；右侧气温降到冰点以下，冰雹散落，湖面一边消融滴水、一边结成冰面，寒风掠过雪原，两个人裹紧衣服发抖。降水强度与寒冷程度沿画面排开，词按各自的现象落到对应位置。</p>
+      <div class="goals">
+        <div class="goal"><b>雷与闪电</b><span>stormy / thunder / lightning</span></div>
+        <div class="goal"><b>降雨强弱</b><span>downpour / rainfall / sprinkle</span></div>
+        <div class="goal"><b>冰雪状态</b><span>hail / thaw / freeze / frigid</span></div>
+        <div class="goal"><b>寒冷反应</b><span>chill / tremble / shiver</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="降水与寒冷横向天气剖面图，含13个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c3cfdb"/><stop offset=".48" stop-color="#dde6ec"/><stop offset="1" stop-color="#eef3f7"/></linearGradient>
+          <linearGradient id="cloudDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8795a3"/><stop offset="1" stop-color="#637482"/></linearGradient>
+          <linearGradient id="cloudMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9b7c3"/><stop offset="1" stop-color="#8a9caa"/></linearGradient>
+          <linearGradient id="rain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb6cf"/><stop offset="1" stop-color="#6f9fbd"/></linearGradient>
+          <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd9e6"/><stop offset="1" stop-color="#8fb9cd"/></linearGradient>
+          <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4f8"/><stop offset="1" stop-color="#bcdae6"/></linearGradient>
+          <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6fafc"/><stop offset="1" stop-color="#dbe7ef"/></linearGradient>
+          <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d8a6e"/><stop offset="1" stop-color="#725f49"/></linearGradient>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <!-- 天空：左阴雨到右寒冷 -->
+        <rect width="1200" height="760" fill="url(#sky)"/>
+
+        <!-- 左侧雷雨云 -->
+        <g transform="translate(160,128)">
+          <g fill="url(#cloudDark)">
+            <ellipse cx="0" cy="0" rx="86" ry="30"/><ellipse cx="-40" cy="-16" rx="48" ry="28"/>
+            <ellipse cx="28" cy="-20" rx="56" ry="30"/><ellipse cx="66" cy="-6" rx="38" ry="22"/>
+          </g>
+          <g fill="#aab7c2" opacity=".55"><ellipse cx="-16" cy="-26" rx="40" ry="14"/><ellipse cx="36" cy="-30" rx="32" ry="12"/></g>
+        </g>
+        <!-- 闪电 -->
+        <path d="M198 176l-30 62 26-8-38 74 74-86-32 10 28-52z" fill="#f6d862" stroke="#e3b840" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- 雷声扩散弧 -->
+        <g fill="none" stroke="#7b8a97" stroke-width="2.2" stroke-linecap="round" opacity=".75">
+          <path d="M70 214q-16 22 0 44"/><path d="M50 206q-24 30 0 60"/><path d="M32 198q-32 38 0 76"/>
+        </g>
+
+        <!-- 中部降雨云 -->
+        <g transform="translate(590,110)">
+          <g fill="url(#cloudMid)">
+            <ellipse cx="0" cy="0" rx="72" ry="24"/><ellipse cx="-34" cy="-13" rx="40" ry="23"/>
+            <ellipse cx="26" cy="-16" rx="46" ry="25"/><ellipse cx="58" cy="-4" rx="32" ry="19"/>
+          </g>
+        </g>
+        <!-- 倾盆大雨 -->
+        <g stroke="url(#rain)" stroke-width="2.6" stroke-linecap="round" opacity=".85">
+          <path d="M500 138l-10 70M524 132l-10 82M548 138l-10 74M572 126l-10 92M596 134l-10 84M620 128l-10 94M644 136l-10 78M668 132l-10 86M692 140l-10 68"/>
+        </g>
+        <!-- 细雨 -->
+        <g stroke="#a8c6d6" stroke-width="1.8" stroke-linecap="round" opacity=".8">
+          <path d="M752 150l-5 34M772 146l-5 40M792 152l-5 32M812 148l-5 38M832 154l-5 30M852 150l-5 36"/>
+        </g>
+        <!-- 雨量计 -->
+        <g transform="translate(686,300)">
+          <rect x="-22" y="-4" width="44" height="70" rx="4" fill="#f7fafc" stroke="#96aab6" stroke-width="1.8"/>
+          <rect x="-18" y="26" width="36" height="36" fill="#a9cddd"/>
+          <g stroke="#96aab6" stroke-width="1.2"><path d="M-18 14h36M-18 36h36M-18 54h36"/></g>
+          <path d="M-22-4h44" stroke="#7d90a0" stroke-width="3"/>
+          <g fill="#6f9fbd"><circle cx="-6" cy="14" r="2"/><circle cx="8" cy="6" r="2"/><circle cx="0" cy="-2" r="2"/></g>
+        </g>
+
+        <!-- 右侧寒风气流 -->
+        <g fill="none" stroke="#9fc1d2" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+          <path d="M900 120q40-14 84 0t84 0"/><path d="M910 150q46-14 96 0t96 0"/>
+          <path d="M920 180q40-14 84 0t84 0"/>
+        </g>
+        <g stroke="#9fc1d2" stroke-width="2" fill="none" opacity=".8"><path d="M1120 132l10-6M1120 132l10 6M1130 162l10-6M1130 162l10 6"/></g>
+
+        <!-- 地面分区 -->
+        <!-- 左：泥泞湿地 -->
+        <path d="M0 344h410v416H0z" fill="url(#soil)"/>
+        <path d="M0 344h410" stroke="#b9a888" stroke-width="3"/>
+        <ellipse cx="120" cy="520" rx="76" ry="14" fill="#7d8f8c" opacity=".65"/>
+        <ellipse cx="290" cy="600" rx="70" ry="12" fill="#7d8f8c" opacity=".55"/>
+        <!-- 冰雹散落 -->
+        <g fill="#eef6fa" stroke="#aac5d3" stroke-width="1">
+          <circle cx="70" cy="512" r="7"/><circle cx="104" cy="534" r="6"/><circle cx="148" cy="508" r="8"/>
+          <circle cx="182" cy="530" r="5.5"/><circle cx="222" cy="516" r="7"/><circle cx="262" cy="538" r="6"/><circle cx="316" cy="520" r="7"/>
+        </g>
+
+        <!-- 中：湖面，左侧消融滴水、右侧结冰 -->
+        <path d="M410 344h410v416H410z" fill="url(#lake)"/>
+        <path d="M410 344h410" stroke="#e5f2f6" stroke-width="3"/>
+        <!-- 融雪堆与滴水 -->
+        <path d="M424 500q40-46 92-6 24 18 44 8v30H424z" fill="url(#snow)" stroke="#c6dae4" stroke-width="1.5"/>
+        <g fill="#9fc7d8"><path d="M452 520q6 12 0 20-6-8 0-20z"/><path d="M482 524q6 12 0 20-6-8 0-20z"/><path d="M512 518q6 12 0 20-6-8 0-20z"/></g>
+        <ellipse cx="478" cy="548" rx="52" ry="9" fill="#a9cbd8" opacity=".6"/>
+        <!-- 冰面与冰裂 -->
+        <path d="M600 496h206v104H600z" fill="url(#ice)" stroke="#a9d0de" stroke-width="1.5"/>
+        <g stroke="#93c1d2" stroke-width="1.3" fill="none" opacity=".9"><path d="M630 520l40 30 30-38 44 42"/><path d="M690 546l-30 32M740 512l-14 60"/></g>
+        <g stroke="#fff" stroke-width="1.6" opacity=".7"><path d="M612 588h180"/></g>
+
+        <!-- 右：雪原 -->
+        <path d="M820 344h380v416H820z" fill="url(#snow)"/>
+        <path d="M820 344h380" stroke="#fff" stroke-width="3"/>
+        <path d="M820 520q70-30 150-6 80 24 230-8v254H820z" fill="#eaf2f7" stroke="#cfdee8" stroke-width="1.5"/>
+        <!-- 雪花 -->
+        <g stroke="#bed3df" stroke-width="1.5" fill="none" opacity=".9">
+          <g transform="translate(880,420)"><path d="M0-9v18M-8-4.5l16 9M-8 4.5l16-9"/></g>
+          <g transform="translate(1010,400)"><path d="M0-9v18M-8-4.5l16 9M-8 4.5l16-9"/></g>
+          <g transform="translate(1140,450)"><path d="M0-9v18M-8-4.5l16 9M-8 4.5l16-9"/></g>
+        </g>
+
+        <!-- 两个裹衣发抖的人 -->
+        <g transform="translate(972,590)">
+          <ellipse cx="0" cy="46" rx="26" ry="6" fill="#b9ccd8" opacity=".7"/>
+          <circle cx="0" cy="-40" r="12" fill="#d9a07e"/>
+          <path d="M-13-46q13-14 26 0" fill="none" stroke="#5b6b78" stroke-width="6" stroke-linecap="round"/>
+          <path d="M0-28q-20 4-20 26v14h40v-14q0-22-20-26z" fill="#7c8fa0"/>
+          <path d="M-20-8l-16 20M20-8l16 20" stroke="#5b6b78" stroke-width="7" stroke-linecap="round"/>
+          <path d="M-8 12l-6 32M8 12l6 32" stroke="#5b6b78" stroke-width="8" stroke-linecap="round"/>
+          <g stroke="#9fc1d2" stroke-width="2" fill="none"><path d="M-42-4q-8 8 0 16M42-4q8 8 0 16"/></g>
+        </g>
+        <g transform="translate(1092,600)">
+          <ellipse cx="0" cy="40" rx="22" ry="5" fill="#b9ccd8" opacity=".7"/>
+          <circle cx="0" cy="-36" r="10" fill="#d9a07e"/>
+          <path d="M-11-41q11-12 22 0" fill="none" stroke="#6b7a86" stroke-width="5" stroke-linecap="round"/>
+          <path d="M0-26q-17 4-17 22v12h34v-12q0-18-17-22z" fill="#98a7b4"/>
+          <path d="M-17-8l-14 18M17-8l14 18" stroke="#6b7a86" stroke-width="6" stroke-linecap="round"/>
+          <path d="M-7 8l-5 30M7 8l5 30" stroke="#6b7a86" stroke-width="7" stroke-linecap="round"/>
+          <g stroke="#9fc1d2" stroke-width="2" fill="none"><path d="M-36-2q-7 7 0 14M36-2q7 7 0 14"/></g>
+        </g>
+
+        <!-- 引线 -->
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M106 74L150 100"/>
+          <path class="leader" d="M110 212L84 236"/>
+          <path class="leader" d="M310 182L232 214"/>
+          <path class="leader" d="M492 92L520 140"/>
+          <path class="leader" d="M640 92L686 280"/>
+          <path class="leader" d="M808 92L812 154"/>
+          <path class="leader" d="M70 500L104 520"/>
+          <path class="leader" d="M424 590L478 512"/>
+          <path class="leader" d="M590 590L666 540"/>
+          <path class="leader" d="M880 300L940 170"/>
+          <path class="leader" d="M1074 500L1096 528"/>
+          <path class="leader" d="M1000 650L986 632"/>
+          <path class="leader" d="M1110 650L1100 636"/>
+        </g>
+        <g fill="#8e9aa4">
+          <circle cx="150" cy="100" r="2.5"/><circle cx="84" cy="236" r="2.5"/><circle cx="232" cy="214" r="2.5"/>
+          <circle cx="520" cy="140" r="2.5"/><circle cx="686" cy="280" r="2.5"/><circle cx="812" cy="154" r="2.5"/>
+          <circle cx="104" cy="520" r="2.5"/><circle cx="478" cy="512" r="2.5"/><circle cx="666" cy="540" r="2.5"/>
+          <circle cx="940" cy="170" r="2.5"/><circle cx="1096" cy="528" r="2.5"/><circle cx="986" cy="632" r="2.5"/>
+          <circle cx="1100" cy="636" r="2.5"/>
+        </g>
+
+        <!-- 标签 -->
+        <g class="tag" data-word="stormy" transform="translate(46,44)"><rect width="66" height="30" rx="5"/><text x="10" y="19">stormy</text></g>
+        <g class="tag" data-word="thunder" transform="translate(40,186)"><rect width="76" height="30" rx="5"/><text x="10" y="19">thunder</text></g>
+        <g class="tag" data-word="lightning" transform="translate(226,156)"><rect width="86" height="30" rx="5"/><text x="10" y="19">lightning</text></g>
+        <g class="tag" data-word="downpour" transform="translate(450,62)"><rect width="86" height="30" rx="5"/><text x="10" y="19">downpour</text></g>
+        <g class="tag" data-word="rainfall" transform="translate(600,62)"><rect width="84" height="30" rx="5"/><text x="10" y="19">rainfall</text></g>
+        <g class="tag" data-word="sprinkle" transform="translate(772,62)"><rect width="76" height="30" rx="5"/><text x="10" y="19">sprinkle</text></g>
+        <g class="tag" data-word="hail" transform="translate(40,468)"><rect width="54" height="30" rx="5"/><text x="10" y="19">hail</text></g>
+        <g class="tag" data-word="thaw" transform="translate(396,566)"><rect width="54" height="30" rx="5"/><text x="10" y="19">thaw</text></g>
+        <g class="tag" data-word="freeze" transform="translate(560,566)"><rect width="66" height="30" rx="5"/><text x="10" y="19">freeze</text></g>
+        <g class="tag" data-word="chill" transform="translate(846,270)"><rect width="58" height="30" rx="5"/><text x="10" y="19">chill</text></g>
+        <g class="tag" data-word="frigid" transform="translate(1042,470)"><rect width="66" height="30" rx="5"/><text x="10" y="19">frigid</text></g>
+        <g class="tag" data-word="tremble" transform="translate(938,652)"><rect width="76" height="30" rx="5"/><text x="10" y="19">tremble</text></g>
+        <g class="tag" data-word="shiver" transform="translate(1074,652)"><rect width="66" height="30" rx="5"/><text x="10" y="19">shiver</text></g>
+
+        <g font-size="10">
+          <rect x="40" y="738" width="384" height="16" rx="3" fill="#fff" opacity=".7"/>
+          <rect x="1090" y="738" width="70" height="16" rx="3" fill="#fff" opacity=".7"/>
+          <text x="46" y="750" fill="#5b6873">降水自左向右减弱，寒冷现象按原书释义标注</text>
+          <text x="1100" y="750" fill="#5b6873">原书 p.011</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。左侧乌云、闪电与扩散的声波对应 stormy、lightning、thunder；中部雨幕由密到疏，雨量计对应 rainfall；右侧雪原上冰雹、融雪、冰面、寒风与发抖的人分别对应 hail、thaw、freeze、chill、frigid、tremble、shiver。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"hail",ipa:"/heɪl/",pos:"n. v.",cn:"雹，冰雹；赞扬；招呼；下雹",scene:"左侧湿地里散落的白色冰雹",
+ rel:{s:[],a:[],d:["haily adj. 冰雹的"],r:["storm 暴风雨","rain 雨","snow 雪","weather 天气"],c:["hail 指冰雹或下冰雹；另义为欢呼、招呼"]},
+ co:[["a hail storm","冰雹暴","A hail storm damaged the crops."],["hail from","来自","She hails from Canada."],["hail as","称赞为","He was hailed as a hero."]],
+ ie:{r:[["Hail damaged the roofs of many houses.","冰雹损坏了许多房屋屋顶。"],["A sudden hail shower caught us outside.","一阵突如其来的冰雹把我们困在户外。"]],w:[["Hail can destroy an entire harvest.","冰雹能毁掉整季收成。"],["Farmers insure their crops against hail.","农民为作物投保冰雹险。"]],s:[["It started to hail while we were walking.","我们走路时开始下冰雹。"],["The hail was as big as marbles.","冰雹有弹珠那么大。"]]}},
+{w:"thaw",ipa:"/θɔː/",pos:"v. n.",cn:"解冻，融解，融化；解冻时期",scene:"中部雪堆消融滴下的水滴",
+ rel:{s:["melt 融化","defrost 除霜"],a:["freeze 结冰"],d:[],r:["freeze","melt 融化","ice 冰","spring 春天"],c:["thaw 指冰冻物解冻；melt 泛指融化"]},
+ co:[["thaw out","解冻","The meat thawed out overnight."],["a thaw in relations","关系缓和","There was a thaw in relations."],["spring thaw","春季解冻","The spring thaw floods the fields."]],
+ ie:{r:[["The ice began to thaw in the sun.","冰在阳光下开始融化。"],["A sudden thaw caused the river to rise.","突然解冻使河水上涨。"]],w:[["A political thaw followed the talks.","会谈后出现了政治缓和。"],["Frozen foods must thaw before cooking.","冷冻食品烹调前须解冻。"]],s:[["The snow is thawing.","雪在融化。"],["Let the bread thaw for a bit.","让面包解冻一会儿。"]]}},
+{w:"chill",ipa:"/tʃɪl/",pos:"v. n.",cn:"（使）变冷；使恐惧；寒冷；害怕",scene:"右侧雪原上掠过的寒风",
+ rel:{s:["cool 使变冷","frighten 使害怕"],a:["warm 使温暖"],d:["chilly adj. 寒冷的"],r:["cold 寒冷","freeze 结冰","fear 恐惧","shiver 颤抖"],c:["chill 指寒冷或使恐惧；cold 只指温度低"]},
+ co:[["chill out","放松","Chill out, don't worry."],["a chill in the air","空气中的寒意","There was a chill in the air."],["chill to the bone","寒入骨髓","We were chilled to the bone."]],
+ ie:{r:[["A cold chill ran down his spine.","一阵寒意顺着脊背而下。"],["The wind chilled us to the bone.","风把我们冻得彻骨。"]],w:[["The news chilled investors.","这消息让投资者心寒。"],["A chill wind swept across the plain.","寒风掠过平原。"]],s:[["I'm chilled, can I have a jacket?","我很冷，能给我件外套吗？"],["That story gave me the chills.","那故事让我不寒而栗。"]]}},
+{w:"freeze",ipa:"/friːz/",pos:"v. n.",cn:"结冰；霜冻；严寒期",scene:"中部湖面上结出的冰层",
+ rel:{s:["freeze over 结冰"],a:["thaw 解冻","melt 融化"],d:["frozen adj. 冻结的","freezer n. 冷冻室"],r:["thaw","ice 冰","frost 霜","cold 寒冷"],c:["freeze 指水结冰或价格冻结；frost 指结霜"]},
+ co:[["freeze over","完全结冰","The lake froze over in winter."],["freeze prices","冻结价格","The government froze prices."],["a freeze on spending","支出冻结","There is a freeze on new spending."]],
+ ie:{r:[["The lake freezes over every January.","湖每年一月结冰。"],["A hard freeze destroyed the flowers.","严寒冻坏了花。"]],w:[["The city froze public spending for a year.","市政府冻结公共支出一年。"],["Wages were frozen during the crisis.","危机期间工资被冻结。"]],s:[["My hands are freezing.","我的手冻僵了。"],["The water froze overnight.","水一夜之间结冰了。"]]}},
+{w:"frigid",ipa:"/ˈfrɪdʒɪd/",pos:"adj.",cn:"寒冷的",scene:"右侧天寒地冻的雪原",
+ rel:{s:["freezing 极冷的","arctic 极寒的"],a:["warm 温暖的","hot 炎热的"],d:["frigidity n. 寒冷"],r:["chill","freeze","cold 寒冷","winter 冬天"],c:["frigid 指极冷或气氛冷淡；cold 泛指冷"]},
+ co:[["a frigid climate","严寒的气候","The region has a frigid climate."],["frigid temperatures","严寒气温","Frigid temperatures gripped the city."],["a frigid reception","冷淡的接待","They got a frigid reception."]],
+ ie:{r:[["Frigid winds blow across the tundra.","寒风吹过苔原。"],["The frigid north supports few species.","严寒的北方物种稀少。"]],w:[["Frigid conditions halt construction.","严寒条件使施工停滞。"],["The region faces frigid winters and short summers.","该地区冬季严寒、夏季短暂。"]],s:[["It's frigid outside today.","今天外面极冷。"],["The water was frigid.","水冰冷刺骨。"]]}},
+{w:"tremble",ipa:"/ˈtrembəl/",pos:"v. n.",cn:"战栗，颤抖",scene:"右侧寒风中发抖的较大的人",
+ rel:{s:["shake 颤抖","shiver 发抖"],a:[],d:[],r:["shiver","cold 寒冷","fear 恐惧","voice 声音"],c:["tremble 指身体或声音颤抖；shiver 多指因寒冷或恐惧打颤"]},
+ co:[["tremble with cold","冷得发抖","He trembled with cold."],["tremble with fear","吓得发抖","Her voice trembled with fear."],["tremble at","因……而颤抖","She trembled at the sound."]],
+ ie:{r:[["His hands trembled as he spoke.","他说话时手在颤抖。"],["The leaves trembled in the wind.","树叶在风中颤动。"]],w:[["The speaker's voice trembled with emotion.","发言者声音因激动而颤抖。"],["The ground trembled before the quake.","地震前地面震动。"]],s:[["I was trembling with cold.","我冷得发抖。"],["Her lips trembled a little.","她的嘴唇微微颤抖。"]]}},
+{w:"shiver",ipa:"/ˈʃɪvə/",pos:"v.",cn:"颤抖，哆嗦，发抖",scene:"右侧雪原上抱臂哆嗦的人",
+ rel:{s:["tremble 颤抖","shudder 战栗"],a:[],d:["shivery adj. 颤抖的"],r:["tremble","chill","cold 寒冷","fear 恐惧"],c:["shiver 多指因寒冷或恐惧打颤；tremble 可指身体或声音抖动"]},
+ co:[["shiver with cold","冷得打颤","We shivered with cold."],["shiver down the spine","脊背发凉","A shiver ran down my spine."],["give a shiver","打了个寒颤","She gave a shiver."]],
+ ie:{r:[["The passengers shivered in the cold bus.","乘客在冰冷的车里发抖。"],["A shiver went through the crowd.","人群一阵战栗。"]],w:[["Workers shiver in unheated warehouses.","工人在没有暖气的仓库里发抖。"],["The film made the audience shiver.","电影让观众不寒而栗。"]],s:[["I shivered all night.","我一整夜都在发抖。"],["It makes me shiver just thinking about it.","一想起来我就发抖。"]]}},
+{w:"thunder",ipa:"/ˈθʌndə/",pos:"n. v.",cn:"雷；雷声；打雷；轰隆隆地快速移动",scene:"左侧乌云旁向外扩散的声波",
+ rel:{s:[],a:[],d:["thunderous adj. 雷鸣般的"],r:["lightning 闪电","storm 暴风雨","rain 雨","cloud 云"],c:["thunder 指雷声；lightning 指闪电"]},
+ co:[["a clap of thunder","一声霹雳","A clap of thunder woke us."],["thunder and lightning","雷电交加","There was thunder and lightning."],["thunder across","轰隆隆穿过","The train thundered across the bridge."]],
+ ie:{r:[["Thunder followed the flash of lightning.","闪电之后传来雷声。"],["The thunder woke the baby.","雷声吵醒了婴儿。"]],w:[["Thunderstorms disrupt flights.","雷暴扰乱航班。"],["The news thundered across the media.","消息在媒体上轰动一时。"]],s:[["Did you hear the thunder?","你听到雷声了吗？"],["It's thundering outside.","外面在打雷。"]]}},
+{w:"lightning",ipa:"/ˈlaɪtnɪŋ/",pos:"n. adj.",cn:"闪电；闪电般的，极快的",scene:"左侧乌云下劈落的闪电",
+ rel:{s:[],a:[],d:[],r:["thunder 雷","storm 暴风雨","flash 闪光","strike 击中"],c:["lightning 指闪电；thunder 指雷声"]},
+ co:[["a flash of lightning","一道闪电","A flash of lightning lit the sky."],["lightning strike","雷击","A lightning strike started the fire."],["at lightning speed","闪电般迅速","The news spread at lightning speed."]],
+ ie:{r:[["Lightning struck the old tree.","闪电击中了那棵老树。"],["A flash of lightning lit up the room.","一道闪电照亮了房间。"]],w:[["Lightning strikes cause power outages.","雷击造成停电。"],["The team worked at lightning speed.","团队以闪电般的速度工作。"]],s:[["I saw lightning in the distance.","我看见远处有闪电。"],["That was a huge lightning bolt.","那是一道巨大的闪电。"]]}},
+{w:"stormy",ipa:"/ˈstɔːmi/",pos:"adj.",cn:"有暴风雨的；争吵激烈的；（大海）波涛汹涌的",scene:"左侧翻涌的深灰雷雨云",
+ rel:{s:["turbulent 汹涌的","wild 狂暴的"],a:["calm 平静的","clear 晴朗的"],d:["storm n. 暴风雨"],r:["thunder","lightning","downpour 倾盆大雨","sea 海"],c:["stormy 指有暴风雨或激烈争吵；rainy 只指下雨"]},
+ co:[["stormy weather","暴风雨天气","Stormy weather closed the port."],["a stormy sea","波涛汹涌的海","The stormy sea was dangerous."],["a stormy argument","激烈的争吵","They had a stormy argument."]],
+ ie:{r:[["Stormy seas made the crossing difficult.","波涛汹涌的海面使渡海困难。"],["The sky turned stormy in minutes.","天空几分钟内变得阴沉。"]],w:[["Stormy weather delays shipments.","暴风雨天气延误出货。"],["The meeting turned into a stormy debate.","会议变成激烈辩论。"]],s:[["It's too stormy to go out.","天气太糟，不宜出门。"],["The sea looks stormy today.","今天大海波涛汹涌。"]]}},
+{w:"downpour",ipa:"/ˈdaʊnpɔː/",pos:"n.",cn:"倾盆大雨",scene:"中部密集落下的大雨幕",
+ rel:{s:["heavy rain 大雨","deluge 暴雨"],a:["drizzle 毛毛雨"],d:[],r:["rainfall 降雨量","sprinkle 小雨","stormy 暴风雨的","rain 雨"],c:["downpour 指倾盆大雨；sprinkle 指小雨"]},
+ co:[["a sudden downpour","突如其来的大雨","A sudden downpour soaked us."],["in a downpour","在大雨中","We got caught in a downpour."],["a torrential downpour","特大暴雨","A torrential downpour flooded the street."]],
+ ie:{r:[["A downpour flooded the streets.","倾盆大雨淹了街道。"],["The downpour lasted only ten minutes.","大雨只持续了十分钟。"]],w:[["Heavy downpours overwhelm drainage systems.","暴雨使排水系统不堪重负。"],["The crop suffered after a sudden downpour.","突如其来的大雨损害了作物。"]],s:[["We ran home in a downpour.","我们在大雨中跑回家。"],["It was a real downpour.","那真是倾盆大雨。"]]}},
+{w:"rainfall",ipa:"/ˈreɪnfɔːl/",pos:"n.",cn:"降雨量",scene:"中部雨中站立的雨量计",
+ rel:{s:[],a:[],d:[],r:["downpour 倾盆大雨","sprinkle 小雨","rain 雨","climate 气候"],c:["rainfall 指降雨量；rain 指雨这种降水"]},
+ co:[["annual rainfall","年降雨量","The annual rainfall is 800 mm."],["heavy rainfall","大量降雨","Heavy rainfall caused flooding."],["rainfall records","降雨记录","Rainfall records go back a century."]],
+ ie:{r:[["Annual rainfall has declined sharply.","年降雨量急剧下降。"],["The region gets little rainfall.","该地区降雨稀少。"]],w:[["Rainfall data guide water policy.","降雨数据指导水利政策。"],["Increased rainfall raises flood risk.","降雨增加提高洪水风险。"]],s:[["The rainfall here is low.","这里降雨量少。"],["We measured the rainfall at school.","我们在学校测量了降雨量。"]]}},
+{w:"sprinkle",ipa:"/ˈsprɪŋkəl/",pos:"v. n.",cn:"撒，洒；下小雨；少量；小雨",scene:"中部偏右稀疏飘落的细雨",
+ rel:{s:["spray 喷洒","drizzle 下毛毛雨"],a:["downpour 倾盆大雨"],d:["sprinkler n. 洒水器"],r:["downpour","rain 雨","water 水","powder 粉末"],c:["sprinkle 指少量洒落或下小雨；downpour 指大雨"]},
+ co:[["sprinkle on","撒在……上","Sprinkle cheese on the pizza."],["a sprinkle of rain","一阵小雨","There was a sprinkle of rain."],["sprinkle water","洒水","She sprinkled water on the plants."]],
+ ie:{r:[["A light sprinkle fell in the morning.","早上下了点小雨。"],["She sprinkled sugar over the cake.","她在蛋糕上撒了糖。"]],w:[["A sprinkle of rain will not harm the crops.","小雨不会损害作物。"],["Sprinkle the powder evenly over the surface.","将粉末均匀撒在表面。"]],s:[["It's just a sprinkle, no umbrella needed.","只是小雨，不用带伞。"],["Sprinkle some salt on it.","撒点盐在上面。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

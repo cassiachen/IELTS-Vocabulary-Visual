@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 1</title>
+<style>
+:root{
+  --ink:#16181c; --muted:#666d78; --line:#d9dee4; --bg:#f5f6f8; --paper:#ffffff;
+  --accent:#1c5f8a; --accent-soft:#e8f1f7; --warm:#c2612c; --ok:#1a7a45; --bad:#b3261e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);
+  padding:14px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.brand{font-size:17px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:#144a6b;color:#fff}
+.layout{display:grid;grid-template-columns:238px minmax(0,1fr);gap:0;max-width:1500px;margin:0 auto}
+nav{border-right:1px solid var(--line);background:var(--paper);padding:18px 14px;
+  position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto}
+.nav-t{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);
+  text-transform:uppercase;margin:14px 0 8px}
+.nav-t:first-child{margin-top:0}
+.nav-list{display:grid;gap:2px}
+.nav-item{display:flex;justify-content:space-between;gap:8px;padding:5px 8px;font-size:13px;
+  border:1px solid transparent;background:none;text-align:left;width:100%;text-decoration:none;color:inherit}
+.nav-item:hover{background:var(--accent-soft)}
+.nav-item.on{background:var(--accent);color:#fff}
+.nav-item.off{color:#a3a9b2;cursor:default}
+.nav-item.off:hover{background:none}
+.nav-item span:last-child{font-size:11px;opacity:.75}
+main{padding:26px 30px 80px;min-width:0}
+section{margin-bottom:38px;scroll-margin-top:80px}
+h2{font-size:19px;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+h3{font-size:15px;margin:20px 0 8px}
+p{margin:8px 0}
+.meta{font-size:13px;color:var(--muted)}
+.panel{background:var(--paper);border:1px solid var(--line);padding:18px 20px}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+.goal{border-left:3px solid var(--accent);padding:2px 0 2px 12px}
+.goal b{display:block;font-size:13px}
+.scene-wrap{background:var(--paper);border:1px solid var(--line);position:relative;overflow:hidden}
+.scene-wrap svg{display:block;width:100%;height:auto}
+.tag{cursor:pointer}
+.tag rect{fill:#fff;stroke:#3d4650;stroke-width:1}
+.tag text{fill:#111;font-size:13px;font-family:inherit}
+.tag:hover rect,.tag.sel rect{fill:var(--accent);stroke:var(--accent)}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#9aa3ad;stroke-width:1.2;fill:none}
+.dot{fill:#9aa3ad}
+.scene-note{font-size:12px;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line);background:#fbfcfd}
+table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef1f4;font-weight:600;font-size:13px}
+tr.word-row{cursor:pointer}
+tr.word-row:hover td{background:var(--accent-soft)}
+.wd{font-weight:700;color:var(--accent)}
+.ipa{font-family:"Times New Roman",serif;color:#444;white-space:nowrap}
+.pos{color:var(--warm);font-style:italic}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.rel-card{background:var(--paper);border:1px solid var(--line);padding:14px 16px}
+.rel-card h4{margin:0 0 8px;font-size:14px;border-left:3px solid var(--accent);padding-left:8px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:13px;margin:0 6px 6px 0;background:#fff}
+.chip.ch-s{background:#eaf4ee;border-color:#a9cdb6}
+.chip.ch-a{background:#fbeceb;border-color:#e0b3b0}
+.chip.ch-d{background:#eef1f8;border-color:#b4bed9}
+.chip.ch-r{background:#fdf3e8;border-color:#e2c29a}
+.chip.ch-c{background:#f5eefa;border-color:#cbb8dc}
+.rel-note{font-size:12px;color:var(--muted);margin-top:4px}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.ielts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.ielts-card{background:var(--paper);border:1px solid var(--line);padding:14px 16px}
+.ielts-card h4{margin:0 0 10px;font-size:14px}
+.ielts-item{border-top:1px solid var(--line);padding:9px 0}
+.ielts-item:first-of-type{border-top:none}
+.ielts-item .en{font-size:13px}
+.ielts-item .zh{font-size:12px;color:var(--muted)}
+.quiz{background:var(--paper);border:1px solid var(--line);padding:16px 18px;margin-bottom:14px}
+.q-title{font-weight:600;margin-bottom:10px}
+.q-num{display:inline-block;background:var(--ink);color:#fff;font-size:12px;padding:1px 7px;margin-right:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.opt{border:1px solid var(--line);background:#fff;padding:6px 12px;font-size:13px}
+.opt:hover{border-color:var(--accent)}
+.opt.correct{background:#e6f4eb;border-color:var(--ok);color:var(--ok)}
+.opt.wrong{background:#fbe9e8;border-color:var(--bad);color:var(--bad)}
+.fb{margin-top:10px;font-size:13px;display:none;padding:8px 10px;border-left:3px solid var(--line);background:#fafbfc}
+.fb.show{display:block}
+.fb.good{border-color:var(--ok)}
+.fb.bad{border-color:var(--bad)}
+.ansline{display:flex;gap:8px;margin-top:8px}
+.ansline input{border:1px solid var(--line);padding:6px 10px;min-width:200px;font:inherit}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+.drawer{position:fixed;top:0;right:0;width:min(480px,100vw);height:100vh;background:var(--paper);
+  border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;
+  overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:24px;margin:4px 0 2px}
+.drawer .ipa{font-size:16px}
+.drawer h4{margin:18px 0 6px;font-size:13px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+footer{border-top:1px solid var(--line);padding:18px 30px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr}
+  nav{position:static;height:auto;border-right:none;border-bottom:1px solid var(--line);max-height:220px}
+  main{padding:18px 16px 60px}
+  header{padding:12px 16px}
+  .goals,.rel-grid,.ielts-grid{grid-template-columns:1fr}
+}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 1 · 地球圈层与坐标（原书 p.002）</small></div>
+  <div class="hd-actions">
+    <button class="btn" id="toggleCn">隐藏中文释义</button>
+    <button class="btn primary" id="goQuiz">进入测试</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav>
+    <div class="nav-t">章节导航（原书 22 章）</div>
+    <div class="nav-list" id="chapterNav"></div>
+    <div class="nav-t">Chapter 1 · 词群切换</div>
+    <div class="nav-list" id="groupNav"></div>
+  </nav>
+
+  <main>
+    <section id="secA">
+      <h2>A · 场景主题</h2>
+      <div class="panel">
+        <div><b>地球圈层与坐标 / Earth's Spheres and Coordinates</b></div>
+        <p>以地球剖面为主线，把大气圈、水圈、岩石圈与地球内部结构放在同一张图里；局部放大大气中的气体分子，并在地表标出经纬度、地平线、海拔与自然灾害。</p>
+        <div class="goals">
+          <div class="goal"><b>圈层识别</b><span class="meta">在剖面图中定位 atmosphere / hydrosphere / lithosphere</span></div>
+          <div class="goal"><b>内部层次</b><span class="meta">区分 crust / mantle / core 的位置与关系</span></div>
+          <div class="goal"><b>气体与坐标</b><span class="meta">读出大气成分与 longitude / latitude / horizon / altitude</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="secB">
+      <h2>B · 视觉场景图</h2>
+      <div class="scene-wrap">
+        <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="地球圈层与坐标剖面图，含15个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f1"/><stop offset="1" stop-color="#f7f4ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b79a72"/><stop offset="1" stop-color="#7a5f45"/></linearGradient><linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe2ef"/><stop offset="1" stop-color="#eaf3f8"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<path d="M0 300h1200v460H0z" fill="#eaf3f8"/>
+<circle cx="600" cy="430" r="460" fill="none" stroke="#dbe9f2" stroke-width="34" opacity=".6"/>
+<circle cx="600" cy="430" r="420" fill="none" stroke="#c9dfec" stroke-width="34" opacity=".6"/>
+<circle cx="600" cy="430" r="380" fill="none" stroke="#b8d5e6" stroke-width="34" opacity=".6"/>
+<circle cx="600" cy="430" r="300" fill="url(#air)" opacity=".5"/>
+<circle cx="600" cy="430" r="272" fill="#4f9dc4" stroke="#3b83a8" stroke-width="2"/>
+<circle cx="600" cy="430" r="252" fill="#8fbf8e" stroke="#6fa372" stroke-width="2"/>
+<circle cx="600" cy="430" r="228" fill="#c9b184" stroke="#ad9669" stroke-width="2"/>
+<circle cx="600" cy="430" r="176" fill="#e0a45c" stroke="#c98e4c" stroke-width="2"/>
+<circle cx="600" cy="430" r="118" fill="#e8c46e" stroke="#cfa850" stroke-width="2"/>
+<circle cx="600" cy="430" r="58" fill="#f2dd96" stroke="#d8be6a" stroke-width="2"/>
+<path d="M600 158v544M328 430h544M410 240q190 120 380 0M410 620q190-120 380 0" fill="none" stroke="#fff" stroke-width="1.5" opacity=".55"/>
+<ellipse cx="600" cy="430" rx="272" ry="86" fill="none" stroke="#fff" stroke-width="1.4" opacity=".5"/>
+<path d="M348 430q252-40 504 0" fill="none" stroke="#5b8f6a" stroke-width="4"/>
+<g transform="translate(1040,200)">
+  <rect x="-118" y="-72" width="236" height="156" rx="8" fill="#fff" stroke="#cfdbe4" stroke-width="1.5"/>
+  <text x="-104" y="-52" font-size="11" fill="#8e9aa4" letter-spacing="1">ATMOSPHERIC GASES</text>
+  <g fill="#6fa8c4"><circle cx="-70" cy="-8" r="9"/><circle cx="-50" cy="-8" r="9"/></g>
+  <g fill="#8fbf8e"><circle cx="0" cy="-8" r="9"/><circle cx="20" cy="-8" r="9"/></g>
+  <g fill="#c9b184"><circle cx="70" cy="-8" r="9"/><circle cx="90" cy="-8" r="9"/></g>
+  <g fill="#e0a45c"><circle cx="-70" cy="36" r="9"/><circle cx="-50" cy="36" r="9"/><circle cx="-30" cy="36" r="9"/></g>
+  <g font-size="10" fill="#5b6873"><text x="-84" y="14">O₂</text><text x="-14" y="14">CO₂</text><text x="56" y="14">H₂</text><text x="-84" y="58">oxide</text></g>
+</g>
+<g transform="translate(120,540)">
+  <path d="M-60 60h220" stroke="#5b6873" stroke-width="2"/>
+  <path d="M40 60V0" stroke="#8e9aa4" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M30 0h20" stroke="#8e9aa4" stroke-width="1.5"/>
+  <g font-size="10" fill="#5b6873"><text x="-56" y="76">horizon</text><text x="46" y="-6">altitude</text></g>
+</g>
+<path d="M300 700q300-40 600 0" fill="none" stroke="#9aa7b1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<g transform="translate(1040,540)" stroke="#c2612c" stroke-width="2.5" fill="none">
+  <path d="M-28 24l18-24 12 16 14-24 12 32z"/>
+  <path d="M-30 30h60" stroke-width="2"/>
+</g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M108.0 110L420 180"/><path class="leader" d="M231.5 382L360 430"/><path class="leader" d="M351.5 406L370 414"/><path class="leader" d="M962.5 122L970 192"/><path class="leader" d="M993.0 162L970 232"/><path class="leader" d="M959.0 202L970 272"/><path class="leader" d="M970.0 242L970 312"/><path class="leader" d="M149.0 226L415 220"/><path class="leader" d="M152.5 282L480 300"/><path class="leader" d="M145.0 338L570 400"/><path class="leader" d="M514.0 720L600 430"/><path class="leader" d="M660.0 720L600 344"/><path class="leader" d="M96.5 550L140 600"/><path class="leader" d="M220.0 500L160 540"/><path class="leader" d="M980.0 570L1040 540"/></g><g fill="#8e9aa4"><circle cx="420" cy="180" r="2.5"/><circle cx="360" cy="430" r="2.5"/><circle cx="370" cy="414" r="2.5"/><circle cx="970" cy="192" r="2.5"/><circle cx="970" cy="232" r="2.5"/><circle cx="970" cy="272" r="2.5"/><circle cx="970" cy="312" r="2.5"/><circle cx="415" cy="220" r="2.5"/><circle cx="480" cy="300" r="2.5"/><circle cx="570" cy="400" r="2.5"/><circle cx="600" cy="430" r="2.5"/><circle cx="600" cy="344" r="2.5"/><circle cx="140" cy="600" r="2.5"/><circle cx="160" cy="540" r="2.5"/><circle cx="1040" cy="540" r="2.5"/></g>
+<g class="tag" data-word="atmosphere" transform="translate(60,80)"><rect width="96" height="30" rx="5"/><text x="10" y="19">atmosphere</text></g><g class="tag" data-word="hydrosphere" transform="translate(180,352)"><rect width="103" height="30" rx="5"/><text x="10" y="19">hydrosphere</text></g><g class="tag" data-word="lithosphere" transform="translate(300,376)"><rect width="103" height="30" rx="5"/><text x="10" y="19">lithosphere</text></g><g class="tag" data-word="oxygen" transform="translate(930,92)"><rect width="65" height="30" rx="5"/><text x="10" y="19">oxygen</text></g><g class="tag" data-word="carbon dioxide" transform="translate(930,132)"><rect width="126" height="30" rx="5"/><text x="10" y="19">carbon dioxide</text></g><g class="tag" data-word="oxide" transform="translate(930,172)"><rect width="58" height="30" rx="5"/><text x="10" y="19">oxide</text></g><g class="tag" data-word="hydrogen" transform="translate(930,212)"><rect width="80" height="30" rx="5"/><text x="10" y="19">hydrogen</text></g><g class="tag" data-word="crust" transform="translate(120,196)"><rect width="58" height="30" rx="5"/><text x="10" y="19">crust</text></g><g class="tag" data-word="mantle" transform="translate(120,252)"><rect width="65" height="30" rx="5"/><text x="10" y="19">mantle</text></g><g class="tag" data-word="core" transform="translate(120,308)"><rect width="50" height="30" rx="5"/><text x="10" y="19">core</text></g><g class="tag" data-word="longitude" transform="translate(470,690)"><rect width="88" height="30" rx="5"/><text x="10" y="19">longitude</text></g><g class="tag" data-word="latitude" transform="translate(620,690)"><rect width="80" height="30" rx="5"/><text x="10" y="19">latitude</text></g><g class="tag" data-word="horizon" transform="translate(60,520)"><rect width="73" height="30" rx="5"/><text x="10" y="19">horizon</text></g><g class="tag" data-word="altitude" transform="translate(180,470)"><rect width="80" height="30" rx="5"/><text x="10" y="19">altitude</text></g><g class="tag" data-word="disaster" transform="translate(940,540)"><rect width="80" height="30" rx="5"/><text x="10" y="19">disaster</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">地球剖面自外到内标出大气圈、水圈、岩石圈与地壳、地幔、地核；右上放大气体分子，左下为地平线与海拔，底部经纬线。</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.002</text>
+</g>
+</svg>
+        <div class="scene-note">点击图中任一英文标签查看音标、释义、搭配与例句。标签位于其对应的事物旁，细线指向图中具体位置。</div>
+      </div>
+    <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+    <section id="secC">
+      <h2>C · 核心词汇表</h2>
+      <table>
+        <thead><tr><th>单词</th><th>音标（英式 IPA）</th><th>词性</th><th>中文释义</th><th>场景关联</th></tr></thead>
+        <tbody id="wordTable"></tbody>
+      </table>
+      <p class="meta">音标与中文释义逐字取自原书 p.002 扫描页；点击任意一行可打开完整词条。</p>
+    </section>
+
+    <section id="secD">
+      <h2>D · 词汇关联</h2>
+      <p class="meta">关联按实际语义关系整理。近义词与同义词分开标注，不做强行关联。</p>
+      <div class="rel-grid" id="relGrid"></div>
+    </section>
+
+    <section id="secE">
+      <h2>E · 高频搭配</h2>
+      <table>
+        <thead><tr><th>英文搭配</th><th>中文解释</th><th>英文例句</th></tr></thead>
+        <tbody id="collTable"></tbody>
+      </table>
+    </section>
+
+    <section id="secF">
+      <h2>F · 雅思应用</h2>
+      <div class="ielts-grid" id="ieltsGrid"></div>
+    </section>
+
+    <section id="secQuiz">
+      <h2>复习练习 · 五类递进训练</h2>
+      <div class="quiz" id="q1"><div class="q-title"><span class="q-num">1</span>英汉配对：选出正确中文释义</div><p class="meta" id="q1prompt"></p><div class="opts" id="q1opts"></div><div class="fb" id="q1fb"></div></div>
+      <div class="quiz" id="q2"><div class="q-title"><span class="q-num">2</span>看图辨认：在上方场景图中点击对应标签</div><p class="meta" id="q2prompt"></p><button class="btn" id="q2start">开始辨认</button><div class="fb" id="q2fb"></div></div>
+      <div class="quiz" id="q3"><div class="q-title"><span class="q-num">3</span>根据中文写英文</div><p class="meta" id="q3prompt"></p><div class="ansline"><input id="q3input" placeholder="输入英文单词" autocomplete="off"><button class="btn primary" id="q3check">检查</button></div><div class="fb" id="q3fb"></div></div>
+      <div class="quiz" id="q4"><div class="q-title"><span class="q-num">4</span>易混词辨析</div><p class="meta" id="q4prompt"></p><div class="opts" id="q4opts"></div><div class="fb" id="q4fb"></div></div>
+      <div class="quiz" id="q5"><div class="q-title"><span class="q-num">5</span>词汇搭配填空</div><p class="meta" id="q5prompt"></p><div class="opts" id="q5opts"></div><div class="fb" id="q5fb"></div></div>
+    </section>
+  </main>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"atmosphere",ipa:"/ˈætməsfɪə/",pos:"n.",cn:"大气层，大气圈；气氛",scene:"地球外围的蓝色气体层，图中三圈淡蓝弧带",
+ rel:{s:["air 空气","gas envelope 气体包层"],a:[],d:["atmospheric adj. 大气的"],r:["hydrosphere","lithosphere","climate 气候"],c:["climate：长期天气模式，atmosphere：气体层或氛围"]},
+ co:[["the Earth's atmosphere","地球大气层","The Earth's atmosphere absorbs harmful ultraviolet radiation."],["atmospheric pressure","大气压","Atmospheric pressure falls as altitude increases."],["a relaxed atmosphere","轻松的气氛","The office has a relaxed atmosphere."]],
+ ie:{r:[["The Earth's atmosphere absorbs much of the sun's harmful ultraviolet radiation.","地球大气层吸收了太阳大部分有害紫外线。"],["Scientists have measured changes in atmospheric composition over the last century.","科学家测量了过去一个世纪大气成分的变化。"]],w:[["The atmosphere plays a crucial role in regulating global temperatures.","大气层在调节全球温度方面起关键作用。"],["Improving air quality would create a healthier atmosphere in urban areas.","改善空气质量将在城市地区创造更健康的氛围。"]],s:[["I prefer studying in a quiet atmosphere with very few distractions.","我喜欢在安静、少有干扰的氛围中学习。"],["The atmosphere at the festival was really lively.","节日的气氛非常热闹。"]]}},
+
+{w:"hydrosphere",ipa:"/ˈhaɪdrəʊsfɪə/",pos:"n.",cn:"水圈；大气中的水汽",scene:"图中左上蓝色海域，代表地表全部水体",
+ rel:{s:[],a:[],d:["hydrological adj. 水文（学）的"],r:["atmosphere","lithosphere","water cycle 水循环","ocean 海洋"],c:["hemisphere：半球（hemi- 半）；hydrosphere：水圈（hydro- 水）"]},
+ co:[["the Earth's hydrosphere","地球水圈","The hydrosphere covers most of the Earth's surface."],["fresh water in the hydrosphere","水圈中的淡水","Only a small share of the hydrosphere is fresh water."],["hydrosphere and atmosphere","水圈与大气圈","Water moves between the hydrosphere and atmosphere."]],
+ ie:{r:[["The hydrosphere includes all water on the Earth's surface, from oceans to glaciers.","水圈包括地表所有水体，从海洋到冰川。"],["Only a small fraction of the hydrosphere is available as fresh drinking water.","水圈中只有一小部分可作为淡水饮用。"]],w:[["Protecting the hydrosphere is essential for sustainable development.","保护水圈对可持续发展至关重要。"],["Pollution of the hydrosphere threatens both wildlife and human health.","水圈污染威胁野生动物与人类健康。"]],s:[["In my country the hydrosphere is under pressure from industrial farming.","在我的国家，水圈正承受工业化农业的压力。"],["We tend to think of the hydrosphere as a shared resource.","我们往往把水圈看作一种共享资源。"]]}},
+
+{w:"lithosphere",ipa:"/ˈlɪθəʊˌsfɪə/",pos:"n.",cn:"岩石圈",scene:"图中包裹地幔的灰绿色硬壳，包含地壳与上地幔顶部",
+ rel:{s:[],a:[],d:["lithospheric adj. 岩石圈的"],r:["crust 地壳","mantle 地幔","tectonic plate 板块","atmosphere"],c:["lithosphere 岩石圈（litho- 石）与 hydrosphere 水圈（hydro- 水）词根不同"]},
+ co:[["the Earth's lithosphere","地球岩石圈","The lithosphere is broken into several large plates."],["lithospheric plate","岩石圈板块","Plates of the lithosphere move only a few centimetres a year."],["movement of the lithosphere","岩石圈运动","Earthquakes are linked to movement of the lithosphere."]],
+ ie:{r:[["The lithosphere is broken into tectonic plates that move slowly over time.","岩石圈分裂为随时间缓慢移动的板块。"],["Earthquakes occur where plates of the lithosphere meet.","地震发生在岩石圈板块交界处。"]],w:[["The movement of the lithosphere shapes mountains and ocean basins.","岩石圈运动塑造了山脉与海盆。"],["Geologists study the lithosphere to understand seismic activity.","地质学家研究岩石圈以理解地震活动。"]],s:[["I find it fascinating that the lithosphere floats on softer rock.","岩石圈漂浮在较软的岩石之上，我觉得这很神奇。"],["We rarely think about the lithosphere beneath our feet.","我们很少想到脚下的岩石圈。"]]}},
+
+{w:"oxygen",ipa:"/ˈɒksɪdʒən/",pos:"n.",cn:"氧气",scene:"放大框中一对蓝色圆球，表示 O₂ 分子",
+ rel:{s:[],a:[],d:["oxygenate v. 供氧","oxygenation n. 供氧"],r:["hydrogen","carbon dioxide","oxide","photosynthesis 光合作用"],c:["oxygen 氧气（元素 O₂）与 oxide 氧化物（氧与其他元素的化合物）"]},
+ co:[["oxygen levels","含氧量","Oxygen levels drop at high altitude."],["breathe in oxygen","吸入氧气","Mountaineers need to breathe in oxygen above a certain height."],["oxygen supply","氧气供应","A steady oxygen supply is vital for marine life."]],
+ ie:{r:[["Plants release oxygen as a by-product of photosynthesis.","植物在光合作用中释放氧气作为副产物。"],["Oxygen levels fall as altitude increases.","氧气含量随海拔升高而下降。"]],w:[["Forests are described as the lungs of the planet because they produce oxygen.","森林因制造氧气被称为地球之肺。"],["A steady oxygen supply is vital for marine ecosystems.","稳定的氧气供应对海洋生态系统至关重要。"]],s:[["At high altitude I really noticed the lack of oxygen.","在高海拔地区我真切感到缺氧。"],["Trees improve the air we breathe by releasing oxygen.","树木释放氧气，改善我们呼吸的空气。"]]}},
+
+{w:"oxide",ipa:"/ˈɒksaɪd/",pos:"n.",cn:"氧化物",scene:"放大框中橙色圆球与棕色多面体相连，表示氧化物",
+ rel:{s:[],a:[],d:["oxidation n. 氧化","oxidise v. 氧化"],r:["oxygen","carbon dioxide 二氧化碳（一种氧化物）","nitrogen oxide 氮氧化物","rust 铁锈"],c:["oxide 氧化物；oxygen 氧气。前者是化合物类别，后者是元素"]},
+ co:[["nitrogen oxides","氮氧化物","Nitrogen oxides from vehicles contribute to urban smog."],["iron oxide","氧化铁","Iron oxide gives the soil its reddish colour."],["oxide layer","氧化层","An oxide layer forms on the metal surface."]],
+ ie:{r:[["Nitrogen oxides from vehicles contribute to urban smog.","车辆排放的氮氧化物促成城市烟雾。"],["Iron oxide gives the soil its reddish colour.","氧化铁使土壤呈红色。"]],w:[["Governments should set stricter limits on nitrogen oxide emissions.","政府应对氮氧化物排放设定更严格的限值。"],["Oxidation of metals causes billions in damage each year.","金属氧化每年造成数十亿损失。"]],s:[["We hear a lot about nitrogen oxides in car exhaust.","我们常听到汽车尾气中的氮氧化物。"],["Rust is basically iron oxide, isn't it?","铁锈本质上就是氧化铁，对吧？"]]}},
+
+{w:"carbon dioxide",ipa:"/ˌkɑːbən daɪˈɒksaɪd/",pos:"n.",cn:"二氧化碳",scene:"放大框中绿-橙-绿三球直线相连，表示 CO₂ 分子",
+ rel:{s:[],a:[],d:[],r:["oxide 氧化物（上位词）","greenhouse gas 温室气体","photosynthesis","emission 排放"],c:["carbon dioxide 二氧化碳（di- 二）与 carbon monoxide 一氧化碳（mono- 一）拼写与含义不同"]},
+ co:[["carbon dioxide emissions","二氧化碳排放","Carbon dioxide emissions have risen sharply."],["absorb carbon dioxide","吸收二氧化碳","Forests absorb carbon dioxide from the air."],["carbon dioxide levels","二氧化碳浓度","Carbon dioxide levels are monitored at the station."]],
+ ie:{r:[["Plants absorb carbon dioxide during photosynthesis.","植物在光合作用中吸收二氧化碳。"],["Carbon dioxide levels in the atmosphere have risen steadily.","大气中的二氧化碳浓度稳步上升。"]],w:[["Cutting carbon dioxide emissions should be a priority for all governments.","削减二氧化碳排放应是各国政府的优先事项。"],["Reforestation helps remove carbon dioxide from the atmosphere.","植树造林有助于从大气中移除二氧化碳。"]],s:[["I try to reduce my carbon dioxide footprint by taking public transport.","我通过乘坐公共交通减少二氧化碳足迹。"],["Carbon dioxide is often in the news because of climate change.","二氧化碳因气候变化常出现在新闻中。"]]}},
+
+{w:"hydrogen",ipa:"/ˈhaɪdrədʒən/",pos:"n.",cn:"氢气",scene:"放大框中一对橙色圆球，表示 H₂ 分子",
+ rel:{s:[],a:[],d:["hydrogenous adj. 含氢的"],r:["oxygen","water 水","fuel 燃料","hydrosphere（同为 hydro- 词根）"],c:["hydrogen 氢气与 oxygen 氧气：都是气体元素，化学符号 H₂ 与 O₂"]},
+ co:[["hydrogen fuel","氢燃料","Hydrogen fuel produces water rather than carbon emissions."],["hydrogen atoms","氢原子","A water molecule contains two hydrogen atoms."],["hydrogen energy","氢能","Investment in hydrogen energy is growing."]],
+ ie:{r:[["Hydrogen is the lightest and most abundant element in the universe.","氢是宇宙中最轻、最丰富的元素。"],["Hydrogen fuel cells produce water rather than carbon emissions.","氢燃料电池产生水，不会带来碳排放。"]],w:[["Hydrogen could replace fossil fuels in some forms of transport.","氢能在某些交通领域可替代化石燃料。"],["Investment in hydrogen energy is expanding worldwide.","全球对氢能的投资正在扩大。"]],s:[["Hydrogen cars are still quite rare where I live.","氢燃料汽车在我住的地方仍很少见。"],["I've read that hydrogen could be part of the solution.","我读到过氢能可能是解决方案的一部分。"]]}},
+
+{w:"core",ipa:"/kɔː/",pos:"n.",cn:"中心，核心；地核",scene:"地球剖面最中心的亮黄色内球",
+ rel:{s:["centre 中心","heart 核心"],a:["surface 表面（空间相对）"],d:[],r:["mantle","crust","core skills 核心技能","core curriculum 核心课程"],c:["core 中心、地核；crust 地壳、外壳。剖面图中一内一外"]},
+ co:[["the Earth's core","地核","The Earth's core is made mainly of iron and nickel."],["the core of the problem","问题的核心","We need to get to the core of the problem."],["core skills","核心技能","The course focuses on core skills."]],
+ ie:{r:[["The Earth's inner core is made mainly of iron and nickel.","地球内核主要由铁和镍构成。"],["Temperatures at the core are extremely high.","地核温度极高。"]],w:[["At the core of the debate lies the question of cost.","争论的核心在于成本问题。"],["Universities should focus on core skills rather than narrow specialisation.","大学应聚焦核心技能，狭窄的专业化方向应放在后面。"]],s:[["The core of the issue is a lack of funding.","问题的核心是资金不足。"],["Reading is a core skill that schools must teach well.","阅读是学校必须教好的核心技能。"]]}},
+
+{w:"crust",ipa:"/krʌst/",pos:"n.",cn:"地壳；外壳",scene:"地球剖面最外侧的深色薄环",
+ rel:{s:["shell 外壳"],a:["core 地核（内外相对）"],d:["crusty adj. 有脆皮的"],r:["lithosphere","mantle","a crust of bread 面包皮"],c:["crust 地壳或脆皮；core 核心或地核，位置相反"]},
+ co:[["the Earth's crust","地壳","The Earth's crust is relatively thin."],["a crust of bread","一片面包皮","He ate the crust of bread first."],["crust formation","地壳形成","The study looks at crust formation."]],
+ ie:{r:[["The Earth's crust is relatively thin compared with the mantle.","与地幔相比，地壳相对较薄。"],["Most earthquakes originate in the crust.","多数地震源于地壳。"]],w:[["The crust is the outermost layer of the solid Earth.","地壳是固体地球的最外层。"],["Mineral resources are found within the crust.","矿产资源存在于地壳之中。"]],s:[["It's amazing that the crust is so thin compared with the rest of the Earth.","与地球其余部分相比，地壳如此之薄，令人惊奇。"],["I like bread with a crisp crust.","我喜欢脆皮面包。"]]}},
+
+{w:"mantle",ipa:"/ˈmæntl/",pos:"n. v.",cn:"地幔；斗篷，披风；覆盖",scene:"地壳之下的橙色厚层，占地球内部体积最大",
+ rel:{s:[],a:[],d:["mantled adj. 被覆盖的"],r:["crust","core","magma 岩浆","a mantle of snow 一层积雪"],c:["mantle 作名词另有「斗篷」义，与地质义同形；不要与 mental（精神的）混淆"]},
+ co:[["the Earth's mantle","地幔","The mantle lies beneath the crust."],["upper mantle","上地幔","The upper mantle is partly molten."],["mantle convection","地幔对流","Mantle convection drives plate movement."]],
+ ie:{r:[["The mantle lies beneath the crust and extends to about 2,900 kilometres.","地幔位于地壳之下，延伸至约 2900 公里。"],["Convection currents in the mantle drive plate movement.","地幔中的对流驱动板块运动。"]],w:[["Heat from the mantle is responsible for volcanic activity.","来自地幔的热量造成了火山活动。"],["The mantle makes up the largest part of the Earth's interior.","地幔构成地球内部最大的部分。"]],s:[["The mantle is something we rarely think about, even though it shapes the surface.","地幔塑造地表，我们却很少想到它。"],["I remember mantle from a story about a cloak.","我从前在一个关于斗篷的故事里见过 mantle 这个词。"]]}},
+
+{w:"longitude",ipa:"/ˈlɒndʒɪˌtjuːd/",pos:"n.",cn:"经度",scene:"地球表面南北向的竖弧网格线",
+ rel:{s:[],a:[],d:["longitudinal adj. 经度的"],r:["latitude 纬度","meridian 子午线","coordinate 坐标"],c:["longitude 经度（连接南北极）与 latitude 纬度（平行于赤道）方向不同"]},
+ co:[["lines of longitude","经线","Lines of longitude run from pole to pole."],["degrees of longitude","经度度数","The island lies at 15 degrees east longitude."],["longitude and latitude","经纬度","The app shows longitude and latitude."]],
+ ie:{r:[["Lines of longitude run from the North Pole to the South Pole.","经线从北极延伸到南极。"],["The city lies at 116 degrees east longitude.","该市位于东经 116 度。"]],w:[["Coordinates such as longitude and latitude locate any point on Earth.","经纬度等坐标可定位地球上的任意一点。"],["The map marks the region between 10 and 20 degrees longitude.","地图标出了东经 10 到 20 度之间的区域。"]],s:[["I'm not very good at reading longitude and latitude on a map.","我不太会看地图上的经纬度。"],["We used longitude and latitude to find the exact spot.","我们用经纬度找到了确切位置。"]]}},
+
+{w:"latitude",ipa:"/ˈlætˌɪtjuːd/",pos:"n.",cn:"纬度",scene:"地球表面东西向的横弧网格线",
+ rel:{s:[],a:[],d:["latitudinal adj. 纬度的"],r:["longitude","equator 赤道","tropics 热带","climate zone 气候带"],c:["latitude 纬度与 longitude 经度拼写相近，含义不同"]},
+ co:[["lines of latitude","纬线","Lines of latitude circle the globe."],["high latitude","高纬度","High latitude regions have long winters."],["latitude and longitude","纬度与经度","The device records latitude and longitude."]],
+ ie:{r:[["Countries at high latitude experience longer winters.","高纬度国家冬季更长。"],["The equator is the line of zero latitude.","赤道是零度纬线。"]],w:[["Temperature generally decreases as latitude increases.","气温通常随纬度升高而降低。"],["Crops grow differently depending on latitude and climate.","作物生长因纬度和气候而异。"]],s:[["Where I live is at a fairly low latitude, so it's warm all year.","我住的地方纬度较低，所以全年温暖。"],["Latitude affects how much sunlight a region receives.","纬度影响一个地区接收多少阳光。"]]}},
+
+{w:"horizon",ipa:"/həˈraɪzn/",pos:"n.",cn:"地平线；[~s] 眼界，见识",scene:"海面与天空相接的那条水平线",
+ rel:{s:["skyline 天际线（部分语境）"],a:[],d:["horizontal adj. 水平的"],r:["altitude","outlook 视野","vista 远景"],c:["horizon 地平线；skyline 天际线（建筑物轮廓）。broaden one's horizons 中须用复数"]},
+ co:[["on the horizon","即将出现","A new solution is on the horizon."],["below the horizon","地平线以下","The sun sank below the horizon."],["broaden one's horizons","开阔眼界","Travel broadens students' horizons."]],
+ ie:{r:[["The sun disappeared below the horizon.","太阳消失在地平线下。"],["No land was visible on the horizon.","地平线上看不到陆地。"]],w:[["Travel broadens students' horizons and builds independence.","旅行开阔学生眼界并培养独立性。"],["A new approach to the problem is on the horizon.","解决该问题的新方法即将出现。"]],s:[["The view out to the horizon was stunning.","望向地平线的景色令人惊叹。"],["Living abroad really broadened my horizons.","出国生活确实开阔了我的眼界。"]]}},
+
+{w:"altitude",ipa:"/ˈæltɪˌtjuːd/",pos:"n.",cn:"高度，海拔",scene:"右侧山峰顶端，表示高出海平面的距离",
+ rel:{s:["height 高度","elevation 海拔"],a:["depth 深度"],d:["altitudinal adj. 高度的"],r:["horizon","oxygen 含氧量","sea level 海平面"],c:["altitude 海拔与 attitude 态度拼写相近，意思完全不同"]},
+ co:[["at high altitude","在高海拔","At high altitude the air is thinner."],["altitude sickness","高原反应","He suffered from altitude sickness."],["gain altitude","爬升高度","The plane began to gain altitude."]],
+ ie:{r:[["The city sits at an altitude of over 3,000 metres.","这座城市海拔超过 3000 米。"],["Oxygen becomes thinner as altitude increases.","海拔升高时氧气变得稀薄。"]],w:[["High altitude can affect both health and agricultural output.","高海拔会影响健康与农业产量。"],["The village is located at a modest altitude in the mountains.","该村位于山中海拔不高处。"]],s:[["I got altitude sickness when we climbed above 4,000 metres.","我们爬到 4000 米以上时我出现了高原反应。"],["The altitude made it hard to breathe at first.","起初海拔让我呼吸困难。"]]}},
+
+{w:"disaster",ipa:"/dɪˈzɑːstə/",pos:"n.",cn:"灾难",scene:"右侧喷发的火山，表示突发自然灾害",
+ rel:{s:["catastrophe 大灾难","calamity 灾祸","tragedy 悲剧"],a:[],d:["disastrous adj. 灾难性的","disastrously adv."],r:["hazard 隐患","earthquake 地震","flood 洪水","emergency 紧急情况"],c:["disaster 已发生的灾难；hazard 潜在危险，尚未成灾"]},
+ co:[["natural disaster","自然灾害","Earthquakes are destructive natural disasters."],["disaster relief","救灾","Disaster relief began within hours."],["disaster area","灾区","The region was declared a disaster area."]],
+ ie:{r:[["Earthquakes are among the most destructive natural disasters.","地震是最具破坏力的自然灾害之一。"],["The disaster relief operation began within hours.","救灾行动在数小时内启动。"]],w:[["Governments should invest more in disaster prevention than in disaster relief.","政府应把更多投资放在防灾上，救灾投入应当排在其后。"],["Natural disasters can have long-lasting effects on local economies.","自然灾害会对地方经济产生长期影响。"]],s:[["The earthquake was a real disaster for the whole region.","这场地震对整个地区是一场真正的灾难。"],["We should be better prepared for natural disasters.","我们应为自然灾害做好更充分准备。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+const cnOn=el=>el&&el.classList.contains('mask-cn')&&el.classList.contains('masked');
+
+function renderTable(){
+  $('wordTable').innerHTML=D.map((x,i)=>`<tr class="word-row" data-i="${i}"><td class="wd">${x.w}</td><td class="ipa">${x.ipa}</td><td class="pos">${x.pos}</td><td class="mask-cn cn-text">${x.cn}</td><td>${x.scene}</td></tr>`).join('');
+  $('wordTable').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>openWord(byName(D[+tr.dataset.i].w)));
+}
+function renderRel(){
+  const cats=[['s','同义 / 近义','ch-s'],['a','反义（含空间相对）','ch-a'],['d','派生词','ch-d'],['r','相关词群','ch-r'],['c','易混淆词汇','ch-c']];
+  $('relGrid').innerHTML=D.map(x=>`<div class="rel-card"><h4>${x.w} <span class="ipa">${x.ipa}</span></h4>${cats.map(([k,t,cl])=>x.rel[k].length?`<div class="rel-note">${t}</div><div>${x.rel[k].map(z=>`<span class="chip ${cl}">${z}</span>`).join('')}</div>`:'').join('')}</div>`).join('');
+}
+function renderColl(){
+  $('collTable').innerHTML=D.flatMap(x=>x.co.map(c=>`<tr><td class="wd">${c[0]}</td><td class="mask-cn cn-text">${c[1]}</td><td>${c[2]}</td></tr>`)).join('');
+}
+function renderIelts(){
+  const labels={r:'雅思阅读 Reading',w:'雅思写作 Writing',s:'雅思口语 Speaking'};
+  $('ieltsGrid').innerHTML=D.map(x=>`<div class="ielts-card"><h4>${x.w}</h4>${Object.keys(labels).map(k=>`<div class="rel-note">${labels[k]}</div>${x.ie[k].map(p=>`<div class="ielts-item"><div class="en">Earth's Spheres and Coordinates</div><div class="zh mask-cn cn-text">${p[1]}</div></div>`).join('')}`).join('')}</div>`).join('');
+}
+function renderNav(){
+  const chs=Array.from({length:22},(_,i)=>i+1);
+  $('chapterNav').innerHTML=chs.map(n=>`<button class="nav-item ${n===1?'on':'off'}">Chapter ${n} ${n===1?'自然地理':''}<span>${n===1?'进行中':'待制作'}</span></button>`).join('')+'<div class="nav-item off">索引（原书 p.312）<span>p.312</span></div>';
+  const names=['地球圈层与坐标','灾害与异常现象'];
+  $('groupNav').innerHTML=Array.from({length:18},(_,i)=>i+1).map(n=>{
+    if(n<=2){
+      const href=n===1?'词群01-地球圈层与坐标.html':'词群02-灾害与异常现象.html';
+      return `<a class="nav-item ${n===1?'on':''}" href="${href}">词群 ${n}<span>${n===1?'当前':names[n-1]}</span></a>`;
+    }
+    return `<div class="nav-item off">词群 ${n}<span>待制作</span></div>`;
+  }).join('');
+}
+
+let curTag=null;
+function openWord(w){
+  const x=byName(w); if(!x)return; curTag=w;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span class="pos">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip ch-s">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip ch-a">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip ch-d">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip ch-r">相关 ${x.rel.r.join('、')}</div><div class="chip ch-c">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open'); $('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+
+function feedback(id,ok,msg){const f=$(id+'fb');f.className='fb show '+(ok?'good':'bad');f.innerHTML=(ok?'<b>正确。</b> ':'<b>再看一遍。</b> ')+msg;}
+
+let pick=[0,7,9,12,14];
+function renderQ1(){
+  const opts=[...pick].sort(()=>Math.random()-.5);
+  $('q1opts').innerHTML=opts.map(i=>`<button class="opt" data-i="${i}">${D[i].cn}</button>`).join('');
+  $('q1opts').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.i,ok=i===pick[0];
+    document.querySelectorAll('#q1opts .opt').forEach(x=>{if(+x.dataset.i===pick[0])x.classList.add('correct');else if(x===b)x.classList.add('wrong');});
+    feedback('q1',ok,`${D[pick[0]].w} 的释义是「${D[pick[0]].cn}」。`);
+  });
+  $('q1prompt')&&($('q1prompt').textContent=`题目：${D[pick[0]].w}`);
+}
+
+let q2Target='mantle', quiz2Mode=false;
+function initQ2(){
+  $('q2prompt').textContent='题目：在上方场景图中点击「地幔（地壳之下的厚层）」对应的英文标签。';
+  $('q2start').onclick=()=>{
+    quiz2Mode=true;
+    $('q2fb').className='fb show';
+    $('q2fb').innerHTML='辨认模式已开启，请到上方场景图点击你认为对应的标签。';
+    $('secB').scrollIntoView({behavior:'smooth',block:'start'});
+  };
+}
+
+let q3Target='altitude';
+function initQ3(){
+  $('q3prompt').textContent=`题目：海拔，高度（n.）——请写出英文单词。`;
+  $('q3check').onclick=()=>{
+    const v=$('q3input').value.trim().toLowerCase(),ok=v===q3Target;
+    feedback('q3',ok,ok?'正确：altitude，注意与 attitude（态度）区分。':`正确答案是 altitude。你写的是「${v||'空'}」。`);
+  };
+}
+
+let q4Ans='horizon';
+function renderQ4(){
+  $('q4prompt').textContent='题目：表示「眼界、见识」且构成 broaden one\'s ___ 搭配的词是哪一个？';
+  const ops=['horizon','altitude','latitude','atmosphere'].sort(()=>Math.random()-.5);
+  $('q4opts').innerHTML=ops.map(o=>`<button class="opt" data-w="${o}">${o}</button>`).join('');
+  $('q4opts').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const ok=b.dataset.w===q4Ans;
+    document.querySelectorAll('#q4opts .opt').forEach(x=>{if(x.dataset.w===q4Ans)x.classList.add('correct');else if(x===b)x.classList.add('wrong');});
+    feedback('q4',ok,'broaden one\'s horizons 意为开阔眼界，须用 horizon 的复数形式。');
+  });
+}
+
+let q5Ans='absorb';
+function renderQ5(){
+  $('q5prompt').textContent='题目：Forests ___ carbon dioxide during photosynthesis.（森林在光合作用中吸收二氧化碳）';
+  const ops=['absorb','release','emit','produce'].sort(()=>Math.random()-.5);
+  $('q5opts').innerHTML=ops.map(o=>`<button class="opt" data-w="${o}">${o}</button>`).join('');
+  $('q5opts').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const ok=b.dataset.w===q5Ans;
+    document.querySelectorAll('#q5opts .opt').forEach(x=>{if(x.dataset.w===q5Ans)x.classList.add('correct');else if(x===b)x.classList.add('wrong');});
+    feedback('q5',ok,'absorb carbon dioxide 吸收二氧化碳；release / emit 是相反方向。');
+  });
+}
+
+$('toggleCn').onclick=()=>{
+  const on=document.body.classList.toggle('hide-cn');
+  document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));
+  $('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';
+};
+document.addEventListener('click',e=>{
+  const m=e.target.closest('.mask-cn.masked');
+  if(m)m.classList.add('revealed');
+});
+$('goQuiz').onclick=()=>$('secQuiz').scrollIntoView({behavior:'smooth'});
+$('drawerClose').onclick=closeWord;
+$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>{
+  if(quiz2Mode){
+    const ok=t.dataset.word===q2Target;
+    feedback('q2',ok,ok?'正确：地幔对应 mantle。':`你点的是 ${t.dataset.word}；地幔对应 mantle。`);
+    quiz2Mode=false;
+    $('q2').scrollIntoView({behavior:'smooth',block:'center'});
+    return;
+  }
+  openWord(t.dataset.word);
+}));
+
+renderTable();renderRel();renderColl();renderIelts();renderNav();
+renderQ1();initQ2();initQ3();renderQ4();renderQ5();
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

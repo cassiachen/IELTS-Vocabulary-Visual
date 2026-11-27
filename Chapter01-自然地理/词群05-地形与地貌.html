@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 5</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#215f80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f7fafb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#215f80;stroke:#215f80}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 5 · 地形与地貌（原书 p.006）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Landforms and Terrain</div>
+      <h1>地形与地貌</h1>
+      <p>一张横贯大陆的地貌剖面：左侧海岸悬崖临海，河口堆出三角洲；中部平原铺开，低洼处是沼泽，沙地上嵌着绿洲；右侧高原抬升，山体藏着洞穴，雪山上冰川下延、雪崩滑落。地下传来地震波。</p>
+      <div class="goals">
+        <div class="goal"><b>地表形态</b><span>terrain / landscape / continent / plain / plateau</span></div>
+        <div class="goal"><b>水与沉积</b><span>delta / swamp / oasis / glacier / avalanche</span></div>
+        <div class="goal"><b>岩石与震动</b><span>cliff / cave / seismic</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="地形与地貌剖面图，含13个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7e6f0"/><stop offset=".6" stop-color="#e8f0f2"/><stop offset="1" stop-color="#f2f1e9"/></linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83b9d2"/><stop offset="1" stop-color="#3a7c9f"/></linearGradient>
+          <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6d6a6"/><stop offset="1" stop-color="#94ac78"/></linearGradient>
+          <linearGradient id="desert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7d4a4"/><stop offset="1" stop-color="#cdb17c"/></linearGradient>
+          <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a29a86"/><stop offset="1" stop-color="#796f5d"/></linearGradient>
+          <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fa9a6"/><stop offset="1" stop-color="#6f7d76"/></linearGradient>
+          <linearGradient id="snowG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e8ee"/></linearGradient>
+          <linearGradient id="iceG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f4f8"/><stop offset="1" stop-color="#9dc9d9"/></linearGradient>
+          <linearGradient id="strata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a88e70"/><stop offset=".6" stop-color="#8b725c"/><stop offset="1" stop-color="#6d5949"/></linearGradient>
+          <linearGradient id="swampG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9b98f"/><stop offset="1" stop-color="#7c9a83"/></linearGradient>
+          <radialGradient id="pondG"><stop offset="0" stop-color="#b8dae2"/><stop offset="1" stop-color="#7ba9b6"/></radialGradient>
+          <radialGradient id="oasisG"><stop offset="0" stop-color="#bfe0c2"/><stop offset="1" stop-color="#8fbc8c"/></radialGradient>
+          <pattern id="strataLine" width="120" height="24" patternUnits="userSpaceOnUse"><path d="M0 12q30-7 60 0t60 0" stroke="#6b5542" stroke-width=".9" fill="none" opacity=".4"/></pattern>
+          <pattern id="rockTex" width="34" height="26" patternUnits="userSpaceOnUse"><path d="M2 6l9 4-3 9M20 2l-4 12 10 5" stroke="#5f584b" stroke-width="1" fill="none" opacity=".5"/></pattern>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <rect width="1200" height="760" fill="url(#sky)"/>
+        <g opacity=".65"><circle cx="108" cy="76" r="24" fill="#f7e6b0"/><circle cx="108" cy="76" r="36" fill="#f7e6b0" opacity=".26"/></g>
+        <g fill="#fff" opacity=".72">
+          <ellipse cx="392" cy="92" rx="58" ry="15"/><ellipse cx="430" cy="84" rx="40" ry="12"/>
+          <ellipse cx="838" cy="70" rx="52" ry="14"/><ellipse cx="874" cy="62" rx="34" ry="11"/>
+        </g>
+        <path d="M690 300q70-96 140-40 40-72 96-8 56-46 106 22 60-40 168 26v90H690z" fill="#b8c6c4" opacity=".3"/>
+
+        <path d="M0 430Q108 426 200 430L200 762H0Z" fill="url(#sea)"/>
+        <g stroke="#dceef4" stroke-width="1.3" fill="none" opacity=".5">
+          <path d="M22 462q26-7 52 0t52 0M118 492q26-7 52 0t52 0M34 528q26-7 52 0t52 0"/>
+        </g>
+
+        <path d="M200 430L232 298L330 304L362 398L542 400L600 388L660 392L700 318L842 322L884 232L940 208L982 254L1020 250L1078 150L1108 118L1160 184L1200 220L1200 762H200Z" fill="url(#land)"/>
+        <path d="M200 430L232 298L330 304L362 398L542 400L600 388L660 392L700 318L842 322L884 232L940 208L982 254L1020 250L1078 150L1108 118L1160 184L1200 220" fill="none" stroke="#e9f0dd" stroke-width="3"/>
+
+        <path d="M232 298L330 304L362 398L260 400z" fill="url(#rock)"/>
+        <path d="M232 298L330 304L362 398L260 400z" fill="url(#rockTex)"/>
+        <g stroke="#5f584b" stroke-width="1.4" fill="none" opacity=".7"><path d="M250 320l30 8-10 24M292 332l26 6-8 28M268 372l30-6M320 360l20 12"/></g>
+
+        <path d="M196 430q-38-4-72 10t-58 24q54-8 88-18t42-16z" fill="#c9b48d"/>
+        <path d="M198 430q-30 2-52 12t-46 18" fill="none" stroke="#e2d0a8" stroke-width="2"/>
+        <path d="M300 360q-38 20-58 46t-42 24" fill="none" stroke="#9dc4d3" stroke-width="6" opacity=".85" stroke-linecap="round"/>
+
+        <g>
+          <path d="M390 400q70-8 140 0v26q-70 8-140 0z" fill="#b6cb92" opacity=".7"/>
+          <g stroke="#8aa86e" stroke-width="1.4" fill="none" opacity=".8">
+            <path d="M400 404l2-12M416 406l-2-14M434 402l3-12M452 406l-2-13M472 403l2-12M492 406l-3-12M512 402l2-13"/>
+          </g>
+        </g>
+
+        <g>
+          <path d="M446 400q16-12 36-4t36 2q14-8 30 2l-4 20q-48 10-98 0z" fill="url(#swampG)"/>
+          <ellipse cx="482" cy="406" rx="30" ry="7" fill="url(#pondG)" opacity=".85"/>
+          <g stroke="#6f9068" stroke-width="2" fill="none" stroke-linecap="round">
+            <path d="M456 406v-24M464 408v-30M500 406v-26M510 408v-20"/>
+          </g>
+          <g fill="#94a86a"><ellipse cx="454" cy="380" rx="3" ry="7"/><ellipse cx="464" cy="376" rx="3" ry="8"/><ellipse cx="500" cy="378" rx="3" ry="8"/><ellipse cx="510" cy="386" rx="3" ry="6"/></g>
+        </g>
+
+        <path d="M542 400q60-12 118-8v56q-58 4-118 8z" fill="url(#desert)"/>
+        <g stroke="#b89c6a" stroke-width="1" fill="none" opacity=".7"><path d="M560 414q24-8 48 0M596 436q24-8 48 0M556 448q20-6 40 0"/></g>
+        <g>
+          <ellipse cx="618" cy="412" rx="30" ry="14" fill="url(#oasisG)"/>
+          <ellipse cx="618" cy="412" rx="18" ry="7" fill="url(#pondG)"/>
+          <g transform="translate(606,404)"><path d="M0 0v-30M0-30l-12-8M0-30l12-8" stroke="#8a6b46" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M-12-38q-14-4-18 6 12 6 18-6M12-38q14-4 18 6-12 6-18-6M0-44q-10-12 0-18 10 6 0 18" fill="#6f9a63"/></g>
+          <g transform="translate(634,408)"><path d="M0 0v-24M0-24l-10-6M0-24l10-6" stroke="#8a6b46" stroke-width="2" fill="none"/><path d="M-10-30q-10-2-14 5 9 4 14-5M10-30q10-2 14 5-9 4-14-5" fill="#6f9a63"/></g>
+        </g>
+
+        <path d="M700 318q70-6 142 4l-8 18q-66-8-134-4z" fill="#a9bd86" opacity=".8"/>
+        <g stroke="#7f9a63" stroke-width="1.3" fill="none" opacity=".8"><path d="M724 326l2-12M748 328l-2-12M776 326l3-11M804 330l-2-12"/></g>
+
+        <path d="M842 322L884 232L940 208L982 254L1006 264L976 320L916 340L866 344z" fill="url(#mountain)"/>
+        <path d="M842 322L884 232L940 208L982 254L1006 264L976 320L916 340L866 344z" fill="url(#rockTex)"/>
+        <path d="M906 306q22-26 46-16 18 8 12 30-30 12-58-2z" fill="#4b463e"/>
+        <path d="M908 304q22-24 44-14 16 8 10 26-28 10-54-2z" fill="#2f2c28"/>
+        <path d="M912 300q18-16 34-10" fill="none" stroke="#8b806d" stroke-width="1.2" opacity=".7"/>
+        <g stroke="#5d5b52" stroke-width="1.2" fill="none" opacity=".55"><path d="M884 244l16 18-8 22M956 224l-14 20 8 24M930 236l4 18"/></g>
+
+        <path d="M1020 250L1078 150L1108 118L1160 184L1200 220L1200 300L1130 292L1074 306L1030 300z" fill="url(#mountain)"/>
+        <path d="M1078 150L1108 118L1160 184L1130 180L1110 158L1086 180L1056 202z" fill="url(#snowG)"/>
+        <path d="M1078 150L1108 118L1160 184" fill="none" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+        <path d="M1096 176q10 52 18 90t32 42q-8-44-24-74t-26-58z" fill="url(#iceG)"/>
+        <path d="M1102 188q8 46 16 78t28 38" fill="none" stroke="#e8f6fa" stroke-width="2" opacity=".9"/>
+        <g fill="#fff" opacity=".92">
+          <circle cx="1066" cy="212" r="5"/><circle cx="1056" cy="232" r="4"/><circle cx="1048" cy="252" r="3.5"/>
+          <circle cx="1074" cy="240" r="3"/><circle cx="1058" cy="270" r="3"/><circle cx="1042" cy="276" r="2.5"/>
+        </g>
+        <path d="M1076 206q-14 30-28 62" fill="none" stroke="#f4fbfe" stroke-width="3" stroke-dasharray="6 5" opacity=".9"/>
+
+        <rect x="0" y="520" width="1200" height="240" fill="url(#strata)"/>
+        <rect x="0" y="520" width="1200" height="240" fill="url(#strataLine)"/>
+        <path d="M0 520h1200" stroke="#7e6852" stroke-width="2"/>
+        <path d="M0 606h1200M0 692h1200" stroke="#5f4d3e" stroke-width="1" opacity=".4"/>
+
+        <g>
+          <circle cx="614" cy="676" r="7" fill="#c96a40"/>
+          <circle cx="614" cy="676" r="14" fill="none" stroke="#d98a5b" stroke-width="2" opacity=".7"/>
+          <circle cx="614" cy="676" r="26" fill="none" stroke="#d98a5b" stroke-width="1.6" opacity=".5"/>
+          <circle cx="614" cy="676" r="40" fill="none" stroke="#d98a5b" stroke-width="1.2" opacity=".3"/>
+          <path d="M614 676l34-40M614 676l-32-30M614 676l20 48" stroke="#c96a40" stroke-width="2.2" opacity=".8"/>
+        </g>
+
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M142 140L246 306"/>
+          <path class="leader" d="M280 92L470 392"/>
+          <path class="leader" d="M746 92L926 214"/>
+          <path class="leader" d="M306 240L236 330"/>
+          <path class="leader" d="M636 240L518 396"/>
+          <path class="leader" d="M906 172L920 280"/>
+          <path class="leader" d="M60 372L146 442"/>
+          <path class="leader" d="M456 250L482 374"/>
+          <path class="leader" d="M618 372L616 404"/>
+          <path class="leader" d="M1004 76L1066 208"/>
+          <path class="leader" d="M1122 142L1108 224"/>
+          <path class="leader" d="M684 164L760 320"/>
+          <path class="leader" d="M566 546L614 656"/>
+        </g>
+        <g fill="#8e9aa4">
+          <circle cx="246" cy="306" r="2.5"/><circle cx="470" cy="392" r="2.5"/><circle cx="934" cy="214" r="2.5"/>
+          <circle cx="236" cy="330" r="2.5"/><circle cx="518" cy="396" r="2.5"/><circle cx="920" cy="280" r="2.5"/>
+          <circle cx="156" cy="442" r="2.5"/><circle cx="480" cy="374" r="2.5"/><circle cx="616" cy="404" r="2.5"/>
+          <circle cx="1066" cy="208" r="2.5"/><circle cx="1108" cy="224" r="2.5"/><circle cx="760" cy="320" r="2.5"/>
+          <circle cx="610" cy="656" r="2.5"/>
+        </g>
+
+        <g class="tag" data-word="continent" transform="translate(36,110)"><rect width="106" height="30" rx="5"/><text x="10" y="19">continent</text></g>
+        <g class="tag" data-word="terrain" transform="translate(240,62)"><rect width="90" height="30" rx="5"/><text x="10" y="19">terrain</text></g>
+        <g class="tag" data-word="landscape" transform="translate(700,62)"><rect width="100" height="30" rx="5"/><text x="10" y="19">landscape</text></g>
+        <g class="tag" data-word="cliff" transform="translate(244,210)"><rect width="62" height="30" rx="5"/><text x="10" y="19">cliff</text></g>
+        <g class="tag" data-word="plain" transform="translate(592,210)"><rect width="62" height="30" rx="5"/><text x="10" y="19">plain</text></g>
+        <g class="tag" data-word="cave" transform="translate(880,142)"><rect width="62" height="30" rx="5"/><text x="10" y="19">cave</text></g>
+        <g class="tag" data-word="delta" transform="translate(32,342)"><rect width="62" height="30" rx="5"/><text x="10" y="19">delta</text></g>
+        <g class="tag" data-word="swamp" transform="translate(420,220)"><rect width="70" height="30" rx="5"/><text x="10" y="19">swamp</text></g>
+        <g class="tag" data-word="oasis" transform="translate(584,342)"><rect width="66" height="30" rx="5"/><text x="10" y="19">oasis</text></g>
+        <g class="tag" data-word="avalanche" transform="translate(958,46)"><rect width="100" height="30" rx="5"/><text x="10" y="19">avalanche</text></g>
+        <g class="tag" data-word="glacier" transform="translate(1086,112)"><rect width="82" height="30" rx="5"/><text x="10" y="19">glacier</text></g>
+        <g class="tag" data-word="plateau" transform="translate(678,134)"><rect width="82" height="30" rx="5"/><text x="10" y="19">plateau</text></g>
+        <g class="tag" data-word="seismic" transform="translate(490,516)"><rect width="76" height="30" rx="5"/><text x="10" y="19">seismic</text></g>
+
+        <g font-size="10" fill="#6c7885">
+          <path d="M36 746h34" stroke="#c96a40" stroke-width="2"/><text x="78" y="749">地下震源与地震波</text>
+          <path d="M222 746h34" stroke="#7ba9b6" stroke-width="2"/><text x="264" y="749">地表沉积与水体</text>
+          <text x="1120" y="749">原书 p.006</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。剖面从海岸三角洲到高山冰川，地下震源向外发出地震波。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"seismic",ipa:"/'saɪzmɪk/",pos:"adj.",cn:"地震的，地震引起的",scene:"地层深处向外扩散的地震波",
+ rel:{s:["tectonic 构造的（相关）"],a:[],d:["seismology n. 地震学","seismograph n. 地震仪"],r:["earthquake","tremor 震动","fault 断层","magma 岩浆"],c:["seismic 指地震的；seismology 是研究地震的学科"]},
+ co:[["seismic activity","地震活动","Seismic activity increased near the fault."],["seismic waves","地震波","Seismic waves travel through the crust."],["seismic hazard","地震灾害","The map shows the seismic hazard of the region."]],
+ ie:{r:[["The article studies seismic records from the last decade.","文章研究了近十年的地震记录。"],["Seismic data helped locate the epicentre.","地震数据帮助确定了震中。"]],w:[["Buildings should be designed to resist seismic shock.","建筑应设计成能抵抗地震震动。"],["The report assesses the seismic risk of the area.","报告评估了该地区的地震风险。"]],s:[["We had a lesson on seismic waves today.","我们今天上了一节关于地震波的课。"],["Seismic activity is common in that country.","那个国家地震活动很常见。"]]}},
+{w:"avalanche",ipa:"/'ævəlɑːntʃ/",pos:"n.",cn:"雪崩",scene:"雪山上沿陡坡滚落的雪团与雪痕",
+ rel:{s:["snowslide 雪崩（近义）"],a:[],d:[],r:["snow 雪","slope 斜坡","mountain 山","landslide 山崩"],c:["avalanche 是积雪崩落；landslide 是土石滑落"]},
+ co:[["a deadly avalanche","致命雪崩","A deadly avalanche hit the ski resort."],["avalanche warning","雪崩预警","An avalanche warning was issued for the region."],["be buried in an avalanche","被雪崩掩埋","The climbers were buried in an avalanche."]],
+ ie:{r:[["The avalanche was triggered by a sudden rise in temperature.","雪崩由气温骤升引发。"],["Several avalanches blocked the mountain road.","几场雪崩阻断了山路。"]],w:[["Skiers should check avalanche reports before setting off.","滑雪者出发前应查看雪崩报告。"],["Afforestation can reduce the risk of avalanches on steep slopes.","植树造林能降低陡坡雪崩风险。"]],s:[["We saw an avalanche on the mountain last winter.","去年冬天我们在山上看到雪崩。"],["The guide warned us about avalanches.","向导提醒我们注意雪崩。"]]}},
+{w:"terrain",ipa:"/te'reɪn/",pos:"n.",cn:"地形",scene:"画面中连绵起伏的整片地表",
+ rel:{s:["topography 地形（近义）","landform 地貌"],a:[],d:[],r:["landscape","plain","plateau","slope 斜坡"],c:["terrain 指地表形态；topography 更强调对地形的测绘与研究"]},
+ co:[["mountainous terrain","多山地形","The route crosses mountainous terrain."],["rough terrain","崎岖地形","The vehicle is designed for rough terrain."],["flat terrain","平坦地形","Flat terrain is easier to build on."]],
+ ie:{r:[["The map shows the terrain of the whole valley.","地图显示了整个山谷的地形。"],["Rocky terrain made the journey difficult.","多岩地形让旅程变得艰难。"]],w:[["Cyclists need to consider the terrain before planning a route.","骑行者规划路线前需要考虑地形。"],["The terrain affects how quickly water drains away.","地形影响排水速度。"]],s:[["The terrain here is quite hilly.","这里地形多山。"],["We cycled through some difficult terrain.","我们骑车穿过一些难走的地带。"]]}},
+{w:"landscape",ipa:"/'lændskeɪp/",pos:"n. v.",cn:"风景，地貌；对……进行景观美化",scene:"从海岸到雪山的整幅自然景观",
+ rel:{s:["scenery 景色","view 景观"],a:[],d:["landscaping n. 景观设计"],r:["terrain","scenery 风景","environment 环境","garden 花园"],c:["landscape 强调地表整体风貌；scenery 侧重自然景色给人的观感"]},
+ co:[["a beautiful landscape","美丽风景","The region is known for its beautiful landscape."],["landscape design","景观设计","The city invested in landscape design."],["urban landscape","城市景观","The urban landscape has changed rapidly."]],
+ ie:{r:[["The article describes the changing landscape of the coast.","文章描述了海岸地貌的变化。"],["Tourists are drawn to the mountain landscape.","游客被山地景观吸引。"]],w:[["New policies should protect the rural landscape.","新政策应保护乡村景观。"],["The report compares urban and rural landscapes.","报告比较了城市与乡村景观。"]],s:[["The landscape here is amazing.","这里风景很美。"],["I took photos of the winter landscape.","我拍了冬日风景的照片。"]]}},
+{w:"continent",ipa:"/'kɒntɪnənt/",pos:"n.",cn:"大陆；洲",scene:"画面中从海岸延伸至雪山的整块陆地",
+ rel:{s:["landmass 陆块（近义）"],a:["ocean 海洋"],d:["continental adj. 大陆的"],r:["ocean 海洋","island 岛屿","plateau"," coast 海岸"],c:["continent 指大块陆地；island 是被水包围的较小陆地"]},
+ co:[["a vast continent","辽阔的大陆","Asia is a vast continent."],["continental climate","大陆性气候","The area has a continental climate."],["cross the continent","横穿大陆","They travelled across the continent."]],
+ ie:{r:[["The continent stretches from the tropics to the polar region.","这片大陆从热带延伸到极地。"],["The study compares climates across the continent.","研究比较了整个大陆的气候。"]],w:[["The continent faces serious water shortages.","该大陆面临严重缺水。"],["Trade routes link the continent to other regions.","贸易路线把该大陆与其他地区连接起来。"]],s:[["I have never visited that continent.","我没去过那个洲。"],["It is the largest continent in the world.","它是世界上最大的洲。"]]}},
+{w:"cave",ipa:"/keɪv/",pos:"n.",cn:"洞穴，山洞",scene:"山腰处深色拱形的洞穴入口",
+ rel:{s:["cavern 大洞穴（近义）"],a:[],d:[],r:["cliff","rock 岩石","underground 地下","cave-in 塌方"],c:["cave 泛指山洞；cavern 常指规模更大的地下洞室"]},
+ co:[["a deep cave","深洞","The explorers entered a deep cave."],["cave paintings","洞穴壁画","The cave paintings are thousands of years old."],["cave system","洞穴系统","The region has an extensive cave system."]],
+ ie:{r:[["Early humans sheltered in caves.","早期人类在洞穴中躲避风雨。"],["The cave system attracts many visitors each year.","该洞穴系统每年吸引许多游客。"]],w:[["Caves can provide shelter for rare species.","洞穴能为稀有物种提供栖息地。"],["Tourism should be controlled inside fragile caves.","脆弱洞穴内的旅游应加以控制。"]],s:[["We went into a cave on the hillside.","我们进了山坡上的一个山洞。"],["The cave was dark and cool.","山洞里又黑又凉。"]]}},
+{w:"cliff",ipa:"/klɪf/",pos:"n.",cn:"悬崖，峭壁",scene:"海岸边近乎垂直的岩石崖壁",
+ rel:{s:["precipice 悬崖","escarpment 陡崖"],a:[],d:["cliff-top adj. 崖顶的"],r:["coast 海岸","rock 岩石","slope 斜坡","erosion 侵蚀"],c:["cliff 指近乎垂直的岩壁；slope 是有坡度的斜面"]},
+ co:[["a steep cliff","陡峭悬崖","The house stands on a steep cliff."],["cliff edge","崖边","Keep away from the cliff edge."],["coastal cliffs","海岸峭壁","Coastal cliffs are shaped by waves."]],
+ ie:{r:[["The path runs along the top of the cliff.","小路沿着崖顶延伸。"],["Birds nest on the coastal cliffs.","海鸟在海岸峭壁上筑巢。"]],w:[["Coastal cliffs need protection from erosion.","海岸峭壁需要防止侵蚀。"],["Cliff paths should be maintained for visitors.","崖边步道应为游客维护。"]],s:[["There is a steep cliff near the beach.","海滩附近有陡峭的悬崖。"],["We looked down from the cliff.","我们从悬崖上往下看。"]]}},
+{w:"glacier",ipa:"/'gleɪsiə/",pos:"n.",cn:"冰河，冰川",scene:"雪山上向下延伸的淡蓝色冰舌",
+ rel:{s:["ice river 冰河（近义）"],a:[],d:["glacial adj. 冰川的"],r:["ice 冰","snow 雪","avalanche","erosion 侵蚀"],c:["glacier 是长期流动的大块冰；avalanche 是积雪突然崩落"]},
+ co:[["a melting glacier","融化中的冰川","The glacier is melting rapidly."],["glacier retreat","冰川退缩","Scientists measured the glacier retreat."],["glacial valley","冰川谷","The river flows through a glacial valley."]],
+ ie:{r:[["The glacier has retreated over the past century.","冰川在过去一个世纪里退缩了。"],["Glaciers shape the landscape of the mountains.","冰川塑造了山地景观。"]],w:[["Melting glaciers contribute to rising sea levels.","冰川融化助推海平面上升。"],["Glaciers are important sources of fresh water.","冰川是重要的淡水来源。"]],s:[["We visited a glacier in the Alps.","我们参观了阿尔卑斯山的一处冰川。"],["The glacier looked blue in the sunlight.","冰川在阳光下呈蓝色。"]]}},
+{w:"swamp",ipa:"/swɒmp/",pos:"n.",cn:"沼泽，湿地",scene:"平原低洼处积水并长着芦苇的水塘",
+ rel:{s:["marsh 沼泽","wetland 湿地"],a:[],d:["swampy adj. 沼泽的"],r:["delta","pond 池塘","water 水","reed 芦苇"],c:["swamp 常年积水且植被茂密；marsh 水更浅、以草本植物为主"]},
+ co:[["a swamp area","沼泽地带","The southern part is a swamp area."],["swamp plants","沼泽植物","Swamp plants filter the water."],["drain a swamp","排干沼泽","Farmers drained the swamp for farmland."]],
+ ie:{r:[["The report describes the wildlife of the swamp.","报告描述了沼泽地的野生动物。"],["Swamps absorb heavy rainfall.","沼泽能吸收大量降雨。"]],w:[["Wetlands and swamps should be protected from drainage.","湿地和沼泽应免受排水开发。"],["Swamps can reduce the damage caused by flooding.","沼泽能减轻洪水造成的损失。"]],s:[["There is a swamp near the village.","村子附近有片沼泽。"],["We saw reeds in the swamp.","我们在沼泽里看到了芦苇。"]]}},
+{w:"delta",ipa:"/'deltə/",pos:"n.",cn:"三角洲",scene:"河流入海处摊开的扇形浅色沉积",
+ rel:{s:["river mouth 河口（相关）"],a:[],d:["deltaic adj. 三角洲的"],r:["river 河流","coast 海岸","deposit 沉积","flooding"],c:["delta 是河口沉积形成的陆地；estuary 是河水与海水混合的河口水体"]},
+ co:[["river delta","河流三角洲","The river delta is very fertile."],["delta region","三角洲地区","Rice is grown in the delta region."],["form a delta","形成三角洲","Sediments form a delta at the mouth."]],
+ ie:{r:[["The delta is formed by sediments carried downstream.","三角洲由下游携带的泥沙形成。"],["Farming is dense in the river delta.","河流三角洲农业密集。"]],w:[["Deltas are vulnerable to rising sea levels.","三角洲易受海平面上升影响。"],["The delta region needs careful flood management.","三角洲地区需要细致的洪水管理。"]],s:[["I visited the river delta last summer.","去年夏天我去了河流三角洲。"],["The delta is flat and green.","三角洲平坦又翠绿。"]]}},
+{w:"plain",ipa:"/pleɪn/",pos:"n. adj.",cn:"平原；简朴的；明白的",scene:"中部低平开阔的绿色草地",
+ rel:{s:["flatland 平地（近义）"],a:["mountain 山地"],d:["plainly adv. 清楚地"],r:["plateau","terrain","field 田地","horizon 地平线"],c:["plain 指广阔平坦的地形；plateau 是抬升后的平坦台地"]},
+ co:[["a vast plain","广阔平原","The train crossed a vast plain."],["flood plain","泛滥平原","The flood plain is fertile but risky."],["plain language","简明语言","The leaflet uses plain language."]],
+ ie:{r:[["Wheat is grown across the plain.","平原上种植小麦。"],["The plain stretches to the horizon.","平原一直延伸到地平线。"]],w:[["Flood plains need careful land-use planning.","泛滥平原需要谨慎的土地利用规划。"],["The writer is known for his plain style.","这位作家以朴素的文风闻名。"]],s:[["We drove across a flat plain.","我们开车穿过一片平坦的平原。"],["It is plain to see that it rained.","很明显下过雨。"]]}},
+{w:"plateau",ipa:"/'plætəʊ/",pos:"n.",cn:"高原",scene:"右侧抬升后顶部平坦的台地",
+ rel:{s:["tableland 高地（近义）"],a:[],d:[],r:["plain","mountain 山地","terrain","altitude 海拔"],c:["plateau 顶部平坦且海拔较高；plain 是低海拔的平地"]},
+ co:[["a high plateau","高原","The city sits on a high plateau."],["plateau region","高原地区","The plateau region has a cool climate."],["reach a plateau","进入高原；达到平台期","Prices reached a plateau."]],
+ ie:{r:[["The plateau is surrounded by steep slopes.","高原四周是陡坡。"],["The region lies on a high plateau.","该地区位于高原之上。"]],w:[["Plateau areas often have thin soil.","高原地区土壤常较薄。"],["Growth reached a plateau after five years.","增长在五年后进入平台期。"]],s:[["We stopped at a plateau on the way up.","上山途中我们在高原停了一下。"],["The plateau was windy and cold.","高原上风大又冷。"]]}},
+{w:"oasis",ipa:"/əʊ'eɪsɪs/",pos:"n.",cn:"绿洲；宜人之地",scene:"沙漠中带水塘和棕榈的绿色小块",
+ rel:{s:["refuge 庇护所（引申义）"],a:["desert 沙漠"],d:[],r:["desert 沙漠","water 水","palm 棕榈","irrigation 灌溉"],c:["oasis 是沙漠中有水和植被的地方；desert 是干旱缺水的地带"]},
+ co:[["a desert oasis","沙漠绿洲","The travellers rested at a desert oasis."],["an oasis of calm","宁静之地","The park is an oasis of calm in the city."],["oasis agriculture","绿洲农业","Oasis agriculture depends on groundwater."]],
+ ie:{r:[["The oasis supports a wide range of plants.","这片绿洲养活了多种植物。"],["Trade routes linked one oasis to another.","商路把一处绿洲与另一处连接起来。"]],w:[["Groundwater management is vital for oasis farming.","地下水管理对绿洲农业至关重要。"],["The city offers an oasis of green space.","这座城市提供了一片绿洲般的绿地。"]],s:[["We found a small oasis in the desert.","我们在沙漠里发现了一小片绿洲。"],["The oasis had palm trees and water.","绿洲里有棕榈树和水。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

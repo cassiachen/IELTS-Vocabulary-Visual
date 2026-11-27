@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 7</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#1d6a86}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f7fafb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#1d6a86;stroke:#1d6a86}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 7 · 水域与海岸（原书 p.008）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Waters and Coasts</div>
+      <h1>水域与海岸</h1>
+      <p>画面从左侧开阔的海洋展开，地中海、大西洋与太平洋标出不同的海域，海上帆船与水中鱼群分别对应航海与海洋生物。海面潮汐涨落、水下洋流定向流动；中部海湾凹入陆地，沙滩与水陆交界的岸边沿弧线铺开，整条海岸线蜿蜒其间。右侧山地涌出泉眼，溪流沿坡而下汇成小河，最终流回海湾。</p>
+      <div class="goals">
+        <div class="goal"><b>海洋与海域</b><span>Mediterranean / Atlantic / pacific / ocean / marine</span></div>
+        <div class="goal"><b>航海与海水运动</b><span>navigation / tide / current</span></div>
+        <div class="goal"><b>海岸地貌</b><span>gulf / beach / coast / shore</span></div>
+        <div class="goal"><b>河流源头</b><span>brook / stream / source</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="水域与海岸剖面图，含15个可点击单词标签">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7e8f2"/><stop offset=".62" stop-color="#eaf2f3"/><stop offset="1" stop-color="#f5f2e9"/></linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9dceb"/><stop offset=".38" stop-color="#79b4d0"/><stop offset="1" stop-color="#2f6d92"/></linearGradient>
+          <linearGradient id="seaFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe7f0"/><stop offset="1" stop-color="#8fc0d7"/></linearGradient>
+          <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2e3bd"/><stop offset="1" stop-color="#dcc48f"/></linearGradient>
+          <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdd9ab"/><stop offset="1" stop-color="#9db27e"/></linearGradient>
+          <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7c88a"/><stop offset="1" stop-color="#6f9e64"/></linearGradient>
+          <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d97a0"/><stop offset=".5" stop-color="#6f7d88"/><stop offset="1" stop-color="#596a76"/></linearGradient>
+          <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe8ee"/></linearGradient>
+          <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe2f0"/><stop offset="1" stop-color="#5aa3c4"/></linearGradient>
+          <marker id="arBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2f7fa5"/></marker>
+          <marker id="arTide" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#d08a2e"/></marker>
+          <pattern id="wave" width="60" height="22" patternUnits="userSpaceOnUse"><path d="M0 12q15-8 30 0t30 0" fill="none" stroke="#ffffff" stroke-width="1" opacity=".16"/></pattern>
+          <pattern id="sandDot" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".9" fill="#b49a63" opacity=".6"/><circle cx="10" cy="9" r=".8" fill="#b49a63" opacity=".5"/></pattern>
+          <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".18"/></filter>
+          <filter id="soft" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <!-- 天空 -->
+        <rect width="1200" height="760" fill="url(#sky)"/>
+        <g fill="#fff" opacity=".6"><ellipse cx="250" cy="86" rx="58" ry="14"/><ellipse cx="296" cy="76" rx="40" ry="11"/><ellipse cx="960" cy="96" rx="52" ry="13"/><ellipse cx="1000" cy="88" rx="34" ry="9"/></g>
+        <g fill="none" stroke="#7b8b96" stroke-width="1.6" opacity=".6" stroke-linecap="round"><path d="M620 96q8-8 16 0 8-8 16 0"/><path d="M672 78q6-6 12 0 6-6 12 0"/></g>
+
+        <!-- 海洋主体 -->
+        <path d="M0 344H820q-30 34-58 66-44 52-24 96 18 40-26 76-30 24-46 58-24 52-70 120H0z" fill="url(#sea)"/>
+        <path d="M0 344H820q-30 34-58 66-44 52-24 96 18 40-26 76-30 24-46 58-24 52-70 120H0z" fill="url(#wave)"/>
+        <path d="M0 344H820" stroke="#f4fbfd" stroke-width="2.5" opacity=".85"/>
+        <!-- 远海色块：地中海 / 大西洋 / 太平洋 -->
+        <path d="M470 344H820q-30 34-58 66-44 52-24 96 8 18-4 34H470z" fill="url(#seaFar)" opacity=".45"/>
+        <path d="M250 344v300H150q40-160-10-300z" fill="#1f5f83" opacity=".12"/>
+        <g stroke="#eaf5fa" stroke-width="1" stroke-dasharray="5 5" opacity=".5"><path d="M470 344v210"/><path d="M250 344v300"/></g>
+
+        <!-- 洋流（水下定向流动） -->
+        <g fill="none" stroke="#2f7fa5" stroke-width="3.2" stroke-linecap="round" opacity=".8" marker-end="url(#arBlue)">
+          <path d="M120 600q80-26 168-6"/>
+          <path d="M300 656q90-24 180-4"/>
+          <path d="M470 590q70-18 138 2"/>
+        </g>
+        <!-- 潮汐（海面上下双向箭头） -->
+        <g stroke="#d08a2e" stroke-width="2.6" fill="none" opacity=".9">
+          <path d="M556 372v-40" marker-end="url(#arTide)"/>
+          <path d="M556 372v40" marker-end="url(#arTide)"/>
+        </g>
+
+        <!-- 帆船 navigation -->
+        <g transform="translate(378,308)">
+          <path d="M-30 22h60l-10 16h-40z" fill="#a5643c" stroke="#7a4829" stroke-width="1.2"/>
+          <path d="M0 20V-40" stroke="#6f5540" stroke-width="2.6"/>
+          <path d="M0-36l32 46H0z" fill="#f4f7f8" stroke="#aab8bf" stroke-width="1"/>
+          <path d="M-2-28l-22 36h22z" fill="#dfe9ee" stroke="#aab8bf" stroke-width="1"/>
+          <path d="M-34 44q12-6 24 0t24 0 24 0" fill="none" stroke="#eaf5fa" stroke-width="1.4" opacity=".8"/>
+        </g>
+
+        <!-- 鱼群 marine -->
+        <g fill="#1f6d8e" opacity=".85">
+          <g transform="translate(214,516)"><path d="M0 0q16-11 34 0-18 11-34 0z"/><path d="M34 0l12-8v16z"/></g>
+          <g transform="translate(262,548)"><path d="M0 0q13-9 28 0-15 9-28 0z"/><path d="M28 0l10-7v14z"/></g>
+          <g transform="translate(168,556)"><path d="M0 0q12-8 26 0-14 8-26 0z"/><path d="M26 0l9-6v12z"/></g>
+        </g>
+        <g fill="#e7f2f7" opacity=".5"><circle cx="252" cy="510" r="2"/><circle cx="286" cy="528" r="1.6"/><circle cx="196" cy="536" r="1.6"/></g>
+
+        <!-- 陆地（右侧）与山体 -->
+        <path d="M820 344q-30 34-58 66-44 52-24 96 18 40-26 76-30 24-46 58-24 52-70 120H1200V300q-90 14-180 34-120 28-200 10z" fill="url(#land)"/>
+        <!-- 沙滩沿海湾弧线 -->
+        <path d="M820 344q-30 34-58 66-44 52-24 96 18 40-26 76-30 24-46 58-24 52-70 120l30 0q28-72 52-122 18-38 48-62 44-36 26-78-20-44 24-96 28-32 58-66z" fill="url(#sand)"/>
+        <path d="M820 344q-30 34-58 66-44 52-24 96 18 40-26 76-30 24-46 58-24 52-70 120l30 0q28-72 52-122 18-38 48-62 44-36 26-78-20-44 24-96 28-32 58-66z" fill="url(#sandDot)"/>
+        <!-- 岸边潮线 -->
+        <path d="M770 402q-42 54-24 100 18 40-26 76-30 24-46 58-22 48-62 108" fill="none" stroke="#f4fbfd" stroke-width="3" opacity=".85"/>
+        <!-- 海岸线 -->
+        <path d="M820 344q-30 34-58 66-44 52-24 96 18 40-26 76-30 24-46 58-24 52-70 120" fill="none" stroke="#7c8f6e" stroke-width="2" opacity=".8"/>
+
+        <!-- 山体 source / stream -->
+        <path d="M900 470l108-224 60 106 52-84 80 202z" fill="url(#mtn)"/>
+        <path d="M1008 246l-40 82 40-24 42 26z" fill="url(#snow)"/>
+        <path d="M1120 268l-30 48 30-16 34 20z" fill="url(#snow)"/>
+        <g stroke="#45545e" stroke-width="1" fill="none" opacity=".35"><path d="M1008 320l-26 90M1008 320l30 96M1120 320l-22 80M1120 320l26 74"/></g>
+        <!-- 泉眼：山顶涌水 -->
+        <ellipse cx="1008" cy="250" rx="16" ry="6" fill="#bfe2f0" stroke="#7fb6ce" stroke-width="1.2"/>
+        <path d="M1008 256q-6 30 4 54" fill="none" stroke="url(#river)" stroke-width="5" stroke-linecap="round"/>
+        <!-- 溪流：沿山坡而下 -->
+        <path d="M1012 310q-16 40-52 66-30 22-34 60" fill="none" stroke="url(#river)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M1012 310q-16 40-52 66-30 22-34 60" fill="none" stroke="#eaf6fa" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+        <!-- 小河：流经草地蜿蜒入湾 -->
+        <path d="M926 436q-34 30-84 22-46-8-72 26-22 30-66 34" fill="none" stroke="url(#river)" stroke-width="13" stroke-linecap="round"/>
+        <path d="M926 436q-34 30-84 22-46-8-72 26-22 30-66 34" fill="none" stroke="#eaf6fa" stroke-width="2.4" stroke-linecap="round" opacity=".6"/>
+        <!-- 岸边草木 -->
+        <g stroke="#5f8b52" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M1120 470v-24M1120 456l-10-10M1120 462l10-12"/>
+          <path d="M860 520v-20M860 510l-9-8M860 514l9-10"/>
+          <path d="M760 596v-18M760 588l-8-7"/>
+        </g>
+        <g fill="#6f9e64"><ellipse cx="1110" cy="444" rx="9" ry="5"/><ellipse cx="1130" cy="448" rx="9" ry="5"/><ellipse cx="852" cy="500" rx="8" ry="4.5"/></g>
+
+        <!-- 引线 -->
+        <g stroke="#8e9aa4" stroke-width="1" fill="none">
+          <path class="leader" d="M112 92L168 344"/>
+          <path class="leader" d="M262 92L330 344"/>
+          <path class="leader" d="M384 92L470 344"/>
+          <path class="leader" d="M88 192L150 440"/>
+          <path class="leader" d="M300 192L366 276"/>
+          <path class="leader" d="M620 212L706 440"/>
+          <path class="leader" d="M726 212L806 372"/>
+          <path class="leader" d="M484 278L556 332"/>
+          <path class="leader" d="M1098 100L1008 244"/>
+          <path class="leader" d="M1084 242L1000 336"/>
+          <path class="leader" d="M868 420L866 452"/>
+          <path class="leader" d="M86 518L200 520"/>
+          <path class="leader" d="M88 640L276 608"/>
+          <path class="leader" d="M518 722L680 600"/>
+          <path class="leader" d="M778 722L756 566"/>
+        </g>
+        <g fill="#8e9aa4">
+          <circle cx="168" cy="344" r="2.5"/><circle cx="330" cy="344" r="2.5"/><circle cx="470" cy="344" r="2.5"/>
+          <circle cx="150" cy="440" r="2.5"/><circle cx="366" cy="276" r="2.5"/><circle cx="706" cy="440" r="2.5"/>
+          <circle cx="806" cy="372" r="2.5"/><circle cx="556" cy="332" r="2.5"/><circle cx="1008" cy="244" r="2.5"/>
+          <circle cx="1000" cy="336" r="2.5"/><circle cx="866" cy="452" r="2.5"/><circle cx="200" cy="520" r="2.5"/>
+          <circle cx="276" cy="608" r="2.5"/><circle cx="680" cy="600" r="2.5"/><circle cx="756" cy="566" r="2.5"/>
+        </g>
+
+        <!-- 标签 -->
+        <g class="tag" data-word="Mediterranean" transform="translate(46,62)"><rect width="132" height="30" rx="5"/><text x="10" y="19">Mediterranean</text></g>
+        <g class="tag" data-word="Atlantic" transform="translate(214,62)"><rect width="96" height="30" rx="5"/><text x="10" y="19">Atlantic</text></g>
+        <g class="tag" data-word="pacific" transform="translate(340,62)"><rect width="88" height="30" rx="5"/><text x="10" y="19">pacific</text></g>
+        <g class="tag" data-word="ocean" transform="translate(46,162)"><rect width="82" height="30" rx="5"/><text x="10" y="19">ocean</text></g>
+        <g class="tag" data-word="navigation" transform="translate(240,162)"><rect width="120" height="30" rx="5"/><text x="10" y="19">navigation</text></g>
+        <g class="tag" data-word="gulf" transform="translate(588,182)"><rect width="64" height="30" rx="5"/><text x="10" y="19">gulf</text></g>
+        <g class="tag" data-word="coast" transform="translate(692,182)"><rect width="70" height="30" rx="5"/><text x="10" y="19">coast</text></g>
+        <g class="tag" data-word="tide" transform="translate(452,248)"><rect width="64" height="30" rx="5"/><text x="10" y="19">tide</text></g>
+        <g class="tag" data-word="source" transform="translate(1058,70)"><rect width="80" height="30" rx="5"/><text x="10" y="19">source</text></g>
+        <g class="tag" data-word="stream" transform="translate(1046,212)"><rect width="76" height="30" rx="5"/><text x="10" y="19">stream</text></g>
+        <g class="tag" data-word="brook" transform="translate(832,390)"><rect width="72" height="30" rx="5"/><text x="10" y="19">brook</text></g>
+        <g class="tag" data-word="marine" transform="translate(46,488)"><rect width="80" height="30" rx="5"/><text x="10" y="19">marine</text></g>
+        <g class="tag" data-word="current" transform="translate(46,608)"><rect width="84" height="30" rx="5"/><text x="10" y="19">current</text></g>
+        <g class="tag" data-word="beach" transform="translate(480,692)"><rect width="76" height="30" rx="5"/><text x="10" y="19">beach</text></g>
+        <g class="tag" data-word="shore" transform="translate(742,692)"><rect width="72" height="30" rx="5"/><text x="10" y="19">shore</text></g>
+
+        <g font-size="10" fill="#6c7885">
+          <path d="M36 750h30" stroke="#2f7fa5" stroke-width="2"/><text x="74" y="753">洋流方向</text>
+          <path d="M170 750h30" stroke="#d08a2e" stroke-width="2"/><text x="208" y="753">潮汐涨落</text>
+          <text x="1120" y="753">原书 p.008</text>
+        </g>
+      </svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配与雅思例句。图中从开阔海洋经海湾与海岸过渡到陆地山地，标注海域、海洋生物、航海、潮汐洋流，以及溪流小河与河源。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"Mediterranean",ipa:"/ˌmedɪtəˈreɪniən/",pos:"adj. n.",cn:"地中海的；地中海地区的；地中海；地中海地区",scene:"海面右上方标注的地中海海域",
+ rel:{s:["Mediterranean Sea 地中海"],a:[],d:[],r:["Atlantic","ocean","sea 海","coast 海岸"],c:["Mediterranean 指地中海；Atlantic 指大西洋"]},
+ co:[["the Mediterranean Sea","地中海","The Mediterranean Sea is nearly enclosed by land."],["Mediterranean climate","地中海气候","The region has a Mediterranean climate."],["Mediterranean diet","地中海饮食","The Mediterranean diet is considered healthy."]],
+ ie:{r:[["The Mediterranean is bordered by three continents.","地中海濒临三大洲。"],["Summers in the Mediterranean are hot and dry.","地中海地区夏季炎热干燥。"]],w:[["Tourism along the Mediterranean coast is growing.","地中海沿岸旅游业在增长。"],["Mediterranean climate suits olive cultivation.","地中海气候适合种植橄榄。"]],s:[["I spent a holiday in the Mediterranean.","我在地中海度了个假。"],["The food there is very Mediterranean.","那里食物很有地中海风味。"]]}},
+{w:"Atlantic",ipa:"/ətˈlæntɪk/",pos:"adj. n.",cn:"大西洋的；大西洋",scene:"海面左侧标注的大西洋海域",
+ rel:{s:[],a:[],d:[],r:["Mediterranean","ocean","pacific","sea 海"],c:["Atlantic 指大西洋；pacific 作名词指太平洋"]},
+ co:[["the Atlantic Ocean","大西洋","The Atlantic Ocean separates Europe from America."],["cross the Atlantic","横渡大西洋","She crossed the Atlantic by ship."],["Atlantic coast","大西洋海岸","The Atlantic coast has strong tides."]],
+ ie:{r:[["The Atlantic is the second largest ocean.","大西洋是第二大洋。"],["Storms form over the warm Atlantic.","风暴在温暖的大西洋上形成。"]],w:[["Trade across the Atlantic has a long history.","跨大西洋贸易历史悠久。"],["The Atlantic coast faces strong winds.","大西洋海岸风力强劲。"]],s:[["We flew across the Atlantic.","我们飞越大西洋。"],["The Atlantic can be rough in winter.","大西洋冬天可能很汹涌。"]]}},
+{w:"pacific",ipa:"/pəˈsɪfɪk/",pos:"adj. n.",cn:"平静的，和平的；太平洋的；太平洋",scene:"海面中右部标注的太平洋海域",
+ rel:{s:["calm 平静的","peaceful 和平的"],a:["rough 汹涌的","stormy 多风暴的"],d:["pacify v. 抚平"],r:["Atlantic","ocean","sea 海"],c:["pacific 小写指平静的；大写 Pacific 指太平洋"]},
+ co:[["the Pacific Ocean","太平洋","The Pacific Ocean is the largest ocean."],["a pacific attitude","平和的态度","He kept a pacific attitude."],["pacific waters","平静的水域","The boat sailed on pacific waters."]],
+ ie:{r:[["The Pacific covers a huge area of the globe.","太平洋覆盖地球大片区域。"],["Pacific islands face rising sea levels.","太平洋岛屿面临海平面上升。"]],w:[["The Pacific region includes many island states.","太平洋地区包括许多岛国。"],["A pacific approach helps resolve disputes.","平和的方式有助解决争端。"]],s:[["The sea was pacific that morning.","那天早上海面很平静。"],["I visited an island in the Pacific.","我去过太平洋上一座岛。"]]}},
+{w:"ocean",ipa:"/ˈəʊʃn/",pos:"n.",cn:"海洋；（五大洲之一的）洋",scene:"左侧整片开阔海洋",
+ rel:{s:["sea 海"],a:[],d:["oceanic adj. 海洋的"],r:["Mediterranean","Atlantic","pacific","marine","coast"],c:["ocean 指范围更大的大洋；sea 多指近陆的海"]},
+ co:[["the Pacific Ocean","太平洋","The Pacific Ocean is the deepest."],["ocean current","洋流","Ocean currents affect the climate."],["across the ocean","跨洋","Goods travel across the ocean."]],
+ ie:{r:[["The ocean absorbs much of the sun's heat.","海洋吸收大量太阳热量。"],["Plastic waste is found in every ocean.","每个大洋都发现塑料垃圾。"]],w:[["Ocean protection needs global cooperation.","海洋保护需要全球合作。"],["Ocean temperatures are slowly rising.","海洋温度在缓慢上升。"]],s:[["I love walking by the ocean.","我喜欢在海边散步。"],["The ocean looked blue and calm.","大海看起来湛蓝平静。"]]}},
+{w:"marine",ipa:"/məˈriːn/",pos:"adj. n.",cn:"海生的，海洋的；海事的；水兵",scene:"水面下的鱼群",
+ rel:{s:["oceanic 海洋的"],a:["terrestrial 陆地的"],d:["mariner n. 水手"],r:["ocean","coast","sea 海","biology 生物"],c:["marine 指海洋的；maritime 多指海运或海事"]},
+ co:[["marine life","海洋生物","The reef is rich in marine life."],["marine biology","海洋生物学","She studies marine biology."],["marine protection","海洋保护","Marine protection is urgent."]],
+ ie:{r:[["Marine species depend on clean water.","海洋物种依赖洁净海水。"],["The marine ecosystem is under threat.","海洋生态系统受到威胁。"]],w:[["We need stronger marine conservation laws.","我们需要更强有力的海洋保护法规。"],["Marine habitats are damaged by pollution.","污染破坏海洋栖息地。"]],s:[["I saw amazing marine life while diving.","潜水时我看到很棒的海洋生物。"],["Marine animals are fascinating.","海洋动物很吸引人。"]]}},
+{w:"navigation",ipa:"/ˌnævɪˈɡeɪʃn/",pos:"n.",cn:"航行；航海",scene:"海面上的帆船",
+ rel:{s:["sailing 航行","seafaring 航海"],a:[],d:["navigate v. 导航","navigator n. 航海者"],r:["ocean","ship 船","sea 海","route 航线"],c:["navigation 指航海或导航；sailing 特指扬帆航行"]},
+ co:[["sea navigation","海上航行","Sea navigation requires skill."],["navigation system","导航系统","The ship has a modern navigation system."],["navigation route","航线","They planned the navigation route carefully."]],
+ ie:{r:[["Early navigation relied on the stars.","早期航海依靠星辰。"],["Modern navigation uses satellites.","现代导航使用卫星。"]],w:[["Better navigation reduced shipping delays.","更好的导航减少了航运延误。"],["Navigation technology has transformed travel.","导航技术改变了出行。"]],s:[["Navigation was difficult in the storm.","风暴中导航很困难。"],["I studied the basics of navigation.","我学过导航基础。"]]}},
+{w:"gulf",ipa:"/ɡʌlf/",pos:"n.",cn:"海湾",scene:"海岸线凹入的圆形海湾水域",
+ rel:{s:["bay 海湾","cove 小海湾"],a:[],d:[],r:["bay 海湾","coast","beach","shore"],c:["gulf 多指深入陆地的大海湾；bay 泛指海湾"]},
+ co:[["the Gulf of Mexico","墨西哥湾","The Gulf of Mexico is warm."],["a deep gulf","深海湾","The coast has a deep gulf."],["gulf coast","海湾海岸","The gulf coast is prone to storms."]],
+ ie:{r:[["The gulf is sheltered from strong winds.","海湾避开了强风。"],["Warm water in the gulf feeds storms.","海湾的暖水为风暴提供能量。"]],w:[["Coastal cities around the gulf face flood risk.","海湾沿岸城市面临洪水风险。"],["The gulf supports a busy fishing industry.","海湾支撑着繁忙的渔业。"]],s:[["We swam in the gulf.","我们在海湾里游泳。"],["The gulf was calm and warm.","海湾平静温暖。"]]}},
+{w:"beach",ipa:"/biːtʃ/",pos:"n.",cn:"海滩，河滩",scene:"海湾边缘的米黄色沙滩带",
+ rel:{s:["shore 岸","coast 海岸"],a:[],d:[],r:["coast","shore","sand 沙","sea 海"],c:["beach 指铺满沙石的滩；shore 泛指水边陆地"]},
+ co:[["a sandy beach","沙滩","The children played on the sandy beach."],["beach erosion","海滩侵蚀","Beach erosion is getting worse."],["on the beach","在海滩上","We relaxed on the beach."]],
+ ie:{r:[["The beach was crowded in summer.","夏天海滩很拥挤。"],["Waves reshape the beach each season.","海浪每个季节重塑海滩。"]],w:[["Beach cleanup projects protect wildlife.","海滩清洁项目保护野生动物。"],["Tourism depends on clean beaches.","旅游业依赖干净的海滩。"]],s:[["We had a picnic on the beach.","我们在海滩野餐。"],["The beach was quiet in the morning.","早晨海滩很安静。"]]}},
+{w:"coast",ipa:"/kəʊst/",pos:"n.",cn:"海岸，海滨",scene:"蜿蜒的整条海岸线",
+ rel:{s:["shoreline 海岸线","seaside 海滨"],a:[],d:["coastal adj. 海岸的"],r:["beach","shore","gulf","sea 海"],c:["coast 指整条海岸地带；beach 指其中的沙滩"]},
+ co:[["along the coast","沿海岸","Many towns lie along the coast."],["coastal area","沿海地区","Coastal areas face rising seas."],["off the coast","近海","The island lies off the coast."]],
+ ie:{r:[["The coast is lined with cliffs.","海岸线上布满悬崖。"],["Storms hit the coast in autumn.","风暴在秋天袭击海岸。"]],w:[["Coastal cities need flood defences.","沿海城市需要防洪设施。"],["The coast should be protected from overbuilding.","海岸应免受过度建设。"]],s:[["We drove along the coast.","我们沿海岸开车。"],["The coast here is rocky.","这里海岸多岩石。"]]}},
+{w:"shore",ipa:"/ʃɔː/",pos:"n.",cn:"[海，湖等大水域的] 岸，滨",scene:"海水与陆地交界的白色潮线",
+ rel:{s:["bank 岸","beach 岸"],a:[],d:["ashore adv. 在岸上"],r:["coast","beach","sea 海","water 水"],c:["shore 指水陆交界；coast 指整条海岸带"]},
+ co:[["on shore","在岸上","The boat pulled up on shore."],["the shoreline","海岸线","The shoreline shifted after the storm."],["from shore","从岸边","We watched the boats from shore."]],
+ ie:{r:[["Waves wash against the shore.","海浪拍打岸边。"],["Birds gather along the shore.","鸟类聚集在岸边。"]],w:[["Building too close to the shore risks damage.","太靠近岸边建造有受损风险。"],["The shore needs protection from erosion.","岸边需要防止侵蚀。"]],s:[["We walked along the shore.","我们沿岸边散步。"],["The shore was covered in shells.","岸边满是贝壳。"]]}},
+{w:"tide",ipa:"/taɪd/",pos:"n.",cn:"趋势，潮流；潮汐",scene:"海面处成对的上下双向箭头",
+ rel:{s:["current 潮流"],a:[],d:["tidal adj. 潮汐的"],r:["current","shore","sea 海","moon 月亮"],c:["tide 指潮汐涨落；current 指水流方向"]},
+ co:[["high tide","高潮","The boat floated at high tide."],["low tide","低潮","At low tide the rocks appear."],["rising tide","上涨的潮水","The rising tide lifted the boat."]],
+ ie:{r:[["The tide changes twice a day.","潮汐每天变化两次。"],["Strong tides shape the coastline.","强潮塑造海岸线。"]],w:[["Tidal energy is a clean power source.","潮汐能是清洁能源。"],["Rising tides worsen coastal flooding.","涨潮加剧沿海洪水。"]],s:[["We checked the tide before swimming.","游泳前我们看了潮汐。"],["The tide was coming in.","潮水正在上涨。"]]}},
+{w:"current",ipa:"/ˈkʌrənt/",pos:"n.",cn:"水流，潮流；电流；气流",scene:"水面下指向右侧的蓝色洋流箭头",
+ rel:{s:["flow 水流"],a:[],d:[],r:["tide","ocean","river 河","flow 流"],c:["current 指定向流动的水流；tide 指潮汐涨落"]},
+ co:[["ocean current","洋流","Warm ocean currents affect the climate."],["strong current","急流","Swimmers avoided the strong current."],["air current","气流","Warm air currents rise."]],
+ ie:{r:[["The current carries warm water north.","洋流把暖水带向北方。"],["Ocean currents influence rainfall.","洋流影响降雨。"]],w:[["Currents help distribute heat around the planet.","洋流有助全球热量分配。"],["Strong currents can damage coastal structures.","强流会损坏沿海建筑。"]],s:[["The current was too strong to swim in.","水流太急，没法游泳。"],["A cold current runs along the coast.","沿岸有股寒流。"]]}},
+{w:"brook",ipa:"/brʊk/",pos:"n.",cn:"小河，溪",scene:"草地上蜿蜒汇流的小河",
+ rel:{s:["stream 小溪","creek 小溪"],a:[],d:[],r:["stream","river 河","source","water 水"],c:["brook 指小溪；river 指较大的河"]},
+ co:[["a small brook","小溪","A small brook runs through the village."],["beside the brook","溪边","Trees grow beside the brook."],["a babbling brook","潺潺小溪","We heard a babbling brook."]],
+ ie:{r:[["The brook runs into the river.","小溪汇入河流。"],["The brook is home to small fish.","小溪里生活着小鱼。"]],w:[["Protecting brooks keeps water clean.","保护小溪能保持水质洁净。"],["The brook feeds the larger stream.","小溪汇入较大的溪流。"]],s:[["We played beside the brook.","我们在小溪边玩。"],["The brook was clear and cold.","小溪清澈冰凉。"]]}},
+{w:"stream",ipa:"/striːm/",pos:"n. v.",cn:"小河，溪；流；流动，流出",scene:"从山腰沿坡流下的溪流",
+ rel:{s:["brook 小溪"],a:[],d:["streamlined adj. 流线型的"],r:["brook","source","river 河","flow 流"],c:["stream 规模介于 brook 与 river 之间；作动词指流动"]},
+ co:[["a mountain stream","山间溪流","A mountain stream runs down the slope."],["stream into","流入","People streamed into the hall."],["a steady stream","稳定水流","A steady stream of water flowed."]],
+ ie:{r:[["The stream flows from the spring.","溪流从泉眼流下。"],["The stream joins the river below.","溪流在下游汇入河流。"]],w:[["The stream provides water for the village.","溪流为村庄提供水源。"],["Pollution has changed the stream.","污染改变了这条溪流。"]],s:[["We followed the stream uphill.","我们沿溪流上山。"],["Water streamed down the rocks.","水沿岩石流下。"]]}},
+{w:"source",ipa:"/sɔːs/",pos:"n.",cn:"河的源头；根源",scene:"山顶涌出泉水的源头",
+ rel:{s:["origin 起源","spring 泉"],a:["end 终点"],d:[],r:["stream","brook","river 河","origin 起源"],c:["source 指河流源头或根源；origin 泛指起源"]},
+ co:[["the source of a river","河的源头","The glacier is the source of the river."],["water source","水源","The village relies on a single water source."],["source of income","收入来源","Tourism is a key source of income."]],
+ ie:{r:[["The river's source is high in the mountains.","这条河的源头在高山之上。"],["The spring is the source of the stream.","泉眼是溪流的源头。"]],w:[["Protecting water sources is essential.","保护水源至关重要。"],["Renewable sources of energy are growing.","可再生能源在增长。"]],s:[["We reached the source of the river.","我们到达了河的源头。"],["The source was a small spring.","源头是一眼小泉。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

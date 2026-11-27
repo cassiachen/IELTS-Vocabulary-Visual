@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 12</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 12 · 方位词与异常（原书 p.013）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Directions and Irregularities</div>
+      <h1>方位词与异常</h1>
+      <p>画面是一张俯瞰与剖面结合的方位图。中央罗盘标出东南、西南、东北、西北与东方，外围用色带区分东南西北四个区域；左侧地层剖面里泥沙与黏土逐层沉积，河水把淤泥带向低处，地面出现裂缝与缺口；右上角用几组对照符号标出必然、不可逆、不规则、不合适与反常这几种异常状态。方位词落在罗盘与区域色带上，异常词落在对应的符号旁。</p>
+      <div class="goals"><div class="goal"><b>复合方位</b><span>southeast / southwest / northeast / northwest</span></div>
+        <div class="goal"><b>东西方位</b><span>eastern / oriental</span></div>
+        <div class="goal"><b>异常状态</b><span>inevitable / irreversible / irregularly / inappropriate / abnormal</span></div>
+        <div class="goal"><b>沉积与土壤</b><span>sediment / silt / muddy / clay / dirt</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="方位词与异常横向场景图，含16个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f1"/><stop offset="1" stop-color="#f7f4ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b79a72"/><stop offset="1" stop-color="#7a5f45"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd9a8"/><stop offset="1" stop-color="#9fb582"/></linearGradient><linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a68c6b"/><stop offset="1" stop-color="#6d543e"/></linearGradient><linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd9e6"/><stop offset="1" stop-color="#7faec6"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<path d="M0 300l150-70 120 50 130-80 160 90 150-60 180 70 150-50 160 60v250H0z" fill="#c8d6dd" opacity=".7"/>
+<path d="M0 330l180-50 140 40 170-60 190 70 160-40 180 50 180-30v250H0z" fill="#b6c9d2" opacity=".8"/>
+<rect x="0" y="330" width="1200" height="230" fill="url(#land)"/>
+<path d="M0 330h1200" stroke="#e6efd0" stroke-width="3"/>
+<path d="M0 430q200-30 400 0t400 0 400 0v40q-200 30-400 0t-400 0-400 0z" fill="url(#river)" opacity=".9"/>
+<rect x="0" y="560" width="1200" height="200" fill="url(#soil)"/>
+<rect x="0" y="560" width="1200" height="200" fill="url(#rock)" opacity=".45"/>
+<path d="M0 596q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".5"/>
+<path d="M0 636q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".5"/>
+<path d="M0 680q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".5"/>
+<path d="M0 720q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".5"/>
+<ellipse cx="180" cy="600" rx="70" ry="13" fill="#d9c39a" opacity=".75"/>
+<ellipse cx="500" cy="648" rx="90" ry="14" fill="#b9a07c" opacity=".7"/>
+<ellipse cx="860" cy="700" rx="80" ry="13" fill="#9c8462" opacity=".7"/>
+<ellipse cx="1080" cy="612" rx="60" ry="12" fill="#cbb08a" opacity=".7"/>
+<g transform="translate(600,252)">
+  <circle r="104" fill="#fbfcfd" stroke="#9aa7b1" stroke-width="2"/>
+  <circle r="88" fill="none" stroke="#c8d1d8" stroke-width="1"/>
+  <circle r="10" fill="#8e9aa4"/>
+  <path d="M0-88L-16-16 0 0z" fill="#6a5a9c"/><path d="M0-88L16-16 0 0z" fill="#a99bd0"/>
+  <path d="M0 88L-16 16 0 0z" fill="#8e9aa4"/><path d="M0 88L16 16 0 0z" fill="#b9c3ca"/>
+  <path d="M-88 0L-16-16 0 0z" fill="#8e9aa4"/><path d="M-88 0L-16 16 0 0z" fill="#b9c3ca"/>
+  <path d="M88 0L16-16 0 0z" fill="#6a5a9c"/><path d="M88 0L16 16 0 0z" fill="#a99bd0"/>
+  <g font-size="11" fill="#5b6873" text-anchor="middle"><text x="0" y="-92">N</text><text x="0" y="106">S</text><text x="-98" y="4">W</text><text x="98" y="4">E</text></g>
+</g>
+<g transform="translate(1040,168)">
+  <rect x="-150" y="-40" width="300" height="252" rx="8" fill="#fff" stroke="#d3dbe2" stroke-width="1.5"/>
+  <text x="-136" y="-18" font-size="11" fill="#8e9aa4" letter-spacing="1">IRREGULAR / ABNORMAL</text>
+  <g fill="none" stroke="#7a6aa8" stroke-width="2.6" stroke-linecap="round">
+    <path d="M92 24l12-10 10 18 12-24 10 16"/>
+    <path d="M92 62h54" stroke-dasharray="5 6"/>
+    <path d="M92 96l20 0-10-14 20 14-10 0"/>
+    <path d="M92 130l14 0M112 130l14 0M132 130l14 0"/>
+    <circle cx="120" cy="166" r="13"/>
+  </g>
+</g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M580.0 58L648 192"/><path class="leader" d="M454.0 58L552 192"/><path class="leader" d="M734.0 462L656 312"/><path class="leader" d="M444.0 462L544 312"/><path class="leader" d="M778.5 226L684 252"/><path class="leader" d="M782.0 266L684 252"/><path class="leader" d="M946.0 122L1132 192"/><path class="leader" d="M953.5 162L1132 230"/><path class="leader" d="M949.5 202L1132 268"/><path class="leader" d="M957.0 242L1132 298"/><path class="leader" d="M938.0 282L1160 334"/><path class="leader" d="M160.0 586L180 600"/><path class="leader" d="M445.0 626L500 648"/><path class="leader" d="M809.0 678L860 700"/><path class="leader" d="M325.0 662L320 636"/><path class="leader" d="M1025.0 610L1080 612"/></g><g fill="#8e9aa4"><circle cx="648" cy="192" r="2.5"/><circle cx="552" cy="192" r="2.5"/><circle cx="656" cy="312" r="2.5"/><circle cx="544" cy="312" r="2.5"/><circle cx="684" cy="252" r="2.5"/><circle cx="684" cy="252" r="2.5"/><circle cx="1132" cy="192" r="2.5"/><circle cx="1132" cy="230" r="2.5"/><circle cx="1132" cy="268" r="2.5"/><circle cx="1132" cy="298" r="2.5"/><circle cx="1160" cy="334" r="2.5"/><circle cx="180" cy="600" r="2.5"/><circle cx="500" cy="648" r="2.5"/><circle cx="860" cy="700" r="2.5"/><circle cx="320" cy="636" r="2.5"/><circle cx="1080" cy="612" r="2.5"/></g>
+<g class="tag" data-word="northeast" transform="translate(536,28)"><rect width="88" height="30" rx="5"/><text x="10" y="19">northeast</text></g><g class="tag" data-word="northwest" transform="translate(410,28)"><rect width="88" height="30" rx="5"/><text x="10" y="19">northwest</text></g><g class="tag" data-word="southeast" transform="translate(690,432)"><rect width="88" height="30" rx="5"/><text x="10" y="19">southeast</text></g><g class="tag" data-word="southwest" transform="translate(400,432)"><rect width="88" height="30" rx="5"/><text x="10" y="19">southwest</text></g><g class="tag" data-word="eastern" transform="translate(742,196)"><rect width="73" height="30" rx="5"/><text x="10" y="19">eastern</text></g><g class="tag" data-word="oriental" transform="translate(742,236)"><rect width="80" height="30" rx="5"/><text x="10" y="19">oriental</text></g><g class="tag" data-word="inevitable" transform="translate(898,92)"><rect width="96" height="30" rx="5"/><text x="10" y="19">inevitable</text></g><g class="tag" data-word="irreversible" transform="translate(898,132)"><rect width="111" height="30" rx="5"/><text x="10" y="19">irreversible</text></g><g class="tag" data-word="irregularly" transform="translate(898,172)"><rect width="103" height="30" rx="5"/><text x="10" y="19">irregularly</text></g><g class="tag" data-word="inappropriate" transform="translate(898,212)"><rect width="118" height="30" rx="5"/><text x="10" y="19">inappropriate</text></g><g class="tag" data-word="abnormal" transform="translate(898,252)"><rect width="80" height="30" rx="5"/><text x="10" y="19">abnormal</text></g><g class="tag" data-word="sediment" transform="translate(120,556)"><rect width="80" height="30" rx="5"/><text x="10" y="19">sediment</text></g><g class="tag" data-word="silt" transform="translate(420,596)"><rect width="50" height="30" rx="5"/><text x="10" y="19">silt</text></g><g class="tag" data-word="muddy" transform="translate(780,648)"><rect width="58" height="30" rx="5"/><text x="10" y="19">muddy</text></g><g class="tag" data-word="clay" transform="translate(300,632)"><rect width="50" height="30" rx="5"/><text x="10" y="19">clay</text></g><g class="tag" data-word="dirt" transform="translate(1000,580)"><rect width="50" height="30" rx="5"/><text x="10" y="19">dirt</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">方位词由罗盘四角与东侧标出；异常状态贴在右上符号板；沉积词对应地下土层的颗粒与淤积。</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.013</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。中央罗盘与四色区域对应 southeast、southwest、northeast、northwest、eastern、oriental；右上符号组对应 inevitable、irreversible、irregularly、inappropriate、abnormal；左侧地层与河道对应 sediment、silt、muddy、clay、dirt。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"southeast",ipa:"/ˌsaʊθˈiːst/",pos:"n. adj.",cn:"东南方；东南部；东南方的；东南部的",scene:"罗盘右下的东南象限",
+ rel:{s:[],a:["northwest 西北"],d:[],r:["south 南","east 东","southwest 西南","northeast 东北"],c:["southeast 指东南方向；eastern 指东部"]},
+ co:[["the southeast of","……的东南部","The city lies in the southeast of France."],["southeast Asia","东南亚","Southeast Asia has a tropical climate."],["head southeast","朝东南行进","The ship headed southeast."]],
+ ie:{r:[["Rain falls mainly in the southeast.","降雨主要集中在东南部。"],["The southeast coast is warm.","东南沿海气候温暖。"]],w:[["Trade grew in the southeast region.","东南部地区贸易增长。"],["The southeast accounts for half of output.","东南部占产量的一半。"]],s:[["I live in the southeast.","我住在东南部。"],["Go southeast and you'll see it.","往东南走就能看到。"]]}},
+{w:"southwest",ipa:"/ˌsaʊθˈwest/",pos:"n. adj.",cn:"西南方；西南部；西南方的；西南部的",scene:"罗盘左下的西南象限",
+ rel:{s:[],a:["northeast 东北"],d:[],r:["south 南","west 西","southeast 东南","northwest 西北"],c:["southwest 指西南方向；western 指西部"]},
+ co:[["the southwest of","……的西南部","The village is in the southwest of the island."],["southwest wind","西南风","A southwest wind brought rain."],["head southwest","朝西南行进","They travelled southwest."]],
+ ie:{r:[["The southwest is drier than the north.","西南部比北方干燥。"],["Winds come from the southwest.","风从西南方向吹来。"]],w:[["The southwest supplies most of the wool.","西南部供应大部分羊毛。"],["Tourism expanded in the southwest.","西南部旅游业扩张。"]],s:[["We drove southwest.","我们向西南开车。"],["It's in the southwest.","它在西南边。"]]}},
+{w:"northeast",ipa:"/ˌnɔːθˈiːst/",pos:"n. adj.",cn:"东北方；东北部；东北方的；东北部的",scene:"罗盘右上的东北象限",
+ rel:{s:[],a:["southwest 西南"],d:[],r:["north 北","east 东","northwest 西北","southeast 东南"],c:["northeast 指东北方向；northern 指北部"]},
+ co:[["the northeast of","……的东北部","The lake is in the northeast of the park."],["northeast coast","东北海岸","The northeast coast is rocky."],["head northeast","朝东北行进","The train headed northeast."]],
+ ie:{r:[["Snow is common in the northeast.","东北部常见降雪。"],["The northeast has cold winters.","东北部冬天寒冷。"]],w:[["Industries cluster in the northeast.","工业集中在东北部。"],["The northeast reported higher growth.","东北部报告了更高增长。"]],s:[["It's up in the northeast.","它在东北方向。"],["We headed northeast.","我们朝东北走。"]]}},
+{w:"northwest",ipa:"/ˌnɔːθˈwest/",pos:"n. adj.",cn:"西北方；西北部；西北方的；西北部的",scene:"罗盘左上的西北象限",
+ rel:{s:[],a:["southeast 东南"],d:[],r:["north 北","west 西","northeast 东北","southwest 西南"],c:["northwest 指西北方向；western 指西部"]},
+ co:[["the northwest of","……的西北部","The town is in the northwest of Spain."],["northwest passage","西北航道","The northwest passage is icy."],["head northwest","朝西北行进","They flew northwest."]],
+ ie:{r:[["The northwest gets heavy rain.","西北部降雨量大。"],["Mountains dominate the northwest.","西北部以山地为主。"]],w:[["Rainfall affects the northwest most.","降雨对西北部影响最大。"],["The northwest remains sparsely populated.","西北部仍然人口稀少。"]],s:[["The coast is to the northwest.","海岸在西北方。"],["We walked northwest.","我们往西北走。"]]}},
+{w:"eastern",ipa:"/ˈiːstən/",pos:"adj.",cn:"东部的；东方的",scene:"罗盘右侧的东向区域",
+ rel:{s:[],a:["western 西部的"],d:["east n. 东方"],r:["oriental 东方的","southeast 东南方","northeast 东北方","direction 方向"],c:["eastern 泛指东部的；oriental 多指东亚文化"]},
+ co:[["eastern Europe","东欧","Eastern Europe has cold winters."],["eastern coast","东海岸","The eastern coast is flat."],["eastern part","东部地区","The eastern part is drier."]],
+ ie:{r:[["The eastern sky turned red.","东方天空变红。"],["Eastern regions get more sun.","东部地区日照更多。"]],w:[["The firm expanded into eastern markets.","公司向东部市场扩张。"],["Eastern winds carry moisture.","东风带来水汽。"]],s:[["I'm from the eastern part.","我来自东部。"],["It faces eastern directions.","它朝东。"]]}},
+{w:"oriental",ipa:"/ˌɔːriˈentl/",pos:"adj.",cn:"东方的（尤指中国和日本的）",scene:"罗盘东侧标注的东方文化区",
+ rel:{s:["eastern 东方的"],a:["occidental 西方的"],d:["orient n. 东方"],r:["eastern 东部的","Asia 亚洲","culture 文化","tradition 传统"],c:["oriental 多指东亚文化；eastern 仅指地理方位"]},
+ co:[["oriental art","东方艺术","The museum collects oriental art."],["oriental languages","东方语言","She studies oriental languages."],["oriental influence","东方影响","The design shows oriental influence."]],
+ ie:{r:[["The garden reflects oriental design.","园林体现东方设计。"],["Oriental painting uses ink and paper.","东方绘画使用水墨和纸。"]],w:[["The brand draws on oriental aesthetics.","品牌借鉴东方美学。"],["Oriental motifs appear in the collection.","系列中出现东方纹样。"]],s:[["I like oriental food.","我喜欢东方食物。"],["It has an oriental style.","它有东方风格。"]]}},
+{w:"inevitable",ipa:"/ɪnˈevɪtəbl/",pos:"adj.",cn:"不可避免的，必然的",scene:"右上符号组里向前推进的箭头",
+ rel:{s:["unavoidable 不可避免的","certain 必然的"],a:["avoidable 可避免的"],d:["inevitably adv. 不可避免地","inevitability n. 必然性"],r:["irreversible 不可逆的","certain 确定的","destiny 命运"],c:["inevitable 指必然发生；irreversible 指发生后无法倒退"]},
+ co:[["inevitable outcome","必然结果","Failure was the inevitable outcome."],["it is inevitable that","……不可避免","It is inevitable that prices rise."],["an inevitable consequence","必然的后果","Pollution is an inevitable consequence."]],
+ ie:{r:[["Change is inevitable in any industry.","任何行业变化都不可避免。"],["Conflict seemed inevitable.","冲突似乎不可避免。"]],w:[["Some job losses are inevitable.","部分岗位流失不可避免。"],["The inevitable result is higher costs.","必然结果是成本上升。"]],s:[["It was inevitable.","那是必然的。"],["Change is inevitable, isn't it?","变化不可避免，对吧？"]]}},
+{w:"irreversible",ipa:"/ˌɪrɪˈvɜːsəbl/",pos:"adj.",cn:"不可逆转的；不可挽回的",scene:"右上符号组里带终止标记的双箭头",
+ rel:{s:["irrevocable 不可撤销的"],a:["reversible 可逆的"],d:["irreversibly adv. 不可逆转地"],r:["inevitable 必然的","permanent 永久的","change 变化"],c:["irreversible 指过程无法倒退；irrevocable 多指决定无法撤销"]},
+ co:[["irreversible damage","不可逆转的损害","The fire caused irreversible damage."],["an irreversible process","不可逆过程","Ageing is an irreversible process."],["irreversible decision","不可挽回的决定","The decision is irreversible."]],
+ ie:{r:[["Deforestation causes irreversible damage.","毁林造成不可逆损害。"],["The loss was irreversible.","损失无法挽回。"]],w:[["Some environmental harm is irreversible.","某些环境破坏不可逆转。"],["The policy had irreversible effects.","政策产生了不可逆的影响。"]],s:[["Once done, it's irreversible.","一旦做了就无法挽回。"],["That was an irreversible step.","那是不可逆的一步。"]]}},
+{w:"irregularly",ipa:"/ɪˈreɡjələli/",pos:"adv.",cn:"不规则地；不合常规地",scene:"右上符号组里间距不等的虚点",
+ rel:{s:["erratically 不规则地"],a:["regularly 定期地"],d:["irregular adj. 不规则的","regular adj. 规则的"],r:["abnormal 反常的","pattern 模式","interval 间隔"],c:["irregularly 指间隔或形状不规则；abnormal 指状态反常"]},
+ co:[["occur irregularly","不规则发生","Events occur irregularly."],["spaced irregularly","间距不等","The trees are spaced irregularly."],["pay irregularly","不按时支付","The firm pays irregularly."]],
+ ie:{r:[["The markers are placed irregularly.","标记物分布不规则。"],["The river flows irregularly.","河流流动不规则。"]],w:[["Payments arrived irregularly.","付款时间不规律。"],["The data were collected irregularly.","数据采集时间间隔不一。"]],s:[["The bus runs irregularly.","公交班次不规律。"],["He eats irregularly.","他吃饭不规律。"]]}},
+{w:"inappropriate",ipa:"/ˌɪnəˈprəʊpriət/",pos:"adj.",cn:"不合适的",scene:"右上符号组里被划掉的对话符号",
+ rel:{s:["unsuitable 不合适的","improper 不恰当的"],a:["appropriate 合适的"],d:["inappropriately adv. 不适当地"],r:["abnormal 反常的","formal 正式的","behaviour 行为"],c:["inappropriate 指场合或行为不合适；abnormal 指偏离常态"]},
+ co:[["inappropriate behaviour","不当行为","His behaviour was inappropriate."],["inappropriate for","不适合","The joke was inappropriate for children."],["deemed inappropriate","被认为不合适","The remark was deemed inappropriate."]],
+ ie:{r:[["The comment was inappropriate.","这番评论不合适。"],["Inappropriate clothing is not allowed.","着装不当不被允许。"]],w:[["The tone of the email was inappropriate.","邮件语气不得体。"],["Using手机 here is inappropriate.","在这里使用手机不合适。"]],s:[["That was inappropriate.","那不合适。"],["It felt inappropriate to laugh.","笑出来觉得不合适。"]]}},
+{w:"abnormal",ipa:"/æbˈnɔːml/",pos:"adj.",cn:"不正常的，反常的；变态的",scene:"右上符号组里偏离中心圆的标记",
+ rel:{s:["unusual 异常的","odd 古怪的"],a:["normal 正常的"],d:["abnormally adv. 异常地","abnormality n. 异常"],r:["irregularly 不规则地","inappropriate 不合适的","typical 典型的"],c:["abnormal 指偏离正常标准；unusual 指少见"]},
+ co:[["abnormal behaviour","反常行为","The animal showed abnormal behaviour."],["abnormal conditions","异常条件","The lab has abnormal conditions."],["abnormal results","异常结果","The tests showed abnormal results."]],
+ ie:{r:[["The readings were abnormal.","读数异常。"],["Abnormal cells were found.","发现了异常细胞。"]],w:[["Abnormal weather affects harvests.","异常天气影响收成。"],["The system flagged abnormal activity.","系统标记了异常活动。"]],s:[["That's abnormal.","那不正常。"],["I felt abnormal after the trip.","旅行后我觉得不太对劲。"]]}},
+{w:"sediment",ipa:"/ˈsedɪmənt/",pos:"n.",cn:"沉淀物；沉积物",scene:"左侧地层剖面里逐层堆积的颗粒",
+ rel:{s:["deposit 沉积物"],a:[],d:["sedimentary adj. 沉积的"],r:["silt 淤泥","clay 黏土","layer 层","river 河流"],c:["sediment 泛指沉积颗粒；silt 特指细泥沙"]},
+ co:[["river sediment","河流沉积物","River sediment builds up at the mouth."],["sediment layer","沉积层","The sediment layer is thick."],["settle as sediment","沉淀为沉积物","Particles settle as sediment."]],
+ ie:{r:[["Sediment accumulates on the lake bed.","沉积物在湖底堆积。"],["The rock formed from sediment.","岩石由沉积物形成。"]],w:[["Sediment blocks the channel.","沉积物堵塞河道。"],["Dredging removes sediment.","疏浚清除沉积物。"]],s:[["You can see the sediment in the water.","你能看到水里的沉淀物。"],["Sediment settled at the bottom.","沉淀物沉到底部。"]]}},
+{w:"silt",ipa:"/sɪlt/",pos:"n. v.",cn:"淤泥，泥沙；（使）淤塞",scene:"左侧河道里淤积的细泥沙",
+ rel:{s:["mud 泥","sediment 沉积物"],a:[],d:["silty adj. 淤泥的"],r:["sediment 沉积物","muddy 泥泞的","river 河流","deposit 沉积"],c:["silt 指细颗粒泥沙；sediment 泛指各类沉积物"]},
+ co:[["silt up","淤塞","The harbour silted up."],["fine silt","细淤泥","Fine silt covers the bed."],["silt deposit","淤泥沉积","Silt deposits enrich the soil."]],
+ ie:{r:[["Silt builds up where the water slows.","水流变缓处淤泥堆积。"],["The reservoir is full of silt.","水库淤满了泥沙。"]],w:[["Silt reduces the dam's capacity.","淤泥降低水库容量。"],["Fine silt harms fish eggs.","细泥沙危害鱼卵。"]],s:[["The water is full of silt.","水里全是泥沙。"],["The channel silted up.","河道淤塞了。"]]}},
+{w:"muddy",ipa:"/ˈmʌdi/",pos:"adj.",cn:"泥泞的；浑浊的",scene:"左侧河岸被雨水浸软的泥地",
+ rel:{s:["mud-covered 满是泥的"],a:["clean 干净的"],d:["mud n. 泥"],r:["silt 淤泥","clay 黏土","dirt 泥土","water 水"],c:["muddy 指沾满泥或水浑浊；dirty 泛指脏"]},
+ co:[["muddy ground","泥泞的地面","The ground is muddy after rain."],["muddy water","浑浊的水","Muddy water flows into the river."],["get muddy","弄脏","My boots got muddy."]],
+ ie:{r:[["The path is muddy after the storm.","暴风雨后小路泥泞。"],["Muddy water hides the rocks.","浑水掩住了石头。"]],w:[["Muddy runoff pollutes the stream.","泥泞径流污染溪流。"],["The site is muddy and unsafe.","场地泥泞且不安全。"]],s:[["It's really muddy out there.","外面很泥泞。"],["My shoes are muddy.","我的鞋沾了泥。"]]}},
+{w:"clay",ipa:"/kleɪ/",pos:"n.",cn:"黏土，陶土",scene:"左侧地层剖面中的黏土层",
+ rel:{s:[],a:[],d:["clayey adj. 黏土的"],r:["silt 淤泥","soil 土壤","pottery 陶器","sediment 沉积物"],c:["clay 指可塑的黏土；silt 指细泥沙"]},
+ co:[["clay soil","黏土土壤","Clay soil holds water well."],["a clay layer","黏土层","A clay layer lies beneath the sand."],[" modelling clay","雕塑黏土","The children played with modelling clay."]],
+ ie:{r:[["Clay retains water for a long time.","黏土长时间保水。"],["The pot is made of clay.","这壶由陶土制成。"]],w:[["Clay layers slow drainage.","黏土层减缓排水。"],["Bricks are made from clay.","砖由黏土制成。"]],s:[["This soil is mostly clay.","这土主要是黏土。"],["I made a pot from clay.","我用黏土做了个罐子。"]]}},
+{w:"dirt",ipa:"/dɜːt/",pos:"n.",cn:"污垢，灰尘；[尤美] 泥土",scene:"左侧地层剖面表层的泥土",
+ rel:{s:["soil 土壤","grime 污垢"],a:["cleanliness 清洁"],d:["dirty adj. 脏的"],r:["muddy 泥泞的","clay 黏土","dust 灰尘","ground 地面"],c:["dirt 指泥土或污物；soil 指适合植物生长的土壤"]},
+ co:[["dirt road","土路","The dirt road leads to the farm."],["a speck of dirt","一点污渍","There's a speck of dirt on the glass."],["dirt cheap","极便宜","The tickets were dirt cheap."]],
+ ie:{r:[["Dirt covered the floor.","地板上满是灰尘。"],["The dirt road is dusty.","土路尘土飞扬。"]],w:[["Dirt from the site enters the river.","工地泥土流入河流。"],["The product is dirt cheap.","这产品极便宜。"]],s:[["My hands are covered in dirt.","我手上全是泥。"],["It's just dirt, don't worry.","只是点脏东西，别担心。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

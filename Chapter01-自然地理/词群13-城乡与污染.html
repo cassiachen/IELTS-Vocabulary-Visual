@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 13</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 13 · 城乡与污染（原书 p.014）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Urban and Rural Areas and Pollution</div>
+      <h1>城乡与污染</h1>
+      <p>画面是一条从城市走向乡野的横向剖面。左侧高楼与近郊住宅依次降低，城郊之间用一条虚线标出边界；中部排污管把深色污水送入河流，有毒颗粒在水里扩散；右侧远处是荒凉的乡野与低矮山影，右下的成层地层展示当地地质。城市、郊区、污染与偏远乡村沿画面排开，词落在各自的位置。</p>
+      <div class="goals"><div class="goal"><b>城市与乡村</b><span>rural / suburb / outskirts</span></div>
+        <div class="goal"><b>偏远与邻近</b><span>remote / distant / desolate / adjacent / border</span></div>
+        <div class="goal"><b>污染过程</b><span>toxic / pollution / pollutant / contaminate</span></div>
+        <div class="goal"><b>地层</b><span>geology</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="城乡与污染横向剖面图，含13个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f1"/><stop offset="1" stop-color="#f7f4ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b79a72"/><stop offset="1" stop-color="#7a5f45"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd9a8"/><stop offset="1" stop-color="#9fb582"/></linearGradient><linearGradient id="farmland" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3d9a8"/><stop offset="1" stop-color="#c4b478"/></linearGradient><linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dc3d6"/><stop offset="1" stop-color="#5f93ad"/></linearGradient><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c5d0d8"/><stop offset="1" stop-color="#93a3af"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<g transform="translate(1080,110)">
+  <circle r="36" fill="url(#sun)" opacity=".35" filter="url(#soft)"/>
+  <circle r="22" fill="url(#sun)"/>
+  <g stroke="#e8b246" stroke-width="3" stroke-linecap="round"><path d="M0-30v-8M030v8M-300h-8M300h8M-28-28l-6-6M28-28l6-6M-2828l-6 6M2828l6 6"/></g>
+</g>
+<path d="M0 320l160-64 130 50 140-70 170 80 160-56 180 66 160-40 100 34v300H0z" fill="#c6d5dd" opacity=".65"/>
+<rect x="0" y="330" width="360" height="230" fill="url(#land)"/>
+<rect x="360" y="330" width="280" height="230" fill="url(#farmland)"/>
+<rect x="640" y="330" width="290" height="230" fill="url(#land)"/>
+<rect x="930" y="330" width="270" height="230" fill="#d8d2b8"/>
+<path d="M0 330h1200" stroke="#e6efd0" stroke-width="3"/>
+<rect x="41.0" y="180" width="58" height="150" fill="#b9c6d0" stroke="#92a3b0" stroke-width="1.5"/><rect x="49.0" y="192" width="10" height="12" fill="#dfeaf0"/><rect x="63.0" y="192" width="10" height="12" fill="#dfeaf0"/><rect x="77.0" y="192" width="10" height="12" fill="#dfeaf0"/><rect x="49.0" y="214" width="10" height="12" fill="#dfeaf0"/><rect x="63.0" y="214" width="10" height="12" fill="#dfeaf0"/><rect x="77.0" y="214" width="10" height="12" fill="#dfeaf0"/><rect x="49.0" y="236" width="10" height="12" fill="#dfeaf0"/><rect x="63.0" y="236" width="10" height="12" fill="#dfeaf0"/><rect x="77.0" y="236" width="10" height="12" fill="#dfeaf0"/><rect x="49.0" y="258" width="10" height="12" fill="#dfeaf0"/><rect x="63.0" y="258" width="10" height="12" fill="#dfeaf0"/><rect x="77.0" y="258" width="10" height="12" fill="#dfeaf0"/><rect x="49.0" y="280" width="10" height="12" fill="#dfeaf0"/><rect x="63.0" y="280" width="10" height="12" fill="#dfeaf0"/><rect x="77.0" y="280" width="10" height="12" fill="#dfeaf0"/>
+<rect x="116.0" y="220" width="48" height="110" fill="#b9c6d0" stroke="#92a3b0" stroke-width="1.5"/><rect x="124.0" y="232" width="10" height="12" fill="#dfeaf0"/><rect x="134.66666666666666" y="232" width="10" height="12" fill="#dfeaf0"/><rect x="145.33333333333334" y="232" width="10" height="12" fill="#dfeaf0"/><rect x="124.0" y="254" width="10" height="12" fill="#dfeaf0"/><rect x="134.66666666666666" y="254" width="10" height="12" fill="#dfeaf0"/><rect x="145.33333333333334" y="254" width="10" height="12" fill="#dfeaf0"/><rect x="124.0" y="276" width="10" height="12" fill="#dfeaf0"/><rect x="134.66666666666666" y="276" width="10" height="12" fill="#dfeaf0"/><rect x="145.33333333333334" y="276" width="10" height="12" fill="#dfeaf0"/><rect x="124.0" y="298" width="10" height="12" fill="#dfeaf0"/><rect x="134.66666666666666" y="298" width="10" height="12" fill="#dfeaf0"/><rect x="145.33333333333334" y="298" width="10" height="12" fill="#dfeaf0"/>
+<rect x="167.0" y="150" width="66" height="180" fill="#b9c6d0" stroke="#92a3b0" stroke-width="1.5"/><rect x="175.0" y="162" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="162" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="162" width="10" height="12" fill="#dfeaf0"/><rect x="175.0" y="184" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="184" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="184" width="10" height="12" fill="#dfeaf0"/><rect x="175.0" y="206" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="206" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="206" width="10" height="12" fill="#dfeaf0"/><rect x="175.0" y="228" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="228" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="228" width="10" height="12" fill="#dfeaf0"/><rect x="175.0" y="250" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="250" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="250" width="10" height="12" fill="#dfeaf0"/><rect x="175.0" y="272" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="272" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="272" width="10" height="12" fill="#dfeaf0"/><rect x="175.0" y="294" width="10" height="12" fill="#dfeaf0"/><rect x="191.66666666666666" y="294" width="10" height="12" fill="#dfeaf0"/><rect x="208.33333333333334" y="294" width="10" height="12" fill="#dfeaf0"/>
+<rect x="254.0" y="200" width="52" height="130" fill="#b9c6d0" stroke="#92a3b0" stroke-width="1.5"/><rect x="262.0" y="212" width="10" height="12" fill="#dfeaf0"/><rect x="274.0" y="212" width="10" height="12" fill="#dfeaf0"/><rect x="286.0" y="212" width="10" height="12" fill="#dfeaf0"/><rect x="262.0" y="234" width="10" height="12" fill="#dfeaf0"/><rect x="274.0" y="234" width="10" height="12" fill="#dfeaf0"/><rect x="286.0" y="234" width="10" height="12" fill="#dfeaf0"/><rect x="262.0" y="256" width="10" height="12" fill="#dfeaf0"/><rect x="274.0" y="256" width="10" height="12" fill="#dfeaf0"/><rect x="286.0" y="256" width="10" height="12" fill="#dfeaf0"/><rect x="262.0" y="278" width="10" height="12" fill="#dfeaf0"/><rect x="274.0" y="278" width="10" height="12" fill="#dfeaf0"/><rect x="286.0" y="278" width="10" height="12" fill="#dfeaf0"/><rect x="262.0" y="300" width="10" height="12" fill="#dfeaf0"/><rect x="274.0" y="300" width="10" height="12" fill="#dfeaf0"/><rect x="286.0" y="300" width="10" height="12" fill="#dfeaf0"/>
+<g transform="translate(420,330)"><path d="M-30 0v-42h60v42z" fill="#f2ede0" stroke="#b7ab90" stroke-width="1.5"/><path d="M-38-42L0-70 38-42z" fill="#a9805f"/></g>
+<g transform="translate(520,330)"><path d="M-30 0v-42h60v42z" fill="#f2ede0" stroke="#b7ab90" stroke-width="1.5"/><path d="M-38-42L0-70 38-42z" fill="#a9805f"/></g>
+<g transform="translate(610,330)"><path d="M-30 0v-42h60v42z" fill="#f2ede0" stroke="#b7ab90" stroke-width="1.5"/><path d="M-38-42L0-70 38-42z" fill="#a9805f"/></g>
+<path d="M700 380q10-18 20 0" fill="none" stroke="#8fa25c" stroke-width="2"/>
+<path d="M760 380q10-18 20 0" fill="none" stroke="#8fa25c" stroke-width="2"/>
+<path d="M820 380q10-18 20 0" fill="none" stroke="#8fa25c" stroke-width="2"/>
+<path d="M880 380q10-18 20 0" fill="none" stroke="#8fa25c" stroke-width="2"/>
+<g transform="translate(980,330)" stroke="#9c8f70" stroke-width="3" fill="none"><path d="M0 0v-46M0-24l-14-14M0-30l16-16"/></g>
+<g transform="translate(1060,330)" stroke="#9c8f70" stroke-width="3" fill="none"><path d="M0 0v-46M0-24l-14-14M0-30l16-16"/></g>
+<g transform="translate(1140,330)" stroke="#9c8f70" stroke-width="3" fill="none"><path d="M0 0v-46M0-24l-14-14M0-30l16-16"/></g>
+<path d="M0 468q200-24 400 0t400 0 400 0v46q-200 24-400 0t-400 0-400 0z" fill="url(#river)" opacity=".92"/>
+<path d="M196 330v78q0 18 22 18h34" fill="none" stroke="#6f7d88" stroke-width="9" stroke-linecap="round"/>
+<circle cx="300" cy="486" r="6" fill="#8e7d5c" opacity=".7"/>
+<circle cx="330" cy="494" r="4" fill="#8e7d5c" opacity=".7"/>
+<circle cx="420" cy="488" r="5" fill="#8e7d5c" opacity=".7"/>
+<circle cx="520" cy="492" r="7" fill="#8e7d5c" opacity=".7"/>
+<circle cx="700" cy="488" r="5" fill="#8e7d5c" opacity=".7"/>
+<path d="M930 330v230" stroke="#a08c6e" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="0" y="560" width="1200" height="200" fill="url(#soil)"/>
+<path d="M0 600q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 640q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 682q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 722q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M60 620q60-40 120 0t120 0 120 0" fill="none" stroke="#7d6448" stroke-width="2" opacity=".6"/>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M719.0 308L760 330"/><path class="leader" d="M424.5 308L430 320"/><path class="leader" d="M530.0 308L520 320"/><path class="leader" d="M1064.5 308L1080 300"/><path class="leader" d="M1040.0 382L1060 330"/><path class="leader" d="M1156.5 382L1150 330"/><path class="leader" d="M388.0 382L380 330"/><path class="leader" d="M189.0 560L300 486"/><path class="leader" d="M374.0 560L420 488"/><path class="leader" d="M544.0 560L520 492"/><path class="leader" d="M751.5 560L700 488"/><path class="leader" d="M156.5 630L180 620"/><path class="leader" d="M952.5 366L930 400"/></g><g fill="#8e9aa4"><circle cx="760" cy="330" r="2.5"/><circle cx="430" cy="320" r="2.5"/><circle cx="520" cy="320" r="2.5"/><circle cx="1080" cy="300" r="2.5"/><circle cx="1060" cy="330" r="2.5"/><circle cx="1150" cy="330" r="2.5"/><circle cx="380" cy="330" r="2.5"/><circle cx="300" cy="486" r="2.5"/><circle cx="420" cy="488" r="2.5"/><circle cx="520" cy="492" r="2.5"/><circle cx="700" cy="488" r="2.5"/><circle cx="180" cy="620" r="2.5"/><circle cx="930" cy="400" r="2.5"/></g>
+<g class="tag" data-word="rural" transform="translate(690,278)"><rect width="58" height="30" rx="5"/><text x="10" y="19">rural</text></g><g class="tag" data-word="suburb" transform="translate(392,278)"><rect width="65" height="30" rx="5"/><text x="10" y="19">suburb</text></g><g class="tag" data-word="outskirts" transform="translate(486,278)"><rect width="88" height="30" rx="5"/><text x="10" y="19">outskirts</text></g><g class="tag" data-word="remote" transform="translate(1032,278)"><rect width="65" height="30" rx="5"/><text x="10" y="19">remote</text></g><g class="tag" data-word="desolate" transform="translate(1000,352)"><rect width="80" height="30" rx="5"/><text x="10" y="19">desolate</text></g><g class="tag" data-word="distant" transform="translate(1120,352)"><rect width="73" height="30" rx="5"/><text x="10" y="19">distant</text></g><g class="tag" data-word="adjacent" transform="translate(348,352)"><rect width="80" height="30" rx="5"/><text x="10" y="19">adjacent</text></g><g class="tag" data-word="toxic" transform="translate(160,530)"><rect width="58" height="30" rx="5"/><text x="10" y="19">toxic</text></g><g class="tag" data-word="pollution" transform="translate(330,530)"><rect width="88" height="30" rx="5"/><text x="10" y="19">pollution</text></g><g class="tag" data-word="pollutant" transform="translate(500,530)"><rect width="88" height="30" rx="5"/><text x="10" y="19">pollutant</text></g><g class="tag" data-word="contaminate" transform="translate(700,530)"><rect width="103" height="30" rx="5"/><text x="10" y="19">contaminate</text></g><g class="tag" data-word="geology" transform="translate(120,600)"><rect width="73" height="30" rx="5"/><text x="10" y="19">geology</text></g><g class="tag" data-word="border" transform="translate(920,336)"><rect width="65" height="30" rx="5"/><text x="10" y="19">border</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">城市、郊区、乡村、偏远荒地自左向右排开；污染词对应河流与排污管；地质与边界对应地下岩层与分界虚线。</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.014</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。左侧楼群与矮房对应 rural、suburb、outskirts，紫色虚线对应 border 与 adjacent；右侧荒地与远山对应 remote、desolate、distant；中部排污管与河水对应 toxic、pollution、pollutant、contaminate；右下地层对应 geology。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"rural",ipa:"/ˈrʊərəl/",pos:"adj.",cn:"农村的，乡村的；田园的",scene:"画面最右侧的低矮乡间房屋",
+ rel:{s:["country 乡村的"],a:["urban 城市的"],d:["rurally adv. 乡下地"],r:["suburb 郊区","remote 偏僻的","desolate 荒凉的","farming 农耕"],c:["rural 指乡村的；suburb 指城市外围的郊区"]},
+ co:[["rural area","农村地区","Rural areas lack services."],["rural life","乡村生活","Rural life is quiet."],["rural population","农村人口","The rural population is ageing."]],
+ ie:{r:[["Rural schools face staff shortages.","乡村学校面临师资短缺。"],["The rural landscape is flat.","乡村地势平坦。"]],w:[["Rural tourism can boost local income.","乡村旅游可提高当地收入。"],["Rural areas need better transport.","农村地区需要更好的交通。"]],s:[["I grew up in a rural area.","我在农村长大。"],["It's a quiet rural village.","那是个安静的乡村。"]]}},
+{w:"suburb",ipa:"/ˈsʌbɜːb/",pos:"n.",cn:"郊区，城外，近郊",scene:"城市楼群外缘的矮房区",
+ rel:{s:["outskirts 市郊"],a:["city centre 市中心"],d:["suburban adj. 郊区的"],r:["outskirts 郊区","urban 城市的","rural 乡村的","commute 通勤"],c:["suburb 指城市外围住宅区；outskirts 泛指城市边缘地带"]},
+ co:[["in the suburbs","在郊区","They live in the suburbs."],["a suburb of","……的郊区","It is a suburb of Lyon."],["suburban housing","郊区住宅","Suburban housing is cheaper."]],
+ ie:{r:[["Many families move to the suburbs.","许多家庭搬到郊区。"],["The suburb has good schools.","这个郊区有好学校。"]],w:[["Suburbs expand as cities grow.","城市扩张带动郊区蔓延。"],["Retail shifted to the suburbs.","零售业转向郊区。"]],s:[["I live in a suburb.","我住在郊区。"],["The suburbs are quieter.","郊区更安静。"]]}},
+{w:"outskirts",ipa:"/ˈaʊtskɜːts/",pos:"n.",cn:"郊区，市郊",scene:"楼群与矮房交界的外缘地带",
+ rel:{s:["suburb 郊区","fringe 边缘"],a:["centre 中心"],d:[],r:["suburb 郊区","border 边界","edge 边缘","city 城市"],c:["outskirts 指城市最外缘；suburb 指已成型的郊区住宅区"]},
+ co:[["on the outskirts of","在……的市郊","The factory is on the outskirts of town."],["city outskirts","城市外围","The city outskirts are industrial."],["on the outskirts","在外围","New housing sits on the outskirts."]],
+ ie:{r:[["Warehouses lie on the outskirts.","仓库位于市郊。"],["The outskirts are poorly served.","市郊公共服务不足。"]],w:[["Industry moved to the outskirts.","工业迁往市郊。"],["The outskirts need better roads.","市郊需要更好的道路。"]],s:[["It's on the outskirts of town.","它在镇郊。"],["We live on the outskirts.","我们住在市郊。"]]}},
+{w:"remote",ipa:"/rɪˈməʊt/",pos:"adj.",cn:"遥远的；偏僻的，疏远的",scene:"右侧远离城市的荒凉山地",
+ rel:{s:["distant 遥远的","isolated 偏僻的"],a:["near 近的","close 亲近的"],d:["remotely adv. 遥远地","remoteness n. 偏远"],r:["distant 遥远的","desolate 荒凉的","isolated 孤立的","rural 乡村的"],c:["remote 指距离远或关系疏远；distant 多指空间或时间距离"]},
+ co:[["remote area","偏远地区","Remote areas need basic services."],["remote control","遥控器","He used a remote control."],["remote from","远离","The village is remote from the road."]],
+ ie:{r:[["Remote villages lose young people.","偏远村庄流失年轻人。"],["The station is in a remote area.","车站位于偏远地区。"]],w:[["Remote work changes commuting.","远程工作改变通勤方式。"],["Remote regions lack investment.","偏远地区缺乏投资。"]],s:[["That place is really remote.","那地方真偏。"],["I work remotely.","我远程办公。"]]}},
+{w:"desolate",ipa:"/ˈdesələt/",pos:"adj.",cn:"荒凉的",scene:"右侧寸草不生的荒地",
+ rel:{s:["barren 贫瘠的","bleak 荒凉的"],a:["fertile 肥沃的","lively 热闹的"],d:["desolation n. 荒芜"],r:["remote 偏僻的","barren 贫瘠的","abandoned 废弃的","landscape 景观"],c:["desolate 强调无人烟的荒凉；barren 强调土地贫瘠"]},
+ co:[["a desolate landscape","荒凉的景色","A desolate landscape stretched ahead."],["desolate area","荒芜地区","The area is desolate and dry."],["feel desolate","感到凄凉","She felt desolate."]],
+ ie:{r:[["The plain is desolate and dry.","平原荒凉干旱。"],["A desolate village stood alone.","一座荒村孤立着。"]],w:[["The site is desolate after the factory closed.","工厂关闭后场地荒芜。"],["Desolate land can be restored.","荒地可以修复。"]],s:[["It looked so desolate.","那里看起来很荒凉。"],["The place felt desolate.","那地方让人觉得凄凉。"]]}},
+{w:"distant",ipa:"/ˈdɪstənt/",pos:"adj.",cn:"遥远的；偏远",scene:"右侧远处朦胧的山影",
+ rel:{s:["far 远的","remote 遥远的"],a:["near 近的","close 近的"],d:["distance n. 距离","distantly adv. 遥远地"],r:["remote 偏僻的","faraway 遥远的","horizon 地平线","past 过去"],c:["distant 指距离远或时间久；remote 多指偏僻或关系疏远"]},
+ co:[["a distant view","远处的景色","We had a distant view of the sea."],["distant past","遥远的过去","It happened in the distant past."],["distant relative","远房亲戚","He is a distant relative."]],
+ ie:{r:[["Distant mountains are covered in mist.","远山笼罩在雾中。"],["A distant bell rang.","远处传来钟声。"]],w:[["The firm has distant suppliers.","公司有远方的供应商。"],["Distant markets offer growth.","远方市场带来增长。"]],s:[["It's quite distant from here.","离这儿挺远。"],["I saw a distant light.","我看见远处有光。"]]}},
+{w:"adjacent",ipa:"/əˈdʒeɪsnt/",pos:"adj.",cn:"邻近的，毗连的",scene:"城郊交界处的紫色分界虚线两侧",
+ rel:{s:["neighbouring 相邻的","next 紧邻的"],a:["distant 遥远的"],d:["adjacency n. 邻接"],r:["border 边界","nearby 附近的","next to 紧挨","neighbour 邻居"],c:["adjacent 指紧挨着；nearby 只表示附近"]},
+ co:[["adjacent to","与……毗邻","The school is adjacent to the park."],["adjacent areas","邻近地区","Adjacent areas share a river."],["adjacent rooms","相邻房间","The adjacent rooms are empty."]],
+ ie:{r:[["The hotel is adjacent to the station.","酒店紧邻车站。"],["Adjacent fields were flooded.","相邻的田地被淹。"]],w:[["The site is adjacent to a rail line.","场地紧邻铁路线。"],["Adjacent markets are connected.","相邻市场相互连通。"]],s:[["It's right adjacent to mine.","它紧挨着我的。"],["We stay in adjacent rooms.","我们住相邻房间。"]]}},
+{w:"toxic",ipa:"/ˈtɒksɪk/",pos:"adj.",cn:"有毒的",scene:"中部排放污水的红色管道",
+ rel:{s:["poisonous 有毒的"],a:["harmless 无害的"],d:["toxicity n. 毒性","toxin n. 毒素"],r:["pollution 污染","pollutant 污染物","contaminate 污染","chemical 化学品"],c:["toxic 指有毒；polluted 指被污染"]},
+ co:[["toxic waste","有毒废物","Toxic waste was dumped illegally."],["toxic gas","毒气","Toxic gas leaked from the plant."],["toxic to","对……有毒","The chemical is toxic to fish."]],
+ ie:{r:[["Toxic chemicals enter the river.","有毒化学品流入河流。"],["The waste is highly toxic.","这种废物毒性很强。"]],w:[["Toxic emissions harm local health.","有毒排放损害当地健康。"],["The firm was fined for toxic waste.","公司因有毒废物被罚款。"]],s:[["That gas is toxic.","那气体有毒。"],["Avoid the toxic fumes.","避开有毒烟气。"]]}},
+{w:"pollution",ipa:"/pəˈluːʃn/",pos:"n.",cn:"污染",scene:"中部河水里的深色污物",
+ rel:{s:["contamination 污染"],a:["cleanliness 清洁"],d:["pollute v. 污染","polluted adj. 受污染的"],r:["pollutant 污染物","toxic 有毒的","environment 环境","emission 排放"],c:["pollution 指污染现象；pollutant 指造成污染的物质"]},
+ co:[["air pollution","空气污染","Air pollution is a major problem."],["water pollution","水污染","Water pollution kills fish."],["reduce pollution","减少污染","The city aims to reduce pollution."]],
+ ie:{r:[["Pollution affects the whole river.","污染影响整条河。"],["Noise pollution is common in cities.","城市里噪声污染常见。"]],w:[["Pollution raises public health costs.","污染提高公共卫生成本。"],["The policy targets air pollution.","政策针对空气污染。"]],s:[["There's a lot of pollution here.","这里污染很严重。"],["Pollution is getting worse.","污染在加剧。"]]}},
+{w:"pollutant",ipa:"/pəˈluːtənt/",pos:"n.",cn:"污染物质",scene:"河水中漂浮的橙色颗粒",
+ rel:{s:["contaminant 污染物"],a:[],d:["pollute v. 污染"],r:["pollution 污染","toxic 有毒的","contaminate 污染","emission 排放物"],c:["pollutant 指污染物本身；pollution 指污染状态"]},
+ co:[["airborne pollutant","空气污染物","Airborne pollutants cause smog."],["industrial pollutant","工业污染物","Industrial pollutants enter the bay."],["trace pollutant","微量污染物","Trace pollutants were detected."]],
+ ie:{r:[["The main pollutant is nitrogen oxide.","主要污染物是氮氧化物。"],["Pollutants accumulate in the soil.","污染物在土壤中累积。"]],w:[["Firms must cut pollutant levels.","企业必须降低污染物水平。"],["The law lists harmful pollutants.","法律列出有害污染物。"]],s:[["What's the main pollutant here?","这里主要污染物是什么？"],["Pollutants are in the water.","水里有污染物。"]]}},
+{w:"contaminate",ipa:"/kənˈtæmɪneɪt/",pos:"v.",cn:"弄脏，污染",scene:"污水从管道流入河流",
+ rel:{s:["pollute 污染","taint 污染"],a:["purify 净化"],d:["contamination n. 污染","contaminated adj. 受污染的"],r:["pollutant 污染物","toxic 有毒的","pollution 污染","water 水"],c:["contaminate 指沾染污染物；pollute 指造成环境污染"]},
+ co:[["contaminate water","污染水源","Waste contaminates the water."],["be contaminated with","被……污染","The soil is contaminated with lead."],["contaminate the sample","污染样本","Don't contaminate the sample."]],
+ ie:{r:[["Runoff contaminates the river.","径流污染河流。"],["The sample was contaminated.","样本被污染了。"]],w:[["Leaks contaminate groundwater.","泄漏污染地下水。"],["The factory contaminated the site.","工厂污染了场地。"]],s:[["Don't contaminate the water.","别污染水。"],["The food got contaminated.","食物被污染了。"]]}},
+{w:"geology",ipa:"/dʒiˈɒlədʒi/",pos:"n.",cn:"地质学；地质状况",scene:"右下角的成层地层剖面",
+ rel:{s:[],a:[],d:["geological adj. 地质的","geologist n. 地质学家"],r:["layer 地层","rock 岩石","sediment 沉积物","earth 土地"],c:["geology 指地质学或地质状况；geography 指地理学"]},
+ co:[["study geology","研究地质学","He studies geology at university."],["geology of the area","当地地质","The geology of the area is complex."],["geological layer","地质层","Geological layers reveal history."]],
+ ie:{r:[["The geology here is volcanic.","这里地质为火山岩。"],["Geology explains the landscape.","地质解释地貌成因。"]],w:[["Geology determines building costs.","地质状况决定建筑成本。"],["The team studied local geology.","团队研究了当地地质。"]],s:[["I like geology.","我喜欢地质学。"],["The geology is interesting.","地质情况很有意思。"]]}},
+{w:"border",ipa:"/ˈbɔːdə/",pos:"n. v.",cn:"边界；边境地区；镶边；和……毗邻；形成……的边界",scene:"城郊之间的紫色分界虚线",
+ rel:{s:["boundary 边界","frontier 边境"],a:[],d:["borderline n. 分界线"],r:["adjacent 毗邻的","edge 边缘","frontier 边境","limit 界限"],c:["border 指国界或边界线；edge 指物体边缘"]},
+ co:[["border between","……之间的边界","The river forms the border between the two countries."],["cross the border","过境","They crossed the border at night."],["border on","与……接壤","The farm borders on the forest."]],
+ ie:{r:[["The border follows the river.","边界沿河延伸。"],["Border controls are strict.","边境管制严格。"]],w:[["Trade crosses the border daily.","贸易每日跨境。"],["The two regions border each other.","两地接壤。"]],s:[["We crossed the border.","我们过了边境。"],["It's near the border.","它在边界附近。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>

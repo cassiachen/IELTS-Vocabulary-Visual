@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 17</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</style>
+
+</style>
+
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 1 自然地理 · 词群 17 · 状态与自然环境（原书 p.018）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">States and the Natural Environment</div>
+      <h1>状态与自然环境</h1>
+      <p>画面把水流动作与环境状态放在一起。左侧水滴、漂浮物与被浸没的木块展示滴落、漂浮与淹没；中部河水从喷涌到涌出，气流吹过水面，一缕水汽升起；右侧浓密树林与强烈闪光对应密度、强度、集中与闪现；底部地层与水位展示周围环境与条件。动作词在上，状态词在下。</p>
+      <div class="goals"><div class="goal"><b>水流动作</b><span>drip / drown / gush / float</span></div>
+        <div class="goal"><b>气流与光束</b><span>blow / puff / flash</span></div>
+        <div class="goal"><b>密度与强度</b><span>dense / intensity / intensive</span></div>
+        <div class="goal"><b>环境与状态</b><span>emerge / environment / surrounding / condition</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="状态与自然环境横向剖面图，含14个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9f1"/><stop offset="1" stop-color="#f7f4ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b79a72"/><stop offset="1" stop-color="#7a5f45"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9cfe0"/><stop offset="1" stop-color="#5f93ad"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd9a8"/><stop offset="1" stop-color="#9fb582"/></linearGradient><linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7ecef"/><stop offset="1" stop-color="#c3d0d8"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<g transform="translate(1040,96)">
+  <circle r="36" fill="url(#sun)" opacity=".35" filter="url(#soft)"/>
+  <circle r="22" fill="url(#sun)"/>
+  <g stroke="#e8b246" stroke-width="3" stroke-linecap="round"><path d="M0-30v-8M030v8M-300h-8M300h8M-28-28l-6-6M28-28l6-6M-2828l-6 6M2828l6 6"/></g>
+</g>
+<ellipse cx="220" cy="150" rx="170" ry="34" fill="url(#mist)" opacity=".75"/>
+<ellipse cx="280" cy="196" rx="130" ry="26" fill="url(#mist)" opacity=".6"/>
+<path d="M500 160q30-16 60 0" fill="none" stroke="#a9bcc8" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+<path d="M560 160q30-16 60 0" fill="none" stroke="#a9bcc8" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+<path d="M620 160q30-16 60 0" fill="none" stroke="#a9bcc8" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+<path d="M760 120l-24 44h22l-18 44 46-56h-24l20-32z" fill="#f2c45c" stroke="#e8b246" stroke-width="1.5"/>
+<path d="M0 320l160-60 140 50 180-70 180 80 160-50 200 60 180-40v270H0z" fill="#c6d5dd" opacity=".55"/>
+<g transform="translate(80,340)">
+  <path d="M0 0v-23.099999999999998" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M0 -13.200000000000001l-17.16 -19.8h34.32z" fill="#4f8a5c"/>
+  <path d="M0 -27.72l-14.52 -19.8h29.04z" fill="#4f8a5c" opacity=".92"/>
+</g>
+<g transform="translate(160,340)">
+  <path d="M0 0v-23.099999999999998" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M0 -13.200000000000001l-17.16 -19.8h34.32z" fill="#4f8a5c"/>
+  <path d="M0 -27.72l-14.52 -19.8h29.04z" fill="#4f8a5c" opacity=".92"/>
+</g>
+<g transform="translate(240,340)">
+  <path d="M0 0v-23.099999999999998" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M0 -13.200000000000001l-17.16 -19.8h34.32z" fill="#4f8a5c"/>
+  <path d="M0 -27.72l-14.52 -19.8h29.04z" fill="#4f8a5c" opacity=".92"/>
+</g>
+<path d="M0 350h1200v210H0z" fill="url(#sea)"/>
+<path d="M0 350q150-12 300 0t300 0 300 0 300 0" fill="none" stroke="#d5e9f1" stroke-width="3"/>
+<path d="M420 420q-8 14 0 20 8-6 0-20z" fill="#d9eef4" stroke="#a9cfe0" stroke-width="1"/>
+<path d="M560 410q-8 14 0 20 8-6 0-20z" fill="#d9eef4" stroke="#a9cfe0" stroke-width="1"/>
+<g transform="translate(700,450)">
+  <path d="M0 20q-40-50-30-90M0 20q40-50 30-90M0 20q-18-60 0-94M0 20q18-60 0-94" fill="none" stroke="#bcd9e6" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="translate(300,470)"><path d="M-30 0h60l-8 10h-44z" fill="#c4a882" stroke="#a98b64" stroke-width="1.2"/><path d="M0 0v-18" stroke="#8a6b45" stroke-width="3"/></g>
+<g transform="translate(880,440)"><path d="M-30 0h60l-8 10h-44z" fill="#c4a882" stroke="#a98b64" stroke-width="1.2"/><path d="M0 0v-18" stroke="#8a6b45" stroke-width="3"/></g>
+<g transform="translate(960,480)"><path d="M-30 0h60l-8 10h-44z" fill="#c4a882" stroke="#a98b64" stroke-width="1.2"/><path d="M0 0v-18" stroke="#8a6b45" stroke-width="3"/></g>
+<g transform="translate(1030,430) scale(0.9)">
+  <circle cy="-46" r="9" fill="#6a5a9c"/><path d="M0-37v24M0-30l-14 10M0-30l14 10M0-13l-11 18M0-13l11 18" stroke="#6a5a9c" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<path d="M990 430q40-10 80 0v20h-80z" fill="#8fbcd0" opacity=".7"/>
+<path d="M820 470q30-30 60 0z" fill="#cbb88e" stroke="#a98b64" stroke-width="1.5"/>
+<path d="M30 300q570-40 1140 0" fill="none" stroke="#9fb5a6" stroke-width="1.5" stroke-dasharray="7 8" opacity=".8"/>
+<rect x="0" y="560" width="1200" height="200" fill="url(#soil)"/>
+<path d="M0 598q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 638q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 680q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<path d="M0 720q150-14 300 0t300 0 300 0 300 0" fill="none" stroke="#8a6e50" stroke-width="1.3" opacity=".45"/>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M149.0 126L220 150"/><path class="leader" d="M284.0 126L280 150"/><path class="leader" d="M404.0 126L340 150"/><path class="leader" d="M481.0 140L530 160"/><path class="leader" d="M585.0 140L590 170"/><path class="leader" d="M779.0 116L760 140"/><path class="leader" d="M415.0 412L420 420"/><path class="leader" d="M1009.0 412L1030 430"/><path class="leader" d="M685.0 412L700 450"/><path class="leader" d="M822.5 466L850 470"/><path class="leader" d="M889.0 434L880 440"/><path class="leader" d="M111.5 340L140 300"/><path class="leader" d="M991.5 330L1000 300"/><path class="leader" d="M1104.0 330L1120 300"/></g><g fill="#8e9aa4"><circle cx="220" cy="150" r="2.5"/><circle cx="280" cy="150" r="2.5"/><circle cx="340" cy="150" r="2.5"/><circle cx="530" cy="160" r="2.5"/><circle cx="590" cy="170" r="2.5"/><circle cx="760" cy="140" r="2.5"/><circle cx="420" cy="420" r="2.5"/><circle cx="1030" cy="430" r="2.5"/><circle cx="700" cy="450" r="2.5"/><circle cx="850" cy="470" r="2.5"/><circle cx="880" cy="440" r="2.5"/><circle cx="140" cy="300" r="2.5"/><circle cx="1000" cy="300" r="2.5"/><circle cx="1120" cy="300" r="2.5"/></g>
+<g class="tag" data-word="dense" transform="translate(120,96)"><rect width="58" height="30" rx="5"/><text x="10" y="19">dense</text></g><g class="tag" data-word="intensity" transform="translate(240,96)"><rect width="88" height="30" rx="5"/><text x="10" y="19">intensity</text></g><g class="tag" data-word="intensive" transform="translate(360,96)"><rect width="88" height="30" rx="5"/><text x="10" y="19">intensive</text></g><g class="tag" data-word="blow" transform="translate(456,110)"><rect width="50" height="30" rx="5"/><text x="10" y="19">blow</text></g><g class="tag" data-word="puff" transform="translate(560,110)"><rect width="50" height="30" rx="5"/><text x="10" y="19">puff</text></g><g class="tag" data-word="flash" transform="translate(750,86)"><rect width="58" height="30" rx="5"/><text x="10" y="19">flash</text></g><g class="tag" data-word="drip" transform="translate(390,382)"><rect width="50" height="30" rx="5"/><text x="10" y="19">drip</text></g><g class="tag" data-word="drown" transform="translate(980,382)"><rect width="58" height="30" rx="5"/><text x="10" y="19">drown</text></g><g class="tag" data-word="gush" transform="translate(660,382)"><rect width="50" height="30" rx="5"/><text x="10" y="19">gush</text></g><g class="tag" data-word="emerge" transform="translate(790,436)"><rect width="65" height="30" rx="5"/><text x="10" y="19">emerge</text></g><g class="tag" data-word="float" transform="translate(860,404)"><rect width="58" height="30" rx="5"/><text x="10" y="19">float</text></g><g class="tag" data-word="environment" transform="translate(60,310)"><rect width="103" height="30" rx="5"/><text x="10" y="19">environment</text></g><g class="tag" data-word="surrounding" transform="translate(940,300)"><rect width="103" height="30" rx="5"/><text x="10" y="19">surrounding</text></g><g class="tag" data-word="condition" transform="translate(1060,300)"><rect width="88" height="30" rx="5"/><text x="10" y="19">condition</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">左上浓雾对应 dense/intensity，中部风吹与闪电对应 blow/puff/flash；水面有滴落、喷涌、漂浮、淹没与浮现；环绕虚线表示环境。</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.018</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。左侧水滴、漂浮与浸没对应 drip、float、drown；中部气流与涌流对应 blow、puff、gush；右侧树林与闪光对应 dense、intensity、intensive、flash、emerge；底部环境全景对应 environment、surrounding、condition。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">这张图不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"drip",ipa:"/drɪp/",pos:"v.",cn:"滴出（液体）；滴下",scene:"左上正在滴落的水滴",
+ rel:{s:["trickle 细流"],a:["pour 倾泻"],d:["dripping adj. 滴水的"],r:["pour 倾泻","drop 滴","water 水","leak 渗漏"],c:["drip 指一滴一滴落下；pour 指大量倾泻"]},
+ co:[["drip from","从……滴下","Water dripped from the tap."],["drip into","滴进","Rain dripped into the bucket."],["drip dry","滴干","The shirt drips dry."]],
+ ie:{r:[["Water dripped from the roof.","水从屋顶滴下。"],["A tap was dripping.","水龙头在滴水。"]],w:[["A leak drips onto the floor.","漏水滴到地板上。"],["The pipe drips slowly.","管道慢慢滴水。"]],s:[["The tap is dripping.","水龙头在滴水。"],["It dripped on my head.","水滴到我头上。"]]}},
+{w:"drown",ipa:"/draʊn/",pos:"v.",cn:"（使）淹死；浸泡",scene:"左上被水完全浸没的木块",
+ rel:{s:["sink 下沉","submerge 淹没"],a:["float 漂浮"],d:["drowning n. 溺水"],r:["float 漂浮","water 水","flood 洪水","submerge 淹没"],c:["drown 指淹没致死或浸没；flood 指洪水泛滥"]},
+ co:[["drown in","淹死于","The town drowned in the flood."],["be drowned","被淹死","Many people were drowned."],["drown out","盖过","The noise drowned out his voice."]],
+ ie:{r:[["The village drowned in the flood.","村庄在洪水中被淹。"],["He nearly drowned.","他差点淹死。"]],w:[["Floods drown livestock.","洪水淹死牲畜。"],["The noise drowned out the speech.","噪音盖过讲话声。"]],s:[["Don't drown!","别溺水！"],["It's drowning.","它被淹没了。"]]}},
+{w:"blow",ipa:"/bləʊ/",pos:"v. n.",cn:"（风）吹；吹动；用力的一击；打击，挫折",scene:"中部吹动水面的气流",
+ rel:{s:["gust 阵风"],a:[],d:["blown adj. 吹动的"],r:["wind 风","puff 喷出","gust 阵风","air 空气"],c:["blow 指风吹或打击；puff 指一股气或喘息"]},
+ co:[["blow away","吹走","The wind blew the leaves away."],["blow out","吹灭","He blew out the candle."],["a blow to","对……的打击","The news was a blow to the team."]],
+ ie:{r:[["The wind blew across the lake.","风吹过湖面。"],["A strong blow knocked him down.","重重一击把他打倒。"]],w:[["The storm blew down trees.","暴风吹倒树木。"],["The loss was a serious blow.","损失是严重打击。"]],s:[["The wind is blowing.","风在吹。"],["Blow on it to cool it.","吹一吹让它凉。"]]}},
+{w:"puff",ipa:"/pʌf/",pos:"v. n.",cn:"喷出；喘息；（吹出的）一股，一缕",scene:"中部气流里的一缕水汽",
+ rel:{s:["gust 一阵","pant 喘息"],a:[],d:["puffy adj. 膨胀的"],r:["blow 吹","cloud 云","smoke 烟","breath 呼吸"],c:["puff 指一股气或喘息；blow 指持续吹动"]},
+ co:[["a puff of wind","一阵风","A puff of wind cooled us."],["puff out","喷出","The chimney puffed out smoke."],["puff and pant","气喘吁吁","He puffed and panted."]],
+ ie:{r:[["A puff of smoke rose up.","一缕烟升起。"],["Puffs of cloud drifted by.","团团云飘过。"]],w:[["The engine puffed smoke.","发动机喷出烟。"],["He was puffing after the climb.","爬完后他气喘吁吁。"]],s:[["I'm puffed.","我喘不上气。"],["Take a puff.","吸一口。"]]}},
+{w:"gush",ipa:"/ɡʌʃ/",pos:"v. n.",cn:"涌出",scene:"中部从管口涌出的水流",
+ rel:{s:["burst 迸发","flow 涌流"],a:["trickle 细流"],d:["gushing adj. 涌出的"],r:["pour 倾泻","flow 流动","water 水","spring 泉"],c:["gush 指突然大量涌出；flow 指平稳流动"]},
+ co:[["gush out","涌出","Water gushed out of the pipe."],["a gush of","一阵涌出","A gush of water followed."],["gush over","涌过","The river gushed over the rocks."]],
+ ie:{r:[["Water gushed from the broken pipe.","水从破裂管道涌出。"],["Blood gushed from the wound.","血从伤口涌出。"]],w:[["Oil gushed into the sea.","石油涌入大海。"],["Water gushed through the gate.","水涌过闸门。"]],s:[["Water was gushing out.","水涌出来了。"],["It gushed everywhere.","到处都是涌出的水。"]]}},
+{w:"dense",ipa:"/dens/",pos:"adj.",cn:"密集的；稠密的",scene:"右侧枝叶浓密的树林",
+ rel:{s:["thick 浓密的","concentrated 密集的"],a:["sparse 稀疏的"],d:["density n. 密度","densely adv. 密集地"],r:["intensive 密集的","forest 森林","fog 雾","population 人口"],c:["dense 指物理密度高；intensive 指程度或投入集中"]},
+ co:[["dense forest","茂密森林","The dense forest is hard to cross."],["dense fog","浓雾","Dense fog delayed flights."],["dense population","密集人口","The area has a dense population."]],
+ ie:{r:[["The forest is dense and dark.","森林茂密幽暗。"],["Dense fog covered the valley.","浓雾笼罩山谷。"]],w:[["Dense settlement strains services.","密集居住使服务紧张。"],["The material is dense.","这种材料密度大。"]],s:[["The fog is dense.","雾很浓。"],["It's a dense forest.","这是片密林。"]]}},
+{w:"intensity",ipa:"/ɪnˈtensəti/",pos:"n.",cn:"强烈",scene:"右上强烈闪光的强度",
+ rel:{s:["strength 强度"],a:["weakness 微弱"],d:["intense adj. 强烈的"],r:["intensive 密集的","strong 强的","light 光","heat 热"],c:["intensity 指强度数值；intensive 指密集或集中的性质"]},
+ co:[["light intensity","光照强度","Light intensity affects growth."],["with intensity","强烈地","She worked with intensity."],["intensity of","……的强度","The intensity of the storm rose."]],
+ ie:{r:[["The intensity of the light increased.","光照强度增加。"],["Storm intensity grew quickly.","风暴强度迅速增强。"]],w:[["Light intensity matters for crops.","光照强度影响作物。"],["The intensity of work is high.","工作强度很高。"]],s:[["What's the intensity?","强度是多少？"],["It has high intensity.","强度很高。"]]}},
+{w:"intensive",ipa:"/ɪnˈtensɪv/",pos:"adj.",cn:"加强的，集中的，密集的",scene:"右上集中强烈的光束",
+ rel:{s:["concentrated 集中的"],a:["extensive 广泛的"],d:["intensively adv. 集中地"],r:["dense 密集的","intensity 强度","labour 劳动力","farming 农业"],c:["intensive 指投入集中；dense 指物理密度高"]},
+ co:[["intensive farming","集约农业","Intensive farming raises yields."],["labour intensive","劳动密集","The work is labour intensive."],["intensive care","重症监护","He is in intensive care."]],
+ ie:{r:[["Intensive farming uses more fertiliser.","集约农业用更多肥料。"],["The course is intensive.","课程强度很大。"]],w:[["Intensive production raises output.","集约生产提高产量。"],["The sector is labour intensive.","该行业劳动密集。"]],s:[["It's an intensive course.","这是强化课程。"],["Farming here is intensive.","这里农业集约。"]]}},
+{w:"emerge",ipa:"/ɪˈmɜːdʒ/",pos:"v.",cn:"浮现，露出；摆脱出来；暴露",scene:"右侧从水里露出的物体",
+ rel:{s:["appear 出现","surface 浮出"],a:["submerge 沉没"],d:["emergence n. 出现"],r:["float 漂浮","appear 出现","water 水","reveal 显露"],c:["emerge 指从水下或暗处出现；appear 泛指出现"]},
+ co:[["emerge from","从……出现","He emerged from the water."],["emerge as","成为","The firm emerged as a leader."],["emerge unscathed","安然脱身","They emerged unscathed."]],
+ ie:{r:[["The sun emerged from the clouds.","太阳从云中露出。"],["A fish emerged from the water.","一条鱼露出水面。"]],w:[["A new market emerged.","新市场出现。"],["The company emerged stronger.","公司变得更强。"]],s:[["He emerged from the water.","他从水里出来。"],["It just emerged.","它刚出现。"]]}},
+{w:"flash",ipa:"/flæʃ/",pos:"v. n.",cn:"（使）闪光；（使）闪现；（通过计算机、卫星等）快速发送；闪光（灯）；闪现",scene:"右上的强烈闪光",
+ rel:{s:["sparkle 闪耀","gleam 闪光"],a:[],d:["flashing adj. 闪烁的"],r:["light 光","bright 明亮的","instant 瞬间","signal 信号"],c:["flash 指短暂强光或快速发送；glow 指持续柔光"]},
+ co:[["a flash of","一道","A flash of light lit the sky."],["flash across","闪过","The idea flashed across his mind."],["flash a message","发消息","The system flashed a warning."]],
+ ie:{r:[["A flash of lightning lit the sky.","一道闪电照亮天空。"],["The camera flash was bright.","相机闪光很亮。"]],w:[["The screen flashed a warning.","屏幕闪出警告。"],["Prices flashed up briefly.","价格短暂飙升。"]],s:[["Did you see the flash?","你看到闪光了吗？"],["It flashed by.","一闪而过。"]]}},
+{w:"float",ipa:"/fləʊt/",pos:"v.",cn:"漂浮；飘浮",scene:"中部水面上漂浮的木块",
+ rel:{s:["drift 漂流"],a:["sink 下沉","drown 淹没"],d:["floating adj. 漂浮的"],r:["drown 淹没","water 水","surface 表面","drift 漂流"],c:["float 指浮在水面；drift 指随水漂流"]},
+ co:[["float on","漂浮在","The leaf floats on water."],["float away","漂走","The boat floated away."],["float an idea","提出想法","He floated an idea."]],
+ ie:{r:[["Wood floats on water.","木头浮在水面。"],["Icebergs float in the sea.","冰山浮在海中。"]],w:[["The scheme helps firms float shares.","计划帮助企业上市。"],["The idea floated in the market.","想法在市场流传。"]],s:[["It floats.","它浮着。"],["Let it float.","让它漂着。"]]}},
+{w:"environment",ipa:"/ɪnˈvaɪərənmənt/",pos:"n.",cn:"自然环境；环境，周围状况",scene:"画面整体的河流树林与土地",
+ rel:{s:["surroundings 环境"],a:[],d:["environmental adj. 环境的"],r:["surrounding 周围的","nature 自然","condition 条件","habitat 栖息地"],c:["environment 指整体环境；surrounding 指周边的具体事物"]},
+ co:[["the natural environment","自然环境","The natural environment needs protection."],["work environment","工作环境","The work environment is friendly."],["environmental impact","环境影响","The project has an environmental impact."]],
+ ie:{r:[["The environment supports rich wildlife.","环境供养丰富野生动植物。"],["Pollution harms the environment.","污染危害环境。"]],w:[["The policy protects the environment.","政策保护环境。"],["A good environment boosts output.","良好环境提高产出。"]],s:[["I care about the environment.","我关心环境。"],["It's a nice environment.","环境不错。"]]}},
+{w:"surrounding",ipa:"/səˈraʊndɪŋ/",pos:"adj.",cn:"周围的，附近的",scene:"围绕河流的树林与山影",
+ rel:{s:["nearby 附近的"],a:["distant 遥远的"],d:["surround v. 包围"],r:["environment 环境","nearby 附近的","area 地区","landscape 景观"],c:["surrounding 指围绕某处的；nearby 指距离近的"]},
+ co:[["surrounding area","周边地区","The surrounding area is rural."],["surrounding walls","周围的墙","The surrounding walls are old."],["be surrounded by","被……包围","The house is surrounded by trees."]],
+ ie:{r:[["The surrounding hills are green.","周围山丘绿意盎然。"],["Surrounding villages depend on the river.","周边村庄依赖河流。"]],w:[["The plant affects surrounding soil.","工厂影响周边土壤。"],["Surrounding regions benefit.","周边地区受益。"]],s:[["It's in the surrounding area.","在周边地区。"],["The surroundings are quiet.","周围很安静。"]]}},
+{w:"condition",ipa:"/kənˈdɪʃn/",pos:"n.",cn:"条件，情况，状态",scene:"底部地层与水位状态",
+ rel:{s:["state 状态","circumstance 情况"],a:[],d:["conditional adj. 有条件的"],r:["environment 环境","state 状态","situation 情况","quality 质量"],c:["condition 指具体条件或状态；situation 指整体形势"]},
+ co:[["in good condition","状态良好","The bike is in good condition."],["working conditions","工作条件","Working conditions improved."],["on condition that","条件是","He agreed on condition that we pay."]],
+ ie:{r:[["Soil conditions affect growth.","土壤条件影响生长。"],["The road is in poor condition.","路况很差。"]],w:[["Weather conditions delayed the flight.","天气条件延误航班。"],["The offer has conditions.","报价附带条件。"]],s:[["What condition is it in?","它状态如何？"],["It's in good condition.","它状态很好。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+
+
+
+</script>
+</body>
+</html>
