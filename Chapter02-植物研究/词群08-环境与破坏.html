@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 8</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:15px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 2 植物研究 · 词群 8 · 环境与破坏（原书 p.028）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Environment and Destruction</div>
+      <h1>环境与破坏</h1>
+      <p>画面是一张环境与破坏的场景图。上排是环境与平衡：闪电与电池的能源符号、被山树云环绕的环境、啮合的齿轮机制、两端平衡的天平、带对勾的盾牌。中排是保护与灾害：玻璃罩下保存的植物标本、双手托举的绿叶、燃烧的灌木林区大火、灭火器扑向火焰。下排是破坏与消亡：碎裂的球、倒塌的柱子废墟、枯萎的花、大锤砸墙的拆除、越过红线的侵犯。</p>
+      <div class="goals"><div class="goal"><b>环境与平衡</b><span>energy / surroundings / mechanism / counterbalance / protect</span></div>
+        <div class="goal"><b>保护与灾害</b><span>preserve / conservation / bush fire / extinguish</span></div>
+        <div class="goal"><b>破坏与消亡</b><span>destruct / ruin / perish / demolish / infringe</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="环境与破坏场景图，含14个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf3ea"/><stop offset="1" stop-color="#faf6ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="flame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4d7a8"/><stop offset="1" stop-color="#e07a3f"/></linearGradient><linearGradient id="ruinbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0eadb"/><stop offset="1" stop-color="#dbcaa8"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<text x="40" y="42" font-size="13" fill="#6f8f78" font-weight="600">环境与破坏</text>
+<path d="M138 37H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="96" font-size="13" fill="#6f8f78" font-weight="600">环境与平衡</text>
+<path d="M138 91H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(110,210)"><rect x="-30" y="-6" width="52" height="36" rx="4" fill="#e8d7a8" stroke="#b09a5f" stroke-width="2"/><rect x="22" y="4" width="7" height="16" rx="2" fill="#b09a5f"/><path d="M-2 -2l-16 20h12l-6 18l20 -24H-4z" fill="#f2c45c" stroke="#d9a53f" stroke-width="1.5"/><g fill="none" stroke="#d9a53f" stroke-width="1.2"><path d="M-24 2v20"/></g></g>
+<g transform="translate(350,210)"><circle cx="0" cy="0" r="34" fill="#eaf3ea" stroke="#8fbf84" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="0" cy="0" r="5" fill="#6a5a9c"/><path d="M-30 12l10 -14l8 10l8 -16l12 20z" fill="#a7c297" stroke="#6f9a6d" stroke-width="1"/><path d="M2 -22q4 -8 10 0q6 -6 12 2" fill="none" stroke="#8fb9cf" stroke-width="2"/><path d="M-14 -18V4" stroke="#8a7355" stroke-width="2.5"/><circle cx="-14" cy="-24" r="8" fill="#7fae70" stroke="#6f9a6d" stroke-width="1"/></g>
+<g transform="translate(590,210)"><g transform="translate(-16,2)"><polygon points="21,0 14,6 14,14 6,14 0,21 -6,14 -14,14 -14,6 -21,0 -14,-6 -14,-14 -6,-14 0,-21 6,-14 14,-14 14,-6" fill="#a7c297" stroke="#6f9a6d" stroke-width="1.5"/><circle cx="0" cy="0" r="8" fill="#fff" stroke="#6f9a6d" stroke-width="1.5"/></g><g transform="translate(16,-2)"><polygon points="19,0 12,6 11,14 3,13 -4,18 -8,10 -17,8 -14,0 -17,-8 -8,-10 -4,-18 3,-13 11,-14 12,-6" fill="#c9b4d9" stroke="#8f6fae" stroke-width="1.5"/><circle cx="0" cy="0" r="7" fill="#fff" stroke="#8f6fae" stroke-width="1.5"/></g></g>
+<g transform="translate(830,210)"><path d="M0 -28V26M-24 30H24" stroke="#7f8a94" stroke-width="3" stroke-linecap="round"/><path d="M-34 -20H34" stroke="#7f8a94" stroke-width="3" stroke-linecap="round"/><path d="M-34 -20v12M34 -20v12" stroke="#7f8a94" stroke-width="1.5"/><path d="M-44 -8l10 -6l10 6z" fill="#a7c297" stroke="#6f9a6d" stroke-width="1"/><path d="M24 -8l10 -6l10 6z" fill="#c9b4d9" stroke="#8f6fae" stroke-width="1"/><circle cx="0" cy="-28" r="4" fill="#6a5a9c"/></g>
+<g transform="translate(1070,210)"><path d="M0 -32l26 10v18q0 20 -26 32q-26 -12 -26 -32v-18z" fill="#a7c297" stroke="#6f9a6d" stroke-width="2"/><path d="M0 -24l18 7v13q0 14 -18 23q-18 -9 -18 -23v-13z" fill="#eaf3ea" stroke="#8fbf84" stroke-width="1"/><path d="M-9 4l6 7l13 -15" fill="none" stroke="#6f9a6d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="0" y="300" width="1200" height="2" fill="#e2e9dc"/>
+<text x="40" y="356" font-size="13" fill="#6f8f78" font-weight="600">保护与灾害</text>
+<path d="M138 351H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(170,452)"><rect x="-26" y="-28" width="52" height="60" rx="4" fill="#eef5f8" stroke="#8fb9cf" stroke-width="2"/><rect x="-30" y="30" width="60" height="8" rx="2" fill="#a9b0b7" stroke="#7f8a94" stroke-width="1.5"/><path d="M0 26V4" stroke="#6f9a6d" stroke-width="2.5"/><g fill="#7fae70" stroke="#6f9a6d" stroke-width="1"><ellipse cx="-8" cy="10" rx="9" ry="5" transform="rotate(-25 -8 10)"/><ellipse cx="8" cy="6" rx="9" ry="5" transform="rotate(25 8 6)"/></g><path d="M-22 -20l6 -6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(480,452)"><path d="M0 8V-16" stroke="#6f9a6d" stroke-width="3" stroke-linecap="round"/><path d="M0 -10q-22 -14 -26 -2q12 14 26 2z" fill="#7fae70" stroke="#6f9a6d" stroke-width="1"/><path d="M0 -16q22 -14 26 -2q-12 14 -26 2z" fill="#a7c297" stroke="#6f9a6d" stroke-width="1"/><g fill="none" stroke="#c49a6c" stroke-width="4" stroke-linecap="round"><path d="M-38 22q12 -12 26 -2M38 22q-12 -12 -26 -2"/></g><path d="M-12 20q12 8 24 0" fill="none" stroke="#c49a6c" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(790,452)"><path d="M-40 32q40 -8 80 0" fill="none" stroke="#8a7355" stroke-width="2"/><g stroke="#7a5f45" stroke-width="4" fill="none" stroke-linecap="round"><path d="M-22 30V6M0 30V0M22 30V8"/></g><g fill="#7fae70" stroke="#6f9a6d" stroke-width="1" opacity=".7"><circle cx="-22" cy="10" r="9"/><circle cx="0" cy="6" r="10"/><circle cx="22" cy="12" r="9"/></g><g fill="#e07a3f" stroke="#c45f2f" stroke-width="1"><path d="M-16 32q-6 -18 6 -30q-2 12 6 16q4 -8 2 -14q12 14 4 28z"/><path d="M8 32q-6 -14 4 -24q0 10 6 14q4 -6 2 -12q10 12 2 22z"/></g><path d="M-30 -30q8 -8 14 0q-8 -2 -14 0z" fill="#cfd6dc" opacity=".7"/></g>
+<g transform="translate(1080,452)"><rect x="-40" y="2" width="20" height="34" rx="5" fill="#d05a5a" stroke="#a84242" stroke-width="2"/><path d="M-34 2v-8h8v8" fill="none" stroke="#7f8a94" stroke-width="3"/><path d="M-26 -6l14 -6" stroke="#7f8a94" stroke-width="3" stroke-linecap="round"/><g fill="#8fb9cf" stroke="#5b94b8" stroke-width="1"><circle cx="0" cy="-14" r="3"/><circle cx="10" cy="-10" r="4"/><circle cx="20" cy="-4" r="5"/></g><path d="M26 32q-8 -18 2 -30q-2 12 6 16q4 -8 2 -12q12 14 4 26z" fill="#e07a3f" stroke="#c45f2f" stroke-width="1"/><path d="M30 32q-4 -10 2 -16q0 6 4 8q2 -4 1 -7q6 8 2 15z" fill="#f2c45c"/></g>
+<rect x="0" y="560" width="1200" height="200" fill="url(#ruinbg)" opacity=".5"/>
+<path d="M0 560H1200" stroke="#c9b48a" stroke-width="2"/>
+<text x="40" y="600" font-size="13" fill="#6f8f78" font-weight="600">破坏与消亡</text>
+<path d="M165 595H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(110,656)"><path d="M-26 -8l14 -14l14 8l14 -6l8 18l-10 14l-14 6l-18 -4l-12 -12z" fill="#cfd6dc" stroke="#7f8a94" stroke-width="1.5"/><path d="M-12 -22l4 14l-10 12M2 -14l-6 8l14 14M18 -20l-4 12l10 6" fill="none" stroke="#7f8a94" stroke-width="2"/><g fill="#a9b0b7"><path d="M-38 -24l6 -4l2 6zM34 -26l6 4l-6 4zM-34 26l6 2l-2 6zM40 18l6 2l-6 4z"/></g></g>
+<g transform="translate(350,656)"><path d="M-44 32q44 -8 88 0" fill="none" stroke="#b09a72" stroke-width="2"/><g fill="#cfd6dc" stroke="#7f8a94" stroke-width="1.5"><rect x="-34" y="8" width="16" height="24" rx="2"/><rect x="-10" y="-6" width="16" height="38" rx="2" transform="rotate(12 -2 13)"/><rect x="16" y="14" width="14" height="18" rx="2" transform="rotate(-18 23 23)"/></g><path d="M-36 6l20 -4M-12 -10l18 4M14 12l16 -4" stroke="#7f8a94" stroke-width="3"/><g fill="#a9b0b7"><path d="M-30 30l6 -6l4 6zM6 30l5 -8l5 8z"/></g></g>
+<g transform="translate(590,656)"><path d="M0 -24q4 20 -2 40q-4 16 2 22" fill="none" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><g fill="#b09a72" stroke="#8a7355" stroke-width="1"><path d="M-2 -10q-16 -2 -18 8q14 2 18 -8z"/><path d="M-2 4q16 -2 18 8q-14 2 -18 -8z"/></g><g fill="#b58f9b" stroke="#8f6f7a" stroke-width="1"><ellipse cx="-4" cy="-28" rx="6" ry="4" transform="rotate(35 -4 -28)"/><ellipse cx="4" cy="-32" rx="6" ry="4" transform="rotate(-30 4 -32)"/></g><path d="M18 -26l4 6l-7 2z" fill="#a9b0b7"/></g>
+<g transform="translate(830,656)"><rect x="-8" y="-8" width="52" height="42" fill="#e2e0d8" stroke="#a9b0b7" stroke-width="2"/><g stroke="#a9b0b7" stroke-width="1.2"><path d="M-8 6h52M9 -8v42M26 -8v42M43 -8v42"/></g><path d="M-8 12l-10 6M-8 20l-8 4" stroke="#a9b0b7" stroke-width="1.2"/><path d="M-40 -30l24 18" stroke="#8a7355" stroke-width="4" stroke-linecap="round"/><rect x="-16" y="-16" width="20" height="14" rx="2" fill="#7f8a94" stroke="#5b6873" stroke-width="1.5" transform="rotate(37 -6 -9)"/><g fill="none" stroke="#d05a5a" stroke-width="2" stroke-linecap="round"><path d="M-4 -34l6 -6M-14 -38l2 -8"/></g></g>
+<g transform="translate(1070,656)"><path d="M0 -34V34" stroke="#d05a5a" stroke-width="2" stroke-dasharray="5 4"/><rect x="-42" y="-32" width="42" height="64" fill="#eaf3ea" opacity=".6"/><rect x="0" y="-32" width="42" height="64" fill="#f7ecea" opacity=".6"/><path d="M-30 12q8 -10 16 -4l12 6l4 -8" fill="none" stroke="#c49a6c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#c49a6c"><circle cx="-30" cy="12" r="5"/><path d="M2 6l8 4l-6 5z"/></g><path d="M4 -24l8 -8m-8 0l8 8" stroke="#d05a5a" stroke-width="2" stroke-linecap="round"/></g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M88 156L110 190"/><path class="leader" d="M329 156L350 190"/><path class="leader" d="M526 156L590 190"/><path class="leader" d="M755 156L830 190"/><path class="leader" d="M1000 156L1070 190"/><path class="leader" d="M144 406L170 426"/><path class="leader" d="M461 406L480 426"/><path class="leader" d="M748 406L790 426"/><path class="leader" d="M1053 406L1080 426"/><path class="leader" d="M96 652L110 632"/><path class="leader" d="M297 652L350 632"/><path class="leader" d="M514 652L590 632"/><path class="leader" d="M730 652L830 632"/><path class="leader" d="M1004 652L1070 632"/></g><g fill="#8e9aa4"><circle cx="110" cy="190" r="2.5"/><circle cx="350" cy="190" r="2.5"/><circle cx="590" cy="190" r="2.5"/><circle cx="830" cy="190" r="2.5"/><circle cx="1070" cy="190" r="2.5"/><circle cx="170" cy="426" r="2.5"/><circle cx="480" cy="426" r="2.5"/><circle cx="790" cy="426" r="2.5"/><circle cx="1080" cy="426" r="2.5"/><circle cx="110" cy="632" r="2.5"/><circle cx="350" cy="632" r="2.5"/><circle cx="590" cy="632" r="2.5"/><circle cx="830" cy="632" r="2.5"/><circle cx="1070" cy="632" r="2.5"/></g>
+<g class="tag" data-word="energy" transform="translate(52,122)"><rect width="72" height="34" rx="5"/><text x="11" y="22">energy</text></g><g class="tag" data-word="surroundings" transform="translate(268,122)"><rect width="122" height="34" rx="5"/><text x="11" y="22">surroundings</text></g><g class="tag" data-word="mechanism" transform="translate(478,122)"><rect width="97" height="34" rx="5"/><text x="11" y="22">mechanism</text></g><g class="tag" data-word="counterbalance" transform="translate(686,122)"><rect width="139" height="34" rx="5"/><text x="11" y="22">counterbalance</text></g><g class="tag" data-word="protect" transform="translate(960,122)"><rect width="80" height="34" rx="5"/><text x="11" y="22">protect</text></g><g class="tag" data-word="preserve" transform="translate(100,372)"><rect width="89" height="34" rx="5"/><text x="11" y="22">preserve</text></g><g class="tag" data-word="conservation" transform="translate(400,372)"><rect width="122" height="34" rx="5"/><text x="11" y="22">conservation</text></g><g class="tag" data-word="bush fire" transform="translate(700,372)"><rect width="97" height="34" rx="5"/><text x="11" y="22">bush fire</text></g><g class="tag" data-word="extinguish" transform="translate(1000,372)"><rect width="106" height="34" rx="5"/><text x="11" y="22">extinguish</text></g><g class="tag" data-word="destruct" transform="translate(52,618)"><rect width="89" height="34" rx="5"/><text x="11" y="22">destruct</text></g><g class="tag" data-word="ruin" transform="translate(268,618)"><rect width="58" height="34" rx="5"/><text x="11" y="22">ruin</text></g><g class="tag" data-word="perish" transform="translate(478,618)"><rect width="72" height="34" rx="5"/><text x="11" y="22">perish</text></g><g class="tag" data-word="demolish" transform="translate(686,618)"><rect width="89" height="34" rx="5"/><text x="11" y="22">demolish</text></g><g class="tag" data-word="infringe" transform="translate(960,618)"><rect width="89" height="34" rx="5"/><text x="11" y="22">infringe</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">环境与破坏 · 环境与平衡 / 保护与灾害 / 破坏与消亡</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.28</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。上排依次对应 energy、surroundings、mechanism、counterbalance、protect；中排依次对应 preserve、conservation、bush fire、extinguish；下排依次对应 destruct、ruin、perish、demolish、infringe。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">框内是中文提示，图中不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"energy",ipa:"/ˈenədʒi/",pos:"n.",cn:"能源；精力",scene:"上排左端闪电与电池组成的能源符号",
+ rel:{s:["power 电力"],a:[],d:["energetic adj. 精力充沛的"],r:["source 来源","renewable 可再生的","fuel 燃料","efficiency 效率"],c:["energy 指能源或人的精力；power 多指电力或力量"]},
+ co:[["solar energy","太阳能","Solar energy is clean."],["energy source","能源来源","Coal is a traditional energy source."],["save energy","节约能源","We should save energy."]],
+ ie:{r:[["Solar energy is renewable.","太阳能是可再生能源。"],["He has a lot of energy.","他精力充沛。"]],w:[["The country invests in clean energy.","该国投资清洁能源。"],["Energy use fell last year.","去年能源使用量下降。"]],s:[["We need clean energy.","我们需要清洁能源。"],["I have no energy today.","我今天没精力。"]]}},
+{w:"surroundings",ipa:"/səˈraʊndɪŋz/",pos:"n.",cn:"环境；周围的事物",scene:"上排被山、树、云环绕的中心点",
+ rel:{s:["environment 环境"],a:[],d:["surround v. 包围","surrounding adj. 周围的"],r:["area 地区","nature 自然","place 地方","habitat 栖息地"],c:["surroundings 指周围具体的事物与环境；environment 含义更广，含自然与社会条件"]},
+ co:[["natural surroundings","自然环境","The house is in natural surroundings."],["pleasant surroundings","宜人的环境","The café has pleasant surroundings."],["adapt to surroundings","适应环境","Animals adapt to their surroundings."]],
+ ie:{r:[["The surroundings are very quiet.","周围环境很安静。"],["Trees surround the house.","房子周围都是树。"]],w:[["The hotel is set in beautiful surroundings.","酒店坐落在优美的环境中。"],["Animals adapt to changing surroundings.","动物适应变化的环境。"]],s:[["I like the surroundings here.","我喜欢这里的环境。"],["It's in natural surroundings.","它在自然环境中。"]]}},
+{w:"mechanism",ipa:"/ˈmekənɪzəm/",pos:"n.",cn:"机制；构造；机械装置",scene:"上排两个啮合的齿轮",
+ rel:{s:["system 系统","device 装置"],a:[],d:["mechanical adj. 机械的"],r:["process 过程","gear 齿轮","function 功能","operation 运作"],c:["mechanism 指使某事运作的机制或机械构造"]},
+ co:[["defence mechanism","防御机制","The body has defence mechanisms."],["mechanism of action","作用机制","The drug's mechanism of action is clear."],["control mechanism","控制机制","The system has a control mechanism."]],
+ ie:{r:[["The mechanism is simple.","这个机制很简单。"],["Gears are part of the mechanism.","齿轮是装置的一部分。"]],w:[["The study explains the mechanism.","研究解释了该机制。"],["The body has natural defence mechanisms.","人体有天然的防御机制。"]],s:[["It's a simple mechanism.","这是个简单机制。"],["The mechanism works well.","机制运作良好。"]]}},
+{w:"counterbalance",ipa:"/ˈkaʊntəbæləns/",pos:"n. v.",cn:"平衡力；抵消；使平衡",scene:"上排两端平衡的天平",
+ rel:{s:["balance 平衡","offset 抵消"],a:[],d:[],r:["equilibrium 均衡","weight 重量","effect 影响","oppose 对抗"],c:["counterbalance 指抵消某种影响，使系统保持平衡"]},
+ co:[["counterbalance the effect","抵消影响","The policy counterbalances the effect."],["act as a counterbalance","起平衡作用","The rain acts as a counterbalance to heat."],["counterbalance each other","相互制衡","The two forces counterbalance each other."]],
+ ie:{r:[["The two weights counterbalance.","两个重量相互平衡。"],["The tree counterbalances the wind.","树抵消了风的影响。"]],w:[["The scheme counterbalances rising costs.","该方案抵消了成本上升。"],["These factors counterbalance each other.","这些因素相互抵消。"]],s:[["They counterbalance each other.","它们相互平衡。"],["It acts as a counterbalance.","它起平衡作用。"]]}},
+{w:"protect",ipa:"/prəˈtekt/",pos:"v.",cn:"保护；防护",scene:"上排带对勾的盾牌",
+ rel:{s:["defend 保卫","shield 遮挡"],a:["harm 伤害","damage 损害"],d:["protection n. 保护","protective adj. 保护的"],r:["safety 安全","wildlife 野生动物","environment 环境","risk 风险"],c:["protect 指采取措施使免受伤害；preserve 强调维持原状"]},
+ co:[["protect wildlife","保护野生动物","The park protects wildlife."],["protect from","保护免受","Sunscreen protects skin from the sun."],["protect the environment","保护环境","Laws protect the environment."]],
+ ie:{r:[["The shield protects the body.","盾牌保护身体。"],["We must protect wildlife.","我们必须保护野生动物。"]],w:[["The law protects the forest.","法律保护森林。"],["Insurance protects against loss.","保险防范损失。"]],s:[["It protects the skin.","它保护皮肤。"],["We should protect nature.","我们应保护自然。"]]}},
+{w:"preserve",ipa:"/prɪˈzɜːv/",pos:"v.",cn:"保护；维持原状；保存",scene:"中排左端玻璃罩下保存的植物标本",
+ rel:{s:["conserve 保存","keep 保持"],a:["destroy 破坏"],d:["preservation n. 保存"],r:["tradition 传统","food 食物","heritage 遗产","condition 状态"],c:["preserve 强调使物体保持原有状态；conserve 强调节约使用资源"]},
+ co:[["preserve food","保存食物","People preserve food by drying."],["preserve tradition","保护传统","The village preserves its traditions."],["preserve in","保存在","The specimen is preserved in glass."]],
+ ie:{r:[["The museum preserves old objects.","博物馆保存旧物。"],["They preserve fruit in jars.","他们把水果存进罐子。"]],w:[["The park preserves rare plants.","公园保护稀有植物。"],["The town preserves its old buildings.","小镇保护老建筑。"]],s:[["They preserve food.","他们保存食物。"],["It's preserved in glass.","它被保存在玻璃罩里。"]]}},
+{w:"conservation",ipa:"/ˌkɒnsəˈveɪʃn/",pos:"n.",cn:"保护；保存；节约",scene:"中排双手托举绿叶",
+ rel:{s:["preservation 保存"],a:["destruction 破坏"],d:["conserve v. 节约","conservative adj. 保守的"],r:["energy 能源","wildlife 野生动物","water 水","environment 环境"],c:["conservation 指对自然资源或环境的保护与节约使用"]},
+ co:[["wildlife conservation","野生动物保护","Wildlife conservation is important."],["energy conservation","能源节约","Energy conservation reduces costs."],["conservation area","保护区","The area is a conservation zone."]],
+ ie:{r:[["Conservation protects nature.","保护自然很重要。"],["Water conservation saves resources.","节约用水节省资源。"]],w:[["The group focuses on wildlife conservation.","该组织专注于野生动物保护。"],["Conservation of energy is essential.","节约能源十分必要。"]],s:[["Conservation is important.","保护很重要。"],["We support conservation.","我们支持环保。"]]}},
+{w:"bush fire",ipa:"/ˈbʊʃ faɪə/",pos:"n.",cn:"林区大火；灌木火灾",scene:"中排燃烧的灌木与浓烟",
+ rel:{s:["wildfire 野火"],a:[],d:[],r:["drought 干旱","forest 森林","heat 高温","damage 破坏"],c:["bush fire 指灌木或林区大火，常见于干燥地区"]},
+ co:[["bush fire season","林区火灾季","Bush fire season starts in summer."],["fight a bush fire","扑救林区火灾","Firefighters fight the bush fire."],["bush fire risk","火灾风险","The bush fire risk is high."]],
+ ie:{r:[["The bush fire spread quickly.","林区大火迅速蔓延。"],["Smoke rose from the bush fire.","浓烟从林区大火升起。"]],w:[["The region faces bush fire risk.","该地区面临林区火灾风险。"],["Bush fires destroyed the habitat.","林区大火破坏了栖息地。"]],s:[["There's a bush fire.","发生了林区火灾。"],["The bush fire is huge.","火势很大。"]]}},
+{w:"extinguish",ipa:"/ɪkˈstɪŋɡwɪʃ/",pos:"v.",cn:"扑灭；使破灭",scene:"中排右端灭火器喷向火焰",
+ rel:{s:["put out 扑灭"],a:["ignite 点燃"],d:["extinguisher n. 灭火器"],r:["fire 火","flame 火焰","hope 希望","smoke 烟"],c:["extinguish 指扑灭火，也可指使想法或感情破灭"]},
+ co:[["extinguish a fire","灭火","They extinguished the fire."],["extinguish hope","使希望破灭","The news extinguished all hope."],["fire extinguisher","灭火器","A fire extinguisher is on the wall."]],
+ ie:{r:[["Firefighters extinguished the blaze.","消防员扑灭了大火。"],["The wind extinguished the candle.","风吹灭了蜡烛。"]],w:[["The team extinguished the fire quickly.","团队迅速扑灭了火。"],["The plan extinguished their hopes.","该计划使他们的希望破灭。"]],s:[["They extinguished it.","他们把它扑灭了。"],["Use the extinguisher.","用灭火器。"]]}},
+{w:"destruct",ipa:"/dɪˈstrʌkt/",pos:"v.",cn:"（使）自毁；破坏",scene:"下排左端碎裂的球",
+ rel:{s:["destroy 摧毁"],a:["construct 建造"],d:["destruction n. 破坏","destructive adj. 破坏性的"],r:["ruin 废墟","damage 损害","collapse 倒塌","remove 移除"],c:["destruct 强调毁灭或自毁的过程，destroy 为更常用的及物动词"]},
+ co:[["self-destruct","自毁","The device will self-destruct."],["destruct mechanism","自毁装置","The missile has a destruct mechanism."],["destruct the data","销毁数据","The system can destruct the data."]],
+ ie:{r:[["The building began to destruct.","建筑开始坍塌。"],["The device will self-destruct.","装置会自毁。"]],w:[["The data was destroyed by the system.","数据被系统销毁。"],["The report warns of destructive forces.","报告警告破坏性力量。"]],s:[["It will self-destruct.","它会自毁。"],["That's destructive.","那具有破坏性。"]]}},
+{w:"ruin",ipa:"/ˈruːɪn/",pos:"v. n.",cn:"毁坏；毁灭；废墟",scene:"下排倒塌的柱子与废墟",
+ rel:{s:["destroy 摧毁","wreck 毁坏"],a:["preserve 保护"],d:["ruinous adj. 毁灭性的"],r:["damage 损害","collapse 倒塌","ancient 古代的","site 遗址"],c:["ruin 作名词指废墟，作动词指彻底毁坏"]},
+ co:[["ancient ruins","古代遗迹","The ancient ruins attract visitors."],["ruin a plan","毁掉计划","The rain ruined the plan."],["in ruins","成为废墟","The town lay in ruins."]],
+ ie:{r:[["The old castle is in ruins.","古堡已成废墟。"],["The storm ruined the crops.","暴风雨毁了庄稼。"]],w:[["The site has ancient ruins.","该地有古代遗迹。"],["The fire ruined the building.","大火毁坏了建筑。"]],s:[["It's in ruins.","它成了废墟。"],["That ruined my day.","那毁了我的一天。"]]}},
+{w:"perish",ipa:"/ˈperɪʃ/",pos:"v.",cn:"毁灭；消亡；腐烂",scene:"下排枯萎下垂的花",
+ rel:{s:["die 死亡","decay 腐烂"],a:["survive 存活"],d:["perishable adj. 易腐烂的"],r:["death 死亡","drought 干旱","food 食物","species 物种"],c:["perish 指死亡、消亡或腐烂，正式用语"]},
+ co:[["perish in","死于","Many crops perished in the drought."],["perishable goods","易腐品","Perishable goods need cold storage."],["perish from","因……而死","The plants perished from cold."]],
+ ie:{r:[["The flowers perished in the heat.","花在酷热中枯萎。"],["Many animals perished in the drought.","许多动物在干旱中死亡。"]],w:[["The species may perish without protection.","该物种若不受保护可能消亡。"],["Perishable food needs refrigeration.","易腐食品需要冷藏。"]],s:[["The plants perished.","植物死了。"],["They perished in the cold.","他们冻死了。"]]}},
+{w:"demolish",ipa:"/dɪˈmɒlɪʃ/",pos:"v.",cn:"拆除；毁坏；推翻",scene:"下排大锤砸向砖墙",
+ rel:{s:["tear down 拆除","destroy 摧毁"],a:["build 建造","construct 建设"],d:["demolition n. 拆除"],r:["building 建筑","wall 墙","destroy 毁坏","argument 论点"],c:["demolish 指拆除建筑物，也可指彻底推翻观点"]},
+ co:[["demolish a building","拆除建筑","They demolished the old building."],["demolish a wall","拆墙","The wall was demolished."],["demolish an argument","推翻论点","The data demolished his argument."]],
+ ie:{r:[["The old wall was demolished.","旧墙被拆除了。"],["They demolished the factory.","他们拆除了工厂。"]],w:[["The city demolished the unsafe blocks.","城市拆除了危楼。"],["The evidence demolished the theory.","证据推翻了该理论。"]],s:[["They demolished it.","他们把它拆了。"],["It was demolished.","它被拆除了。"]]}},
+{w:"infringe",ipa:"/ɪnˈfrɪndʒ/",pos:"v.",cn:"侵犯；违反",scene:"下排手越过红线边界",
+ rel:{s:["violate 违反","breach 违背"],a:["respect 尊重","obey 遵守"],d:["infringement n. 侵犯"],r:["law 法律","right 权利","rule 规则","copyright 版权"],c:["infringe 指侵犯权利或违反法律，常与 on/upon 连用"]},
+ co:[["infringe on rights","侵犯权利","The rule infringes on our rights."],["infringe the law","违法","The company infringed the law."],["infringe copyright","侵犯版权","Copying the film infringes copyright."]],
+ ie:{r:[["The policy infringes on rights.","该政策侵犯权利。"],["He infringed the rules.","他违反了规定。"]],w:[["The act infringes copyright law.","该行为侵犯版权法。"],["The change infringes on local rights.","该变更侵犯地方权利。"]],s:[["It infringes on our rights.","这侵犯我们的权利。"],["That's an infringement.","那是侵权行为。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+</script>
+</body>
+</html>
