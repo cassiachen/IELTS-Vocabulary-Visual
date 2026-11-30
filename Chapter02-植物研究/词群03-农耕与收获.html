@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 3</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 2 植物研究 · 词群 3 · 农耕与收获（原书 p.023）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Farming and Harvest</div>
+      <h1>农耕与收获</h1>
+      <p>画面是一张农耕与收获的剖面图。上排是耕地与农具：田垄与禾苗表示可耕之地，依次画出犁、铲、耙，右侧围栏里养着小鸡。中排是生长、产量与收获：上升的柱状图表示产量，一丛麦穗经镰刀收割，果树上摘下红果，地上捡拾落果。下排是堆放与收纳：整齐的麦垛、杂乱的大堆、扎紧的麦束、一束小花和插花的花瓶。</p>
+      <div class="goals"><div class="goal"><b>耕地与农具</b><span>arable / plough / spade / rake</span></div>
+        <div class="goal"><b>生长与收获</b><span>yield / rear / harvest / pluck / pick</span></div>
+        <div class="goal"><b>堆放与收纳</b><span>stack / heap / bundle / bunch / vase</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="农耕与收获场景图，含14个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf3ea"/><stop offset="1" stop-color="#faf6ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b09a72"/><stop offset="1" stop-color="#7d6849"/></linearGradient><linearGradient id="field" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9c9a0"/><stop offset="1" stop-color="#b9a274"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<text x="40" y="42" font-size="13" fill="#6f8f78" font-weight="600">农耕与收获</text>
+<path d="M138 37H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="96" font-size="13" fill="#6f8f78" font-weight="600">耕地与农具</text>
+<path d="M165 91H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<rect x="40" y="112" width="250" height="150" rx="8" fill="url(#field)" stroke="#c9b48a" stroke-width="1.5"/>
+<g transform="translate(165,190)"><path d="M-70 34Q0 22 70 34" fill="none" stroke="#b09a72" stroke-width="3"/><g fill="none" stroke="#b09a72" stroke-width="2" opacity=".85"><path d="M-70 8Q0 0 70 8"/><path d="M-70 17Q0 9 70 17"/><path d="M-70 26Q0 18 70 26"/></g><g stroke="#7f9a5c" stroke-width="2" fill="none" stroke-linecap="round"><path d="M-48 8V-8M-48 0l-6 -6M-48 0l6 -6"/><path d="M-24 8V-8M-24 0l-6 -6M-24 0l6 -6"/><path d="M0 8V-8M0 0l-6 -6M0 0l6 -6"/><path d="M24 8V-8M24 0l-6 -6M24 0l6 -6"/><path d="M48 8V-8M48 0l-6 -6M48 0l6 -6"/></g></g>
+<g transform="translate(420,200)"><path d="M-26 -34L6 -8" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/><path d="M-26 -34h-10" stroke="#7a5f45" stroke-width="5" stroke-linecap="round"/><path d="M6 -8l26 20-30 6-12-12z" fill="#b9c6d0" stroke="#8b9aa6" stroke-width="1.5"/><path d="M2 18l-4 18h36" fill="none" stroke="#8b9aa6" stroke-width="2"/></g>
+<g transform="translate(580,200)"><path d="M-11 -46h22" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/><path d="M0 -44V16" stroke="#9c7a52" stroke-width="6" stroke-linecap="round"/><path d="M-13 16Q0 48 13 16z" fill="#c3ced7" stroke="#8b9aa6" stroke-width="1.5"/><path d="M-13 16h26" stroke="#8b9aa6" stroke-width="2"/></g>
+<g transform="translate(740,200)"><path d="M0 -46V16" stroke="#9c7a52" stroke-width="6" stroke-linecap="round"/><path d="M-22 16H22" stroke="#aebac4" stroke-width="5" stroke-linecap="round"/><g stroke="#aebac4" stroke-width="3" stroke-linecap="round"><path d="M-22 16v13"/><path d="M-11 16v13"/><path d="M0 16v13"/><path d="M11 16v13"/><path d="M22 16v13"/></g></g>
+<g transform="translate(1020,200)"><rect x="-56" y="-6" width="112" height="46" fill="#f0e3c8" stroke="#c9b28a" stroke-width="1.5"/><g stroke="#b39a70" stroke-width="3"><path d="M-40 -6v46"/><path d="M-14 -6v46"/><path d="M12 -6v46"/><path d="M38 -6v46"/><path d="M-56 12h112"/></g><path d="M-56 -6l56 -26 56 26z" fill="#c98a6a" stroke="#a86f55" stroke-width="1.5"/><g transform="translate(-24,14)"><circle cy="-4" r="11" fill="#f6f1e6" stroke="#d8cdb8" stroke-width="1"/><circle cx="-7" cy="-8" r="5" fill="#f6f1e6"/><circle cx="-10" cy="-8" r="1.6" fill="#4a4236"/><path d="M-13 -8l-6 2 6 2z" fill="#e8a94f"/><circle cx="2" cy="-5" r="2" fill="#d76a5c"/></g><g transform="translate(22,16)"><circle cy="-4" r="10" fill="#efe6d6" stroke="#d8cdb8" stroke-width="1"/><circle cx="7" cy="-8" r="5" fill="#efe6d6"/><circle cx="10" cy="-8" r="1.6" fill="#4a4236"/><path d="M13 -8l6 2-6 2z" fill="#e8a94f"/></g></g>
+<rect x="0" y="300" width="1200" height="2" fill="#e2e9dc"/>
+<text x="40" y="356" font-size="13" fill="#6f8f78" font-weight="600">生长、产量与收获</text>
+<path d="M195 351H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(170,452)"><g fill="#c9d9b6" stroke="#9dbb8c" stroke-width="1"><rect x="-30" y="14" width="14" height="20" rx="2"/><rect x="-10" y="4" width="14" height="30" rx="2"/><rect x="10" y="-8" width="14" height="42" rx="2"/><rect x="30" y="-20" width="14" height="54" rx="2"/></g><path d="M-36 34H44" stroke="#8a9a7a" stroke-width="2"/><path d="M-30 26L-8 16L12 4L34 -18" fill="none" stroke="#7f9a5c" stroke-width="2.5"/><path d="M34 -18l-10 2 6 -8z" fill="#7f9a5c"/><g transform="translate(52,20) scale(0.6)"><path d="M0 34V-24" stroke="#7f9a5c" stroke-width="3"/><g fill="#d9b65c" stroke="#b9953f" stroke-width=".8"><ellipse cx="-6" cy="-20" rx="4" ry="6" transform="rotate(-30 -6 -20)"/><ellipse cx="6" cy="-20" rx="4" ry="6" transform="rotate(30 6 -20)"/><ellipse cx="-6" cy="-13" rx="4" ry="6" transform="rotate(-30 -6 -13)"/><ellipse cx="6" cy="-13" rx="4" ry="6" transform="rotate(30 6 -13)"/><ellipse cx="-6" cy="-6" rx="4" ry="6" transform="rotate(-30 -6 -6)"/><ellipse cx="6" cy="-6" rx="4" ry="6" transform="rotate(30 6 -6)"/><ellipse cx="-6" cy="1" rx="4" ry="6" transform="rotate(-30 -6 1)"/><ellipse cx="6" cy="1" rx="4" ry="6" transform="rotate(30 6 1)"/><ellipse cx="-6" cy="8" rx="4" ry="6" transform="rotate(-30 -6 8)"/><ellipse cx="6" cy="8" rx="4" ry="6" transform="rotate(30 6 8)"/></g><path d="M0 -30l-6 -8M0 -30l6 -8" stroke="#d9b65c" stroke-width="2" stroke-linecap="round"/></g></g>
+<g transform="translate(430,452)"><g transform="translate(0,0) scale(1.0)"><path d="M0 34V-24" stroke="#7f9a5c" stroke-width="3"/><g fill="#d9b65c" stroke="#b9953f" stroke-width=".8"><ellipse cx="-6" cy="-20" rx="4" ry="6" transform="rotate(-30 -6 -20)"/><ellipse cx="6" cy="-20" rx="4" ry="6" transform="rotate(30 6 -20)"/><ellipse cx="-6" cy="-13" rx="4" ry="6" transform="rotate(-30 -6 -13)"/><ellipse cx="6" cy="-13" rx="4" ry="6" transform="rotate(30 6 -13)"/><ellipse cx="-6" cy="-6" rx="4" ry="6" transform="rotate(-30 -6 -6)"/><ellipse cx="6" cy="-6" rx="4" ry="6" transform="rotate(30 6 -6)"/><ellipse cx="-6" cy="1" rx="4" ry="6" transform="rotate(-30 -6 1)"/><ellipse cx="6" cy="1" rx="4" ry="6" transform="rotate(30 6 1)"/><ellipse cx="-6" cy="8" rx="4" ry="6" transform="rotate(-30 -6 8)"/><ellipse cx="6" cy="8" rx="4" ry="6" transform="rotate(30 6 8)"/></g><path d="M0 -30l-6 -8M0 -30l6 -8" stroke="#d9b65c" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(34,6) scale(0.9)"><path d="M0 34V-24" stroke="#7f9a5c" stroke-width="3"/><g fill="#d9b65c" stroke="#b9953f" stroke-width=".8"><ellipse cx="-6" cy="-20" rx="4" ry="6" transform="rotate(-30 -6 -20)"/><ellipse cx="6" cy="-20" rx="4" ry="6" transform="rotate(30 6 -20)"/><ellipse cx="-6" cy="-13" rx="4" ry="6" transform="rotate(-30 -6 -13)"/><ellipse cx="6" cy="-13" rx="4" ry="6" transform="rotate(30 6 -13)"/><ellipse cx="-6" cy="-6" rx="4" ry="6" transform="rotate(-30 -6 -6)"/><ellipse cx="6" cy="-6" rx="4" ry="6" transform="rotate(30 6 -6)"/><ellipse cx="-6" cy="1" rx="4" ry="6" transform="rotate(-30 -6 1)"/><ellipse cx="6" cy="1" rx="4" ry="6" transform="rotate(30 6 1)"/><ellipse cx="-6" cy="8" rx="4" ry="6" transform="rotate(-30 -6 8)"/><ellipse cx="6" cy="8" rx="4" ry="6" transform="rotate(30 6 8)"/></g><path d="M0 -30l-6 -8M0 -30l6 -8" stroke="#d9b65c" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(-30,8) scale(0.85)"><path d="M0 34V-24" stroke="#7f9a5c" stroke-width="3"/><g fill="#d9b65c" stroke="#b9953f" stroke-width=".8"><ellipse cx="-6" cy="-20" rx="4" ry="6" transform="rotate(-30 -6 -20)"/><ellipse cx="6" cy="-20" rx="4" ry="6" transform="rotate(30 6 -20)"/><ellipse cx="-6" cy="-13" rx="4" ry="6" transform="rotate(-30 -6 -13)"/><ellipse cx="6" cy="-13" rx="4" ry="6" transform="rotate(30 6 -13)"/><ellipse cx="-6" cy="-6" rx="4" ry="6" transform="rotate(-30 -6 -6)"/><ellipse cx="6" cy="-6" rx="4" ry="6" transform="rotate(30 6 -6)"/><ellipse cx="-6" cy="1" rx="4" ry="6" transform="rotate(-30 -6 1)"/><ellipse cx="6" cy="1" rx="4" ry="6" transform="rotate(30 6 1)"/><ellipse cx="-6" cy="8" rx="4" ry="6" transform="rotate(-30 -6 8)"/><ellipse cx="6" cy="8" rx="4" ry="6" transform="rotate(30 6 8)"/></g><path d="M0 -30l-6 -8M0 -30l6 -8" stroke="#d9b65c" stroke-width="2" stroke-linecap="round"/></g></g>
+<g transform="translate(430,462)"><path d="M-30 8L-12 2" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/><path d="M-12 2Q14 -22 34 6Q10 -10 -12 2z" fill="#c3ced7" stroke="#8b9aa6" stroke-width="1.5"/></g>
+<g transform="translate(760,452)"><path d="M0 40V4" stroke="#7a5f45" stroke-width="8" stroke-linecap="round"/><circle cy="-16" r="36" fill="#8fbf84" stroke="#6f9a6d" stroke-width="1.5"/><circle cx="-22" cy="-4" r="20" fill="#9ccc8f" opacity=".9"/><circle cx="22" cy="-4" r="20" fill="#9ccc8f" opacity=".9"/><g fill="#d76a5c" stroke="#b8534a" stroke-width="1"><circle cx="-18" cy="-22" r="5"/><circle cx="12" cy="-28" r="5"/><circle cx="26" cy="-8" r="5"/><circle cx="-28" cy="-6" r="5"/><circle cx="2" cy="-6" r="5"/><circle cx="-6" cy="-34" r="5"/></g></g>
+<g transform="translate(1030,448)"><g fill="#d97b6c" stroke="#b85f52" stroke-width="1"><circle cx="-26" cy="22" r="9"/><circle cx="0" cy="30" r="9"/><circle cx="26" cy="20" r="9"/><circle cx="48" cy="32" r="9"/></g><path d="M-34 -34q26 4 40 30" fill="none" stroke="#b98a63" stroke-width="9" stroke-linecap="round"/><path d="M6 -4q8 -6 12 2" fill="none" stroke="#b98a63" stroke-width="5" stroke-linecap="round"/></g>
+<rect x="0" y="560" width="1200" height="200" fill="url(#soil2)" opacity=".35"/>
+<path d="M0 560H1200" stroke="#c9b48a" stroke-width="2"/>
+<text x="40" y="600" font-size="13" fill="#6f8f78" font-weight="600">堆放与收纳</text>
+<path d="M165 595H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(170,658)"><g fill="#d9c27a" stroke="#b09a5f" stroke-width="1.5"><rect x="-66" y="26" width="42" height="21" rx="2"/><rect x="-22" y="26" width="42" height="21" rx="2"/><rect x="22" y="26" width="42" height="21" rx="2"/><rect x="-44" y="4" width="42" height="21" rx="2"/><rect x="0" y="4" width="42" height="21" rx="2"/><rect x="-22" y="-18" width="42" height="21" rx="2"/></g><g stroke="#b09a5f" stroke-width="1"><path d="M-20 36h8M22 36h8" /><path d="M-20 14h8M22 14h8" /><path d="M-20 -8h8M22 -8h8" /></g></g>
+<g transform="translate(420,662)"><path d="M-56 34Q-44 -6 -18 -12Q0 -34 20 -10Q46 -8 54 34z" fill="#c9b089" stroke="#a58c68" stroke-width="1.5"/><g fill="#b89c74"><circle cx="-34" cy="14" r="4"/><circle cx="-12" cy="4" r="4"/><circle cx="8" cy="-12" r="4"/><circle cx="26" cy="10" r="4"/><circle cx="40" cy="24" r="4"/><circle cx="-24" cy="26" r="4"/><circle cx="14" cy="20" r="4"/></g><g fill="#a98d66"><circle cx="-62" cy="30" r="4"/><circle cx="60" cy="30" r="4"/><circle cx="48" cy="-20" r="3"/></g></g>
+<g transform="translate(660,660)"><g stroke="#c9a95c" stroke-width="3" stroke-linecap="round"><path d="M-16 32L-8 -34"/><path d="M-8 32L-4 -34"/><path d="M0 32L0 -34"/><path d="M8 32L4 -34"/><path d="M16 32L8 -34"/></g><g fill="#d9b65c"><ellipse cx="-8" cy="-30" rx="4" ry="6"/><ellipse cx="0" cy="-30" rx="4" ry="6"/><ellipse cx="8" cy="-30" rx="4" ry="6"/></g><path d="M-20 4Q0 12 20 4" fill="none" stroke="#8a6f4a" stroke-width="4"/><path d="M-4 6l8 6" stroke="#8a6f4a" stroke-width="3"/></g>
+<g transform="translate(880,660)"><g stroke="#7f9a5c" stroke-width="2.5" fill="none"><path d="M0 26Q-8 0 -16 -30"/><path d="M0 26Q-3 0 -6 -42"/><path d="M0 26Q3 0 6 -38"/><path d="M0 26Q8 0 16 -28"/></g><g transform="translate(-16,-30)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d97b7b" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d97b7b" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d97b7b" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d97b7b" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d97b7b" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><g transform="translate(-6,-42)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><g transform="translate(6,-38)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><g transform="translate(16,-28)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><path d="M-8 18Q0 24 8 18" fill="none" stroke="#b98a63" stroke-width="4"/></g>
+<g transform="translate(1080,652)"><g stroke="#7f9a5c" stroke-width="2.5" fill="none"><path d="M0 -6Q-6 -20 -12 -30"/><path d="M0 -6Q0 -20 0 -40"/><path d="M0 -6Q6 -20 12 -32"/></g><g transform="translate(-12,-30)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#d98fa0" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><g transform="translate(0,-40)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#e8c25c" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><g transform="translate(12,-32)"><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="3.5" ry="5" fill="#a47bc0" transform="rotate(288)"/><circle r="3" fill="#f2c45c"/></g><path d="M-12 -8Q-16 8 -10 26Q0 34 10 26Q16 8 12 -8z" fill="#9fc0c9" stroke="#6f949f" stroke-width="1.5"/><path d="M-14 -8h28" stroke="#6f949f" stroke-width="3" stroke-linecap="round"/><path d="M-8 4Q-10 16 -5 24" fill="none" stroke="#fff" stroke-width="2" opacity=".55"/></g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M82 152L165 176"/><path class="leader" d="M410 152L420 190"/><path class="leader" d="M577 152L580 190"/><path class="leader" d="M725 152L740 190"/><path class="leader" d="M985 152L1020 178"/><path class="leader" d="M141 402L170 438"/><path class="leader" d="M428 402L452 430"/><path class="leader" d="M755 402L760 424"/><path class="leader" d="M1033 402L1030 424"/><path class="leader" d="M137 648L170 638"/><path class="leader" d="M397 648L420 646"/><path class="leader" d="M644 648L660 640"/><path class="leader" d="M875 648L880 640"/><path class="leader" d="M1067 648L1080 626"/></g><g fill="#8e9aa4"><circle cx="165" cy="176" r="2.5"/><circle cx="420" cy="190" r="2.5"/><circle cx="580" cy="190" r="2.5"/><circle cx="740" cy="190" r="2.5"/><circle cx="1020" cy="178" r="2.5"/><circle cx="170" cy="438" r="2.5"/><circle cx="452" cy="430" r="2.5"/><circle cx="760" cy="424" r="2.5"/><circle cx="1030" cy="424" r="2.5"/><circle cx="170" cy="638" r="2.5"/><circle cx="420" cy="646" r="2.5"/><circle cx="660" cy="640" r="2.5"/><circle cx="880" cy="640" r="2.5"/><circle cx="1080" cy="626" r="2.5"/></g>
+<g class="tag" data-word="arable" transform="translate(50,122)"><rect width="65" height="30" rx="5"/><text x="10" y="19">arable</text></g><g class="tag" data-word="plough" transform="translate(378,122)"><rect width="65" height="30" rx="5"/><text x="10" y="19">plough</text></g><g class="tag" data-word="spade" transform="translate(548,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">spade</text></g><g class="tag" data-word="rake" transform="translate(700,122)"><rect width="50" height="30" rx="5"/><text x="10" y="19">rake</text></g><g class="tag" data-word="rear" transform="translate(960,122)"><rect width="50" height="30" rx="5"/><text x="10" y="19">rear</text></g><g class="tag" data-word="yield" transform="translate(112,372)"><rect width="58" height="30" rx="5"/><text x="10" y="19">yield</text></g><g class="tag" data-word="harvest" transform="translate(392,372)"><rect width="73" height="30" rx="5"/><text x="10" y="19">harvest</text></g><g class="tag" data-word="pluck" transform="translate(726,372)"><rect width="58" height="30" rx="5"/><text x="10" y="19">pluck</text></g><g class="tag" data-word="pick" transform="translate(1008,372)"><rect width="50" height="30" rx="5"/><text x="10" y="19">pick</text></g><g class="tag" data-word="stack" transform="translate(108,618)"><rect width="58" height="30" rx="5"/><text x="10" y="19">stack</text></g><g class="tag" data-word="heap" transform="translate(372,618)"><rect width="50" height="30" rx="5"/><text x="10" y="19">heap</text></g><g class="tag" data-word="bundle" transform="translate(612,618)"><rect width="65" height="30" rx="5"/><text x="10" y="19">bundle</text></g><g class="tag" data-word="bunch" transform="translate(846,618)"><rect width="58" height="30" rx="5"/><text x="10" y="19">bunch</text></g><g class="tag" data-word="vase" transform="translate(1042,618)"><rect width="50" height="30" rx="5"/><text x="10" y="19">vase</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">农耕与收获 · 耕地农具 / 产量收获 / 堆放收纳</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.23</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。上排田垄对应 arable，农具依次为 plough、spade、rake，围栏小鸡对应 rear；中排柱状图对应 yield，麦穗与镰刀对应 harvest，果树对应 pluck，地上果实对应 pick；下排依次为 stack、heap、bundle、bunch、vase。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">框内是中文提示，图中不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"harvest",ipa:"/ˈhɑːvɪst/",pos:"v. n.",cn:"收割；收获；收成",scene:"画面中部用镰刀割麦的收获动作",
+ rel:{s:["reap 收割"],a:[],d:["harvester n. 收割机"],r:["crop 作物","yield 产量","sow 播种","autumn 秋天"],c:["harvest 指收割并把收成收进来；gather 泛指收集"]},
+ co:[["harvest crops","收割作物","Farmers harvest crops in autumn."],["a good harvest","好收成","The region had a good harvest."],["harvest season","收获季节","The harvest season begins in September."]],
+ ie:{r:[["The wheat is harvested in July.","小麦在七月收割。"],["They celebrate a rich harvest.","他们庆祝丰收。"]],w:[["Mechanised harvest reduced labour costs.","机械化收割降低了人工成本。"],["A poor harvest raised food prices.","歉收抬高了粮价。"]],s:[["We harvest in autumn.","我们秋天收割。"],["The harvest was great.","收成很好。"]]}},
+{w:"pluck",ipa:"/plʌk/",pos:"v.",cn:"采，摘",scene:"画面中部从果树上摘下红果的动作",
+ rel:{s:["pick 摘"],a:[],d:["plucked adj. 摘下的"],r:["fruit 水果","flower 花","pick 拾取","remove 移走"],c:["pluck 指用手摘下花、果或羽毛；pick 指挑选或捡起"]},
+ co:[["pluck fruit","摘水果","She plucked ripe fruit from the tree."],["pluck a flower","摘花","He plucked a flower for her."],["pluck at","拉扯","The child plucked at her sleeve."]],
+ ie:{r:[["She plucked an apple from the tree.","她从树上摘下一个苹果。"],["Birds pluck at the seeds.","鸟儿啄食种子。"]],w:[["The fruit is plucked by hand.","水果靠人工采摘。"],["Workers pluck the leaves before drying.","工人在晾晒前摘下叶子。"]],s:[["I plucked an apple.","我摘了个苹果。"],["Don't pluck the flowers.","别摘花。"]]}},
+{w:"pick",ipa:"/pɪk/",pos:"v.",cn:"拾；摘",scene:"画面中部地上捡拾果实的动作",
+ rel:{s:["choose 挑选","gather 收集"],a:[],d:["picker n. 采摘工"],r:["pluck 采摘","choose 选择","collect 收集","harvest 收割"],c:["pick 指挑选或捡起；pluck 指从植株上摘下"]},
+ co:[["pick up","捡起","He picked up the fallen fruit."],["pick out","挑出","She picked out the best seeds."],["pick flowers","摘花","They pick flowers in the garden."]],
+ ie:{r:[["The children picked up the fallen apples.","孩子们捡起掉落的苹果。"],["She picked the best fruit.","她挑了最好的水果。"]],w:[["Workers pick the crop by hand.","工人手工采摘作物。"],["They pick the ripest berries first.","他们先摘最熟的浆果。"]],s:[["I'll pick one.","我来挑一个。"],["Pick it up, please.","请把它捡起来。"]]}},
+{w:"yield",ipa:"/jiːld/",pos:"v. n.",cn:"出产；屈服，服从；产量；投资收益",scene:"画面中部上升的产量柱状图与麦穗",
+ rel:{s:["produce 出产","output 产量"],a:["resist 抵抗"],d:["yielding adj. 顺从的"],r:["crop 作物","harvest 收成","output 产出","return 回报"],c:["yield 指土地或投资产出；output 指生产总量"]},
+ co:[["crop yield","作物产量","The crop yield doubled."],["high yield","高产","This variety gives a high yield."],["yield to","屈服于","The plant yielded to the storm."]],
+ ie:{r:[["The field yields a rich harvest.","这块地产出丰收。"],["Yields rose after the rain.","雨后产量上升。"]],w:[["The new variety improves yields.","新品种提高产量。"],["Investors expect a steady yield.","投资者期待稳定收益。"]],s:[["The yield is high.","产量很高。"],["It yields good fruit.","它产出好水果。"]]}},
+{w:"rear",ipa:"/rɪə/",pos:"v. n.",cn:"培养，抚养；饲养；后部",scene:"画面右上有围栏与小鸡的饲养区",
+ rel:{s:["raise 饲养","bring up 抚养"],a:[],d:["rearing n. 饲养"],r:["livestock 牲畜","feed 喂养","breed 繁殖","child 儿童"],c:["rear 指饲养动物或抚养孩子；raise 为更通用的说法"]},
+ co:[["rear livestock","饲养牲畜","They rear cattle on the farm."],["rear children","抚养孩子","She reared three children."],["rear end","后部","The rear end of the barn collapsed."]],
+ ie:{r:[["The farm rears chickens and pigs.","这个农场养鸡和猪。"],["She reared a large family.","她抚养了一个大家庭。"]],w:[["The project rear s rare breeds.","项目饲养稀有品种。"],["Conditions affect how the young are reared.","条件影响幼崽的饲养方式。"]],s:[["They rear chickens.","他们养鸡。"],["in the rear of the house","在房子后部"]]}},
+{w:"arable",ipa:"/ˈærəbl/",pos:"adj.",cn:"适于耕种的",scene:"画面左上划出田垄并长出禾苗的耕地",
+ rel:{s:["cultivable 可耕的"],a:["barren 贫瘠的"],d:[],r:["land 土地","soil 土壤","crop 作物","pasture 牧场"],c:["arable 指土地适合耕种；fertile 指土壤肥沃"]},
+ co:[["arable land","耕地","Only a third of the area is arable land."],["arable farming","耕作农业","Arable farming needs good soil."],["arable crop","农作物","Wheat is a common arable crop."]],
+ ie:{r:[["The valley has rich arable land.","山谷有肥沃的耕地。"],["Much of the soil is arable.","这里大部分土壤适于耕种。"]],w:[["Arable land is under pressure.","耕地面临压力。"],["The scheme protects arable fields.","该计划保护耕地。"]],s:[["This land is arable.","这块地可以耕种。"],["Is it arable?","这地能耕吗？"]]}},
+{w:"plough",ipa:"/plaʊ/",pos:"n. v.",cn:"犁；耕（地）",scene:"画面左上带犁铧的农具",
+ rel:{s:["till 耕作"],a:[],d:["ploughman n. 犁地的人"],r:["soil 土壤","field 田地","arable 可耕的","sow 播种"],c:["plough 指用犁翻土；cultivate 泛指耕作培育"]},
+ co:[["plough the field","犁地","They plough the field in spring."],["plough through","费力穿过","The ship ploughed through the waves."],["a tractor plough","拖拉机犁","The tractor pulls a plough."]],
+ ie:{r:[["Farmers plough the soil before sowing.","农民播种前犁地。"],["The field was ploughed last week.","这块田上周犁过。"]],w:[["Deep ploughing improves drainage.","深翻改善排水。"],["Traditional ploughs are still in use.","传统犁仍在使用。"]],s:[["They plough in spring.","他们春天犁地。"],["It's an old plough.","这是一把旧犁。"]]}},
+{w:"spade",ipa:"/speɪd/",pos:"n.",cn:"铲，锹",scene:"画面左上长柄三角铲头的手工具",
+ rel:{s:["shovel 铲"],a:[],d:[],r:["tool 工具","dig 挖","soil 土壤","garden 花园"],c:["spade 指小型手铲；shovel 指更大的铲"]},
+ co:[["a garden spade","园艺铲","He dug the bed with a garden spade."],["spade work","挖掘活","The spade work took all morning."],["call a spade a spade","直言不讳","She calls a spade a spade."]],
+ ie:{r:[["She dug the soil with a spade.","她用铲子翻土。"],["A spade leans against the wall.","一把铲靠在墙上。"]],w:[["The worker lifted soil with a spade.","工人用锹铲土。"],["A spade is enough for this job.","这活一把铲就够了。"]],s:[["Pass me the spade.","把铲子递给我。"],["I need a spade.","我需要一把铲。"]]}},
+{w:"rake",ipa:"/reɪk/",pos:"n. v.",cn:"耙子；耙；搜索",scene:"画面左上带横杆和耙齿的农具",
+ rel:{s:["comb 梳理"],a:[],d:["raker n. 耙地的人"],r:["spade 铲","soil 土壤","garden 花园","search 搜索"],c:["rake 指用耙子平整土地；comb 指梳理头发"]},
+ co:[["rake the soil","耙平土壤","Rake the soil before sowing."],["rake through","仔细翻找","He raked through the papers."],["a garden rake","园艺耙","She uses a garden rake."]],
+ ie:{r:[["He raked the soil smooth.","他把土耙平。"],["The rake has five teeth.","这把耙有五个齿。"]],w:[["The ground was raked level.","地面被耙平。"],["They raked the field after harvest.","收获后他们耙了田。"]],s:[["I need a rake.","我需要一把耙。"],["Rake the leaves, please.","请把叶子耙拢。"]]}},
+{w:"stack",ipa:"/stæk/",pos:"n. v.",cn:"堆，垛；堆积",scene:"画面下方整齐分层的麦垛",
+ rel:{s:["pile 堆放"],a:[],d:["stacked adj. 堆叠的"],r:["heap 乱堆","bundle 捆","store 存放","layer 层"],c:["stack 指整齐地叠放；heap 指随意堆成一团"]},
+ co:[["a stack of hay","一堆干草","A stack of hay stands in the field."],["stack up","堆积","The boxes stacked up."],["stack in layers","分层堆放","The sacks are stacked in layers."]],
+ ie:{r:[["Hay is stacked in the field.","干草堆在田里。"],["There is a stack of wood outside.","外面有一堆木头。"]],w:[["The bales were stacked neatly.","草捆堆得整齐。"],["Heat built up inside the stack.","堆垛内部积热。"]],s:[["It's a stack of hay.","那是一堆干草。"],["Stack them here.","把它们堆这儿。"]]}},
+{w:"heap",ipa:"/hiːp/",pos:"n.",cn:"（大而杂乱的）堆",scene:"画面下方轮廓杂乱、颗粒散落的一堆",
+ rel:{s:["pile 堆"],a:[],d:["heaped adj. 堆满的"],r:["stack 整齐堆","pile 一堆","mess 杂乱","mass 大量"],c:["heap 强调杂乱的大堆；stack 强调整齐叠放"]},
+ co:[["a heap of soil","一堆土","A heap of soil blocked the path."],["heap up","堆起","Rubbish heaped up outside."],["a heap of work","一大堆工作","She has a heap of work to do."]],
+ ie:{r:[["A heap of leaves lay by the wall.","墙边堆着一堆落叶。"],["The soil was left in a heap.","土被堆成一堆。"]],w:[["Compost forms in the heap.","堆肥在堆里形成。"],["The heap was too large to move.","这堆太大搬不动。"]],s:[["There's a heap of it.","有一大堆。"],["It fell in a heap.","它哗啦堆了下来。"]]}},
+{w:"bundle",ipa:"/ˈbʌndl/",pos:"n.",cn:"捆，包，束",scene:"画面下方用绳扎紧的一束麦秆",
+ rel:{s:["package 包","parcel 包裹"],a:[],d:["bundle v. 捆扎"],r:["bunch 束","stack 垛","tie 系","bale 大捆"],c:["bundle 指扎在一起的一捆；bunch 指天然长在一起的一束"]},
+ co:[["a bundle of straw","一捆稻草","He carried a bundle of straw."],["bundle up","捆好","She bundled up the letters."],["a bundle of clothes","一包衣服","He brought a bundle of clothes."]],
+ ie:{r:[["The farmer carried a bundle of hay.","农夫扛着一捆干草。"],["A bundle of sticks lay nearby.","旁边放着一捆柴。"]],w:[["The straw is tied into bundles.","稻草被扎成捆。"],["Each bundle weighs about ten kilos.","每捆约十公斤。"]],s:[["It's a bundle of straw.","那是一捆稻草。"],["Tie it in a bundle.","把它捆起来。"]]}},
+{w:"bunch",ipa:"/bʌntʃ/",pos:"n.",cn:"一束（花），一串（钥匙）",scene:"画面下方几朵小花扎成的花束",
+ rel:{s:["cluster 簇"],a:[],d:["bunch v. 成束"],r:["bundle 捆","flower 花","grape 葡萄","key 钥匙"],c:["bunch 指天然或扎在一起的一束；bundle 多指打包的一捆"]},
+ co:[["a bunch of flowers","一束花","She held a bunch of flowers."],["a bunch of grapes","一串葡萄","He bought a bunch of grapes."],["a bunch of keys","一串钥匙","A bunch of keys hung by the door."]],
+ ie:{r:[["She carried a bunch of roses.","她拿着一束玫瑰。"],["A bunch of grapes hung from the vine.","藤上挂着一串葡萄。"]],w:[["The display includes bunches of herbs.","展品包括成束的香草。"],["A bunch of flowers brightened the room.","一束花让房间亮起来。"]],s:[["I bought a bunch.","我买了一束。"],["a bunch of keys","一串钥匙"]]}},
+{w:"vase",ipa:"/vɑːz/",pos:"n.",cn:"瓶，花瓶",scene:"画面下方插着三朵花的瓶",
+ rel:{s:["jar 罐"],a:[],d:[],r:["flower 花","bunch 束","pot 罐","decoration 装饰"],c:["vase 指插花或装饰用的瓶；jar 指带盖的罐"]},
+ co:[["a flower vase","花瓶","The flower vase is on the table."],["put flowers in a vase","把花插进花瓶","She put the flowers in a vase."],["a clay vase","陶瓶","A clay vase stood on the shelf."]],
+ ie:{r:[["The flowers are in a vase.","花插在花瓶里。"],["A vase stood on the table.","桌上立着一只花瓶。"]],w:[["She arranged the bunch in a vase.","她把花束插进花瓶。"],["The museum displays ancient vases.","博物馆陈列古代花瓶。"]],s:[["Put them in the vase.","把它们插进花瓶。"],["It's a nice vase.","这花瓶不错。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+</script>
+</body>
+</html>
