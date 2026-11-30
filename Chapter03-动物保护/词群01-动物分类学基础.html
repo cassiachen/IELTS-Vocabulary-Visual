@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 1</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:15px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 3 动物保护 · 词群 1 · 动物分类学基础（原书 p.032）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Basics of Animal Classification</div>
+      <h1>动物分类学基础</h1>
+      <p>画面是一张动物分类学基础场景图。上排是研究动物的人：持标本盒的生物学家、观察足迹的动物学家、手持地球的生态学家、持植物标本的植物学家。中排是动物类别：袋鼠代表哺乳动物、猴子代表灵长类动物、带脊柱标记的鱼代表脊椎动物、龟代表爬行动物。下排是食性与两栖：水边的青蛙代表两栖动物，带獠牙的头像代表食肉动物，带叶子的头像代表食草动物。</p>
+      <div class="goals"><div class="goal"><b>研究动物的人</b><span>biologist / zoologist / ecologist / botanist</span></div>
+        <div class="goal"><b>动物类别</b><span>mammal / primate / vertebrate / reptile</span></div>
+        <div class="goal"><b>食性与两栖</b><span>amphibian / carnivore / herbivore</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="动物分类学基础场景图，含11个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf3ea"/><stop offset="1" stop-color="#faf6ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="scibg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef5f8"/><stop offset="1" stop-color="#dfe9f1"/></linearGradient><linearGradient id="classbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef4ea"/><stop offset="1" stop-color="#dcead6"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<text x="40" y="42" font-size="13" fill="#6f8f78" font-weight="600">动物保护 · 动物分类学基础</text>
+<path d="M240 37H470" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="96" font-size="13" fill="#6f8f78" font-weight="600">研究动物的人</text>
+<path d="M165 91H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(120,230)"><ellipse cx="0" cy="30" rx="34" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-20 26q0 -30 20 -30t20 30z" fill="#f4f8fa" stroke="#5b94b8" stroke-width="2"/><path d="M0 -4v30" stroke="#5b94b8" stroke-width="1.5"/><circle cx="0" cy="-18" r="11" fill="#f0d3b0" stroke="#c9a07a" stroke-width="1.5"/><path d="M-11 -20q0 -10 11 -10t11 10" fill="#5b6873"/><circle cx="-4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="24" cy="6" r="8" fill="#eaf3f8" stroke="#5b94b8" stroke-width="2"/><path d="M30 12l9 9" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><g fill="#5b94b8"><circle cx="-28" cy="10" r="2.5"/><circle cx="-33" cy="6" r="2"/><circle cx="-25" cy="5" r="2"/><circle cx="-19" cy="8" r="2"/></g></g>
+<g transform="translate(400,230)"><ellipse cx="0" cy="30" rx="34" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-20 26q0 -30 20 -30t20 30z" fill="#f4f8fa" stroke="#8f6fae" stroke-width="2"/><path d="M0 -4v30" stroke="#8f6fae" stroke-width="1.5"/><circle cx="0" cy="-18" r="11" fill="#f0d3b0" stroke="#c9a07a" stroke-width="1.5"/><path d="M-11 -20q0 -10 11 -10t11 10" fill="#5b6873"/><circle cx="-4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="24" cy="6" r="8" fill="#eaf3f8" stroke="#8f6fae" stroke-width="2"/><path d="M30 12l9 9" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><circle cx="-30" cy="10" r="7" fill="#cfe3e8" stroke="#5b94b8" stroke-width="1.2"/><path d="M-37 10h14M-30 3v14" stroke="#5b94b8" stroke-width="1"/></g>
+<g transform="translate(680,230)"><ellipse cx="0" cy="30" rx="34" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-20 26q0 -30 20 -30t20 30z" fill="#f4f8fa" stroke="#6f9a6d" stroke-width="2"/><path d="M0 -4v30" stroke="#6f9a6d" stroke-width="1.5"/><circle cx="0" cy="-18" r="11" fill="#f0d3b0" stroke="#c9a07a" stroke-width="1.5"/><path d="M-11 -20q0 -10 11 -10t11 10" fill="#5b6873"/><circle cx="-4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="24" cy="6" r="8" fill="#eaf3f8" stroke="#6f9a6d" stroke-width="2"/><path d="M30 12l9 9" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><path d="M-30 14q-10 -2 -8 -12q10 0 8 12z" fill="#7fae70" stroke="#6f9a6d" stroke-width="1"/></g>
+<g transform="translate(960,230)"><ellipse cx="0" cy="30" rx="34" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-20 26q0 -30 20 -30t20 30z" fill="#f4f8fa" stroke="#b07f6a" stroke-width="2"/><path d="M0 -4v30" stroke="#b07f6a" stroke-width="1.5"/><circle cx="0" cy="-18" r="11" fill="#f0d3b0" stroke="#c9a07a" stroke-width="1.5"/><path d="M-11 -20q0 -10 11 -10t11 10" fill="#5b6873"/><circle cx="-4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="4" cy="-18" r="1.4" fill="#4a5560"/><circle cx="24" cy="6" r="8" fill="#eaf3f8" stroke="#b07f6a" stroke-width="2"/><path d="M30 12l9 9" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><g fill="#d9a3c4"><circle cx="-30" cy="8" r="2.5"/><circle cx="-34" cy="12" r="2.5"/><circle cx="-26" cy="12" r="2.5"/><circle cx="-30" cy="16" r="2.5"/></g></g>
+<rect x="0" y="300" width="1200" height="200" fill="url(#classbg)" opacity=".6"/>
+<path d="M0 300H1200" stroke="#c9b48a" stroke-width="2"/>
+<text x="40" y="356" font-size="13" fill="#6f8f78" font-weight="600">动物类别</text>
+<path d="M152 351H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(150,442)"><ellipse cx="0" cy="26" rx="42" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-24 22q-2 -22 14 -24q14 -2 18 12q10 -18 18 -6q6 8 -2 18z" fill="#b09a72" stroke="#8a7355" stroke-width="2"/><circle cx="-22" cy="-4" r="7" fill="#b09a72" stroke="#8a7355" stroke-width="1.5"/><path d="M-26 -9l-3 -8M-19 -9l3 -8" stroke="#8a7355" stroke-width="2" stroke-linecap="round"/><circle cx="-24" cy="-5" r="1.3" fill="#4a5560"/><path d="M-2 22l-4 -6M12 22l-4 -6" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><path d="M24 4q12 6 6 16" fill="none" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(450,442)"><ellipse cx="0" cy="26" rx="38" ry="7" fill="#d7e0d6" opacity=".7"/><circle cx="0" cy="0" r="20" fill="#a98a6b" stroke="#8a7355" stroke-width="2"/><circle cx="-22" cy="-2" r="8" fill="#a98a6b" stroke="#8a7355" stroke-width="1.5"/><circle cx="22" cy="-2" r="8" fill="#a98a6b" stroke="#8a7355" stroke-width="1.5"/><ellipse cx="0" cy="6" rx="12" ry="9" fill="#e3c8a6"/><circle cx="-7" cy="-3" r="2" fill="#4a5560"/><circle cx="7" cy="-3" r="2" fill="#4a5560"/><path d="M-5 8q5 4 10 0" fill="none" stroke="#8a7355" stroke-width="1.5" stroke-linecap="round"/></g>
+<g transform="translate(750,442)"><ellipse cx="0" cy="26" rx="42" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-30 4q20 -22 44 0q-24 22 -44 0z" fill="#8fb9cf" stroke="#5b94b8" stroke-width="2"/><path d="M14 4l16 -12v24z" fill="#8fb9cf" stroke="#5b94b8" stroke-width="2"/><circle cx="-18" cy="1" r="2" fill="#4a5560"/><path d="M-26 4q14 -16 32 -6" fill="none" stroke="#d05a5a" stroke-width="2" stroke-dasharray="3 3"/><g fill="#d05a5a"><circle cx="-20" cy="-2" r="2"/><circle cx="-10" cy="-6" r="2"/><circle cx="0" cy="-6" r="2"/><circle cx="8" cy="-3" r="2"/></g></g>
+<g transform="translate(1050,442)"><ellipse cx="0" cy="26" rx="40" ry="7" fill="#d7e0d6" opacity=".7"/><ellipse cx="0" cy="4" rx="26" ry="17" fill="#9dbb8c" stroke="#6f9a6d" stroke-width="2"/><g fill="none" stroke="#6f9a6d" stroke-width="1.2"><path d="M-26 4h52M-18 -10v28M0 -13v34M18 -10v28"/></g><circle cx="32" cy="-2" r="9" fill="#b6cf9f" stroke="#6f9a6d" stroke-width="1.5"/><circle cx="35" cy="-4" r="1.6" fill="#4a5560"/><path d="M-24 18l-8 8M24 18l8 8" stroke="#6f9a6d" stroke-width="3" stroke-linecap="round"/></g>
+<rect x="0" y="560" width="1200" height="200" fill="url(#scibg)" opacity=".6"/>
+<path d="M0 560H1200" stroke="#8fb9cf" stroke-width="2"/>
+<text x="40" y="600" font-size="13" fill="#6f8f78" font-weight="600">食性与两栖</text>
+<path d="M165 595H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(170,660)"><ellipse cx="0" cy="26" rx="42" ry="7" fill="#d7e0d6" opacity=".7"/><ellipse cx="0" cy="6" rx="22" ry="16" fill="#8fbf84" stroke="#6f9a6d" stroke-width="2"/><circle cx="-13" cy="-8" r="8" fill="#8fbf84" stroke="#6f9a6d" stroke-width="2"/><circle cx="13" cy="-8" r="8" fill="#8fbf84" stroke="#6f9a6d" stroke-width="2"/><circle cx="-13" cy="-9" r="2.4" fill="#fff" stroke="#4a5560" stroke-width="1"/><circle cx="13" cy="-9" r="2.4" fill="#fff" stroke="#4a5560" stroke-width="1"/><path d="M-8 8q8 7 16 0" fill="none" stroke="#6f9a6d" stroke-width="1.8" stroke-linecap="round"/><path d="M-20 20l-8 6M20 20l8 6" stroke="#6f9a6d" stroke-width="3" stroke-linecap="round"/><path d="M-40 30q10 -5 20 0t20 0t20 0t20 0" fill="none" stroke="#7fa9c4" stroke-width="2"/></g>
+<g transform="translate(520,660)"><ellipse cx="0" cy="30" rx="36" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-20 -18q20 -14 40 0q-6 30 -20 30t-20 -30z" fill="#e0b7a8" stroke="#b07f6a" stroke-width="2"/><path d="M-12 -14l4 12l4 -12M4 -14l4 12l4 -12" fill="#fff" stroke="#b07f6a" stroke-width="1"/><circle cx="-7" cy="-2" r="2" fill="#4a5560"/><circle cx="7" cy="-2" r="2" fill="#4a5560"/><path d="M-6 10q6 6 12 0" fill="none" stroke="#b07f6a" stroke-width="1.8" stroke-linecap="round"/></g>
+<g transform="translate(870,660)"><ellipse cx="0" cy="30" rx="36" ry="7" fill="#d7e0d6" opacity=".7"/><path d="M-18 -16q18 -12 36 0q-4 28 -18 28t-18 -28z" fill="#cfe0b8" stroke="#8fae70" stroke-width="2"/><circle cx="-7" cy="-3" r="2" fill="#4a5560"/><circle cx="7" cy="-3" r="2" fill="#4a5560"/><path d="M0 6q0 8 6 10" fill="none" stroke="#8fae70" stroke-width="1.8"/><path d="M6 16q14 -2 12 -14q-12 0 -12 14z" fill="#7fae70" stroke="#6f9a6d" stroke-width="1"/></g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M98 156L120 210"/><path class="leader" d="M378 156L400 210"/><path class="leader" d="M658 156L680 210"/><path class="leader" d="M934 156L960 210"/><path class="leader" d="M96 406L150 422"/><path class="leader" d="M400 406L450 422"/><path class="leader" d="M713 406L750 422"/><path class="leader" d="M1000 406L1050 422"/><path class="leader" d="M153 652L170 632"/><path class="leader" d="M503 652L520 632"/><path class="leader" d="M853 652L870 632"/></g><g fill="#8e9aa4"><circle cx="120" cy="210" r="2.5"/><circle cx="400" cy="210" r="2.5"/><circle cx="680" cy="210" r="2.5"/><circle cx="960" cy="210" r="2.5"/><circle cx="150" cy="422" r="2.5"/><circle cx="450" cy="422" r="2.5"/><circle cx="750" cy="422" r="2.5"/><circle cx="1050" cy="422" r="2.5"/><circle cx="170" cy="632" r="2.5"/><circle cx="520" cy="632" r="2.5"/><circle cx="870" cy="632" r="2.5"/></g>
+<g class="tag" data-word="biologist" transform="translate(50,122)"><rect width="97" height="34" rx="5"/><text x="11" y="22">biologist</text></g><g class="tag" data-word="zoologist" transform="translate(330,122)"><rect width="97" height="34" rx="5"/><text x="11" y="22">zoologist</text></g><g class="tag" data-word="ecologist" transform="translate(610,122)"><rect width="97" height="34" rx="5"/><text x="11" y="22">ecologist</text></g><g class="tag" data-word="botanist" transform="translate(890,122)"><rect width="89" height="34" rx="5"/><text x="11" y="22">botanist</text></g><g class="tag" data-word="mammal" transform="translate(60,372)"><rect width="72" height="34" rx="5"/><text x="11" y="22">mammal</text></g><g class="tag" data-word="primate" transform="translate(360,372)"><rect width="80" height="34" rx="5"/><text x="11" y="22">primate</text></g><g class="tag" data-word="vertebrate" transform="translate(660,372)"><rect width="106" height="34" rx="5"/><text x="11" y="22">vertebrate</text></g><g class="tag" data-word="reptile" transform="translate(960,372)"><rect width="80" height="34" rx="5"/><text x="11" y="22">reptile</text></g><g class="tag" data-word="amphibian" transform="translate(105,618)"><rect width="97" height="34" rx="5"/><text x="11" y="22">amphibian</text></g><g class="tag" data-word="carnivore" transform="translate(455,618)"><rect width="97" height="34" rx="5"/><text x="11" y="22">carnivore</text></g><g class="tag" data-word="herbivore" transform="translate(805,618)"><rect width="97" height="34" rx="5"/><text x="11" y="22">herbivore</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">动物分类学基础 · 研究动物的人 / 动物类别 / 食性与两栖</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.32</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。上排依次对应 biologist、zoologist、ecologist、botanist；中排依次对应 mammal、primate、vertebrate、reptile；下排依次对应 amphibian、carnivore、herbivore。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">框内是中文提示，图中不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"biologist",ipa:"/baɪˈɒlədʒɪst/",pos:"n.",cn:"生物学家",scene:"上排左端持标本盒与放大镜的科学家",
+ rel:{s:[],a:[],d:["biology n. 生物学","biological adj. 生物的"],r:["research 研究","specimen 标本","species 物种","cell 细胞"],c:["biologist 研究生命体，涵盖植物、动物与微生物；zoologist 只研究动物"]},
+ co:[["marine biologist","海洋生物学家","She is a marine biologist."],["research biologist","研究生物学家","The team hired a research biologist."],["biologist study","生物学家的研究","The biologist's study won an award."]],
+ ie:{r:[["The biologist brought a specimen box.","生物学家带来一个标本盒。"],["He wants to be a biologist.","他想成为生物学家。"]],w:[["The biologist studies how cells divide.","生物学家研究细胞如何分裂。"],["Marine biologists examine coral reefs.","海洋生物学家研究珊瑚礁。"]],s:[["She is a biologist.","她是生物学家。"],["Ask the biologist.","问生物学家。"]]}},
+{w:"zoologist",ipa:"/zuːˈɒlədʒɪst/",pos:"n.",cn:"动物学家",scene:"上排第二位持放大镜观察动物足迹的科学家",
+ rel:{s:[],a:[],d:["zoology n. 动物学","zoological adj. 动物学的"],r:["animal 动物","habitat 栖息地","behaviour 行为","species 物种"],c:["zoologist 专攻动物；botanist 专攻植物；biologist 为统称"]},
+ co:[["field zoologist","野外动物学家","He is a field zoologist."],["zoologist study","动物学研究","The zoologist studies animal behaviour."],["wildlife zoologist","野生动物学家","A wildlife zoologist works in the reserve."]],
+ ie:{r:[["The zoologist lived with monkeys.","这位动物学家曾与猴子同住。"],["A zoologist studies animals.","动物学家研究动物。"]],w:[["The zoologist tracked the herd.","动物学家追踪了兽群。"],["Zoologists classify new species.","动物学家为新物种分类。"]],s:[["He is a zoologist.","他是动物学家。"],["Ask a zoologist.","问动物学家。"]]}},
+{w:"ecologist",ipa:"/iːˈkɒlədʒɪst/",pos:"n.",cn:"生态学家",scene:"上排第三位手持地球标本的科学家",
+ rel:{s:[],a:[],d:["ecology n. 生态学","ecological adj. 生态的"],r:["environment 环境","ecosystem 生态系统","climate 气候","habitat 栖息地"],c:["ecologist 研究生物与环境的关系；environmentalist 多指环保活动者"]},
+ co:[["field ecologist","野外生态学家","She works as a field ecologist."],["ecologist study","生态学研究","The ecologist studies ecosystems."],["marine ecologist","海洋生态学家","A marine ecologist studies the reef."]],
+ ie:{r:[["An ecologist once said man lives as a guest of green plants.","一位生态学家曾说人类是绿色植物的客人。"],["He is an ecologist.","他是生态学家。"]],w:[["The ecologist warned about climate change.","生态学家警告气候变化。"],["Ecologists monitor the wetland.","生态学家监测湿地。"]],s:[["She's an ecologist.","她是生态学家。"],["Consult an ecologist.","咨询生态学家。"]]}},
+{w:"botanist",ipa:"/ˈbɒtənɪst/",pos:"n.",cn:"植物学家",scene:"上排右端手持植物标本的科学家",
+ rel:{s:[],a:[],d:["botany n. 植物学","botanical adj. 植物学的"],r:["plant 植物","flower 花","seed 种子","herb 药草"],c:["botanist 研究植物；zoologist 研究动物"]},
+ co:[["field botanist","野外植物学家","The field botanist collected seeds."],["botanist study","植物学研究","The botanist discovered rare plants."],["marine botanist","海洋植物学家","A marine botanist studies sea grass."]],
+ ie:{r:[["The botanist discovered many rare plants.","这位植物学家发现了许多稀有植物。"],["She is a botanist.","她是植物学家。"]],w:[["The botanist identified the flower.","植物学家鉴定了这种花。"],["Botanists study how plants grow.","植物学家研究植物如何生长。"]],s:[["He's a botanist.","他是植物学家。"],["Ask the botanist.","问植物学家。"]]}},
+{w:"mammal",ipa:"/ˈmæml/",pos:"n.",cn:"哺乳动物",scene:"中排左端袋鼠式哺乳动物",
+ rel:{s:[],a:[],d:["mammalian adj. 哺乳动物的"],r:["whale 鲸","human 人类","fur 皮毛","milk 乳汁"],c:["mammal 指用乳汁哺育幼崽的温血脊椎动物；reptile 为爬行动物"]},
+ co:[["mammal species","哺乳动物物种","Many mammal species are endangered."],["marine mammal","海洋哺乳动物","Whales are marine mammals."],["mammal behaviour","哺乳动物行为","The book describes mammal behaviour."]],
+ ie:{r:[["Human beings belong to the mammal species.","人类属于哺乳动物。"],["A whale is a mammal.","鲸是哺乳动物。"]],w:[["The reserve protects rare mammals.","保护区保护稀有哺乳动物。"],["Mammals nurse their young.","哺乳动物哺育幼崽。"]],s:[["It's a mammal.","它是哺乳动物。"],["Most are mammals.","大多是哺乳动物。"]]}},
+{w:"primate",ipa:"/ˈpraɪmeɪt/",pos:"n.",cn:"灵长类动物",scene:"中排第二位猴子头像与抓握手",
+ rel:{s:[],a:[],d:[],r:["monkey 猴","ape 猿","human 人类","brain 大脑"],c:["primate 包括猴、猿和人，是哺乳动物的一支"]},
+ co:[["non-human primate","非人灵长类","The lab studies non-human primates."],["primate behaviour","灵长类行为","She researches primate behaviour."],["primate brain","灵长类大脑","The primate brain is relatively large."]],
+ ie:{r:[["The primate brain is larger relative to body size.","灵长类的大脑相对体型更大。"],["Humans are primates.","人类属于灵长类。"]],w:[["The study observes primate social groups.","研究观察灵长类社群。"],["Many primates live in forests.","许多灵长类生活在森林里。"]],s:[["It's a primate.","它是灵长类。"],["They are primates.","它们是灵长类。"]]}},
+{w:"vertebrate",ipa:"/ˈvɜːtɪbrət/",pos:"n.",cn:"脊椎动物",scene:"中排第三位带脊柱标记的鱼",
+ rel:{s:[],a:["invertebrate 无脊椎动物"],d:["vertebral adj. 脊椎的"],r:["backbone 脊柱","fish 鱼","bird 鸟","human 人类"],c:["vertebrate 有脊柱；invertebrate 无脊柱，如昆虫与蠕虫"]},
+ co:[["vertebrate animal","脊椎动物","Fish are vertebrate animals."],["vertebrate species","脊椎动物物种","The island has many vertebrate species."],["vertebrate fossil","脊椎动物化石","They found a vertebrate fossil."]],
+ ie:{r:[["Fish, birds and humans are all vertebrates.","鱼、鸟和人类都是脊椎动物。"],["A snake is a vertebrate.","蛇是脊椎动物。"]],w:[["The site preserves vertebrate fossils.","该地点保存了脊椎动物化石。"],["Vertebrates have a backbone.","脊椎动物有脊柱。"]],s:[["It's a vertebrate.","它是脊椎动物。"],["That's a vertebrate.","那是脊椎动物。"]]}},
+{w:"reptile",ipa:"/ˈreptaɪl/",pos:"n.",cn:"爬行动物",scene:"中排右端龟",
+ rel:{s:[],a:[],d:["reptilian adj. 爬行动物的"],r:["turtle 海龟","snake 蛇","lizard 蜥蜴","egg 卵"],c:["reptile 为冷血卵生爬行动物；amphibian 幼体多在水中生活"]},
+ co:[["reptile species","爬行动物物种","The desert has many reptile species."],["marine reptile","海洋爬行动物","Turtles are marine reptiles."],["reptile egg","爬行动物卵","The reptile laid its eggs."]],
+ ie:{r:[["It is said that he hates reptiles.","据说他讨厌爬行动物。"],["A turtle is a reptile.","海龟是爬行动物。"]],w:[["The reserve protects native reptiles.","保护区保护本地爬行动物。"],["Reptiles bask in the sun.","爬行动物晒太阳。"]],s:[["It's a reptile.","它是爬行动物。"],["I like reptiles.","我喜欢爬行动物。"]]}},
+{w:"amphibian",ipa:"/æmˈfɪbiən/",pos:"n. adj.",cn:"两栖动物；两栖的",scene:"下排左端青蛙与水波",
+ rel:{s:[],a:[],d:["amphibious adj. 两栖的"],r:["frog 蛙","water 水","land 陆地","larva 幼体"],c:["amphibian 幼体在水中、成体可在陆地生活；reptile 一生多陆地生活"]},
+ co:[["amphibian species","两栖动物物种","Frogs are amphibian species."],["amphibian decline","两栖动物减少","Amphibian populations are declining."],["amphibian larva","两栖动物幼体","The tadpole is an amphibian larva."]],
+ ie:{r:[["Amphibians live both in water and on land.","两栖动物水陆两栖。"],["A frog is an amphibian.","蛙是两栖动物。"]],w:[["Nobody knows why amphibians are disappearing.","没人知道两栖动物为何正在消失。"],["Amphibians are sensitive to pollution.","两栖动物对污染敏感。"]],s:[["It's an amphibian.","它是两栖动物。"],["They are amphibians.","它们是两栖动物。"]]}},
+{w:"carnivore",ipa:"/ˈkɑːnɪvɔː/",pos:"n.",cn:"食肉动物",scene:"下排中段带獠牙的食肉动物头像",
+ rel:{s:[],a:["herbivore 食草动物"],d:["carnivorous adj. 食肉的"],r:["meat 肉","lion 狮","tiger 虎","prey 猎物"],c:["carnivore 以肉为食；herbivore 以植物为食；词根 carn 表示肉，vore 表示吞食"]},
+ co:[["carnivore diet","肉食性饮食","The animal has a carnivore diet."],["large carnivore","大型食肉动物","Large carnivores need wide habitats."],["carnivore teeth","食肉动物牙齿","Carnivore teeth are sharp."]],
+ ie:{r:[["Lions and tigers are carnivores.","狮子和老虎是食肉动物。"],["A wolf is a carnivore.","狼是食肉动物。"]],w:[["The park is home to large carnivores.","公园里生活着大型食肉动物。"],["Carnivores hunt for prey.","食肉动物捕猎。"]],s:[["It's a carnivore.","它是食肉动物。"],["They are carnivores.","它们是食肉动物。"]]}},
+{w:"herbivore",ipa:"/ˈhɜːbɪvɔː/",pos:"n.",cn:"食草动物",scene:"下排右端带叶子的食草动物头像",
+ rel:{s:[],a:["carnivore 食肉动物"],d:["herbivorous adj. 食草的"],r:["grass 草","leaf 叶","plant 植物","panda 熊猫"],c:["herbivore 以植物为食；词根 herb 表示草，vore 表示吞食"]},
+ co:[["herbivore diet","草食性饮食","The herbivore diet is plant-based."],["large herbivore","大型食草动物","Large herbivores graze in groups."],["herbivore teeth","食草动物牙齿","Herbivore teeth grind plants."]],
+ ie:{r:[["Pandas mainly have a herbivore diet.","大熊猫主要吃素食。"],["A cow is a herbivore.","牛是食草动物。"]],w:[["Herbivores shape the grassland.","食草动物塑造了草原。"],["The herbivore eats leaves.","这只食草动物吃叶子。"]],s:[["It's a herbivore.","它是食草动物。"],["They are herbivores.","它们是食草动物。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+</script>
+</body>
+</html>
