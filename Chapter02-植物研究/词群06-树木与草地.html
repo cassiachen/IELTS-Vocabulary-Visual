@@ -33,7 +33,7 @@ h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var
 .tag{cursor:pointer}
 .tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
 .tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
-.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag text{fill:#17222d;font-size:15px;font-weight:600}
 .tag:hover text,.tag.sel text{fill:#fff}
 .leader{stroke:#8e9aa4;stroke-width:1;fill:none}
 .drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
 .btn.mini{padding:4px 9px;font-size:12px}
 .blank-scene{margin-top:0;scroll-margin-top:150px}
 .blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
-.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
 .blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
 .blank-tag:hover text{fill:#6a5a9c}
 .scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
@@ -67,7 +67,6 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
 .blank-input.on{display:block}
 /* BLANK_FILL_CSS_END */
 </style>
-
 </head>
 <body>
 <header>
@@ -126,7 +125,7 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
 <g transform="translate(740,656)"><path d="M-46 34Q0 24 46 34" fill="none" stroke="#8fbf84" stroke-width="3"/><g stroke="#7fae70" stroke-width="2" fill="none"><path d="M-38 32l-3 -10M-38 32l3 -10"/><path d="M-26 32l-3 -10M-26 32l3 -10"/><path d="M-14 32l-3 -10M-14 32l3 -10"/><path d="M0 32l-3 -10M0 32l3 -10"/><path d="M14 32l-3 -10M14 32l3 -10"/><path d="M26 32l-3 -10M26 32l3 -10"/><path d="M38 32l-3 -10M38 32l3 -10"/></g><g fill="#d98fa0"><circle cx="-28" cy="16" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="32" cy="18" r="3"/></g><g fill="#f2c45c"><circle cx="-10" cy="18" r="2.5"/><circle cx="22" cy="14" r="2.5"/></g></g>
 <g transform="translate(1010,656)"><path d="M-44 26Q0 20 44 26L44 34H-44z" fill="#a7c297"/><path d="M-44 26Q0 20 44 26" fill="none" stroke="#7f9a6d" stroke-width="2"/><g stroke="#8fbf84" stroke-width="1.5"><path d="M-40 28l-2 4M-40 28l2 4"/><path d="M-32 28l-2 4M-32 28l2 4"/><path d="M-24 28l-2 4M-24 28l2 4"/><path d="M-16 28l-2 4M-16 28l2 4"/><path d="M-8 28l-2 4M-8 28l2 4"/><path d="M0 28l-2 4M0 28l2 4"/><path d="M8 28l-2 4M8 28l2 4"/><path d="M16 28l-2 4M16 28l2 4"/><path d="M24 28l-2 4M24 28l2 4"/><path d="M32 28l-2 4M32 28l2 4"/><path d="M40 28l-2 4M40 28l2 4"/></g><rect x="-46" y="34" width="92" height="5" rx="2" fill="#c9b48a"/></g>
 <g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M89 152L110 166"/><path class="leader" d="M324 152L345 178"/><path class="leader" d="M555 152L580 162"/><path class="leader" d="M145 402L180 426"/><path class="leader" d="M429 402L460 434"/><path class="leader" d="M705 402L740 408"/><path class="leader" d="M149 648L180 636"/><path class="leader" d="M425 648L460 632"/><path class="leader" d="M979 402L1010 434"/><path class="leader" d="M712 648L740 636"/><path class="leader" d="M975 648L1010 640"/><path class="leader" d="M799 152L820 172"/><path class="leader" d="M1025 152L1050 158"/></g><g fill="#8e9aa4"><circle cx="110" cy="166" r="2.5"/><circle cx="345" cy="178" r="2.5"/><circle cx="580" cy="162" r="2.5"/><circle cx="180" cy="426" r="2.5"/><circle cx="460" cy="434" r="2.5"/><circle cx="740" cy="408" r="2.5"/><circle cx="180" cy="636" r="2.5"/><circle cx="460" cy="632" r="2.5"/><circle cx="1010" cy="434" r="2.5"/><circle cx="740" cy="636" r="2.5"/><circle cx="1010" cy="640" r="2.5"/><circle cx="820" cy="172" r="2.5"/><circle cx="1050" cy="158" r="2.5"/></g>
-<g class="tag" data-word="trunk" transform="translate(60,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">trunk</text></g><g class="tag" data-word="bough" transform="translate(295,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">bough</text></g><g class="tag" data-word="root" transform="translate(530,122)"><rect width="50" height="30" rx="5"/><text x="10" y="19">root</text></g><g class="tag" data-word="hay" transform="translate(120,372)"><rect width="50" height="30" rx="5"/><text x="10" y="19">hay</text></g><g class="tag" data-word="straw" transform="translate(400,372)"><rect width="58" height="30" rx="5"/><text x="10" y="19">straw</text></g><g class="tag" data-word="reed" transform="translate(680,372)"><rect width="50" height="30" rx="5"/><text x="10" y="19">reed</text></g><g class="tag" data-word="thorn" transform="translate(120,618)"><rect width="58" height="30" rx="5"/><text x="10" y="19">thorn</text></g><g class="tag" data-word="weed" transform="translate(400,618)"><rect width="50" height="30" rx="5"/><text x="10" y="19">weed</text></g><g class="tag" data-word="grass" transform="translate(950,372)"><rect width="58" height="30" rx="5"/><text x="10" y="19">grass</text></g><g class="tag" data-word="meadow" transform="translate(680,618)"><rect width="65" height="30" rx="5"/><text x="10" y="19">meadow</text></g><g class="tag" data-word="lawn" transform="translate(950,618)"><rect width="50" height="30" rx="5"/><text x="10" y="19">lawn</text></g><g class="tag" data-word="olive" transform="translate(770,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">olive</text></g><g class="tag" data-word="pine" transform="translate(1000,122)"><rect width="50" height="30" rx="5"/><text x="10" y="19">pine</text></g>
+<g class="tag" data-word="trunk" transform="translate(60,122)"><rect width="63" height="34" rx="5"/><text x="11" y="22">trunk</text></g><g class="tag" data-word="bough" transform="translate(295,122)"><rect width="63" height="34" rx="5"/><text x="11" y="22">bough</text></g><g class="tag" data-word="root" transform="translate(530,122)"><rect width="55" height="34" rx="5"/><text x="11" y="22">root</text></g><g class="tag" data-word="hay" transform="translate(120,372)"><rect width="55" height="34" rx="5"/><text x="11" y="22">hay</text></g><g class="tag" data-word="straw" transform="translate(400,372)"><rect width="63" height="34" rx="5"/><text x="11" y="22">straw</text></g><g class="tag" data-word="reed" transform="translate(680,372)"><rect width="55" height="34" rx="5"/><text x="11" y="22">reed</text></g><g class="tag" data-word="thorn" transform="translate(120,618)"><rect width="63" height="34" rx="5"/><text x="11" y="22">thorn</text></g><g class="tag" data-word="weed" transform="translate(400,618)"><rect width="55" height="34" rx="5"/><text x="11" y="22">weed</text></g><g class="tag" data-word="grass" transform="translate(950,372)"><rect width="63" height="34" rx="5"/><text x="11" y="22">grass</text></g><g class="tag" data-word="meadow" transform="translate(680,618)"><rect width="71" height="34" rx="5"/><text x="11" y="22">meadow</text></g><g class="tag" data-word="lawn" transform="translate(950,618)"><rect width="55" height="34" rx="5"/><text x="11" y="22">lawn</text></g><g class="tag" data-word="olive" transform="translate(770,122)"><rect width="63" height="34" rx="5"/><text x="11" y="22">olive</text></g><g class="tag" data-word="pine" transform="translate(1000,122)"><rect width="55" height="34" rx="5"/><text x="11" y="22">pine</text></g>
 <g font-size="10">
   <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
   <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
@@ -266,7 +265,7 @@ function prepareBlankSvg(src,prefix,hints){
     r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
     const t=document.createElementNS(NS,'text');
     t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
-    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
     t.textContent=hint;
     g.appendChild(tip); g.appendChild(r); g.appendChild(t);
     tag.parentNode.replaceChild(g,tag);
@@ -298,7 +297,7 @@ function positionBlankInput(){
   const r=activeBlankSlot.getBoundingClientRect();
   inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
   inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
-  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
 }
 function restoreBlankValues(){
   document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
@@ -348,6 +347,8 @@ bindBlankFill();
   restoreBlankValues();
 })();
 /* BLANK_FILL_INIT_END */
+
+
 
 </script>
 </body>

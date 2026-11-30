@@ -28,7 +28,7 @@ CSS = """<style id="blankFillStyle">
 .btn.mini{padding:4px 9px;font-size:12px}
 .blank-scene{margin-top:0;scroll-margin-top:150px}
 .blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
-.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
 .blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
 .blank-tag:hover text{fill:#6a5a9c}
 .scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
@@ -86,7 +86,7 @@ function prepareBlankSvg(src,prefix,hints){
     r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
     const t=document.createElementNS(NS,'text');
     t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
-    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
     t.textContent=hint;
     g.appendChild(tip); g.appendChild(r); g.appendChild(t);
     tag.parentNode.replaceChild(g,tag);
@@ -118,7 +118,7 @@ function positionBlankInput(){
   const r=activeBlankSlot.getBoundingClientRect();
   inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
   inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
-  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
 }
 function restoreBlankValues(){
   document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{

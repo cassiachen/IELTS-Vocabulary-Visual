@@ -33,7 +33,7 @@ h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var
 .tag{cursor:pointer}
 .tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
 .tag:hover rect,.tag.sel rect{fill:#1d6a86;stroke:#1d6a86}
-.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag text{fill:#17222d;font-size:15px;font-weight:600}
 .tag:hover text,.tag.sel text{fill:#fff}
 .leader{stroke:#8e9aa4;stroke-width:1;fill:none}
 .drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
 .btn.mini{padding:4px 9px;font-size:12px}
 .blank-scene{margin-top:0;scroll-margin-top:150px}
 .blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
-.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
 .blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
 .blank-tag:hover text{fill:#6a5a9c}
 .scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
@@ -132,12 +132,12 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
             <circle cx="186" cy="148" r="2.5"/><circle cx="492" cy="156" r="2.5"/><circle cx="602" cy="112" r="2.5"/>
             <circle cx="190" cy="218" r="2.5"/><circle cx="820" cy="198" r="2.5"/><circle cx="1040" cy="236" r="2.5"/>
           </g>
-          <g class="tag" data-word="pacific" transform="translate(54,108)"><rect width="88" height="30" rx="5"/><text x="10" y="19">pacific</text></g>
-          <g class="tag" data-word="Atlantic" transform="translate(424,112)"><rect width="96" height="30" rx="5"/><text x="10" y="19">Atlantic</text></g>
-          <g class="tag" data-word="Mediterranean" transform="translate(552,70)"><rect width="132" height="30" rx="5"/><text x="10" y="19">Mediterranean</text></g>
-          <g class="tag" data-word="ocean" transform="translate(58,218)"><rect width="82" height="30" rx="5"/><text x="10" y="19">ocean</text></g>
-          <g class="tag" data-word="navigation" transform="translate(704,214)"><rect width="120" height="30" rx="5"/><text x="10" y="19">navigation</text></g>
-          <g class="tag" data-word="marine" transform="translate(930,250)"><rect width="80" height="30" rx="5"/><text x="10" y="19">marine</text></g>
+          <g class="tag" data-word="pacific" transform="translate(54,108)"><rect width="96" height="34" rx="5"/><text x="11" y="22">pacific</text></g>
+          <g class="tag" data-word="Atlantic" transform="translate(424,112)"><rect width="105" height="34" rx="5"/><text x="11" y="22">Atlantic</text></g>
+          <g class="tag" data-word="Mediterranean" transform="translate(552,70)"><rect width="145" height="34" rx="5"/><text x="11" y="22">Mediterranean</text></g>
+          <g class="tag" data-word="ocean" transform="translate(58,218)"><rect width="90" height="34" rx="5"/><text x="11" y="22">ocean</text></g>
+          <g class="tag" data-word="navigation" transform="translate(704,224)"><rect width="132" height="34" rx="5"/><text x="11" y="22">navigation</text></g>
+          <g class="tag" data-word="marine" transform="translate(930,250)"><rect width="88" height="34" rx="5"/><text x="11" y="22">marine</text></g>
           <g font-size="10" fill="#6c7885">
             <text x="30" y="286">Book words: pacific · Atlantic · Mediterranean · ocean · marine · navigation</text>
             <text x="1080" y="286">Chapter 1 · p.008</text>
@@ -247,21 +247,21 @@ footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);fon
         </g>
 
         <!-- 标签 -->
-        <g class="tag" data-word="Mediterranean" transform="translate(46,62)"><rect width="132" height="30" rx="5"/><text x="10" y="19">Mediterranean</text></g>
-        <g class="tag" data-word="Atlantic" transform="translate(214,62)"><rect width="96" height="30" rx="5"/><text x="10" y="19">Atlantic</text></g>
-        <g class="tag" data-word="pacific" transform="translate(340,62)"><rect width="88" height="30" rx="5"/><text x="10" y="19">pacific</text></g>
-        <g class="tag" data-word="ocean" transform="translate(46,162)"><rect width="82" height="30" rx="5"/><text x="10" y="19">ocean</text></g>
-        <g class="tag" data-word="navigation" transform="translate(240,162)"><rect width="120" height="30" rx="5"/><text x="10" y="19">navigation</text></g>
-        <g class="tag" data-word="gulf" transform="translate(588,182)"><rect width="64" height="30" rx="5"/><text x="10" y="19">gulf</text></g>
-        <g class="tag" data-word="coast" transform="translate(692,182)"><rect width="70" height="30" rx="5"/><text x="10" y="19">coast</text></g>
-        <g class="tag" data-word="tide" transform="translate(452,248)"><rect width="64" height="30" rx="5"/><text x="10" y="19">tide</text></g>
-        <g class="tag" data-word="source" transform="translate(1058,70)"><rect width="80" height="30" rx="5"/><text x="10" y="19">source</text></g>
-        <g class="tag" data-word="stream" transform="translate(1046,212)"><rect width="76" height="30" rx="5"/><text x="10" y="19">stream</text></g>
-        <g class="tag" data-word="brook" transform="translate(832,390)"><rect width="72" height="30" rx="5"/><text x="10" y="19">brook</text></g>
-        <g class="tag" data-word="marine" transform="translate(46,488)"><rect width="80" height="30" rx="5"/><text x="10" y="19">marine</text></g>
-        <g class="tag" data-word="current" transform="translate(46,608)"><rect width="84" height="30" rx="5"/><text x="10" y="19">current</text></g>
-        <g class="tag" data-word="beach" transform="translate(480,692)"><rect width="76" height="30" rx="5"/><text x="10" y="19">beach</text></g>
-        <g class="tag" data-word="shore" transform="translate(742,692)"><rect width="72" height="30" rx="5"/><text x="10" y="19">shore</text></g>
+        <g class="tag" data-word="Mediterranean" transform="translate(46,62)"><rect width="145" height="34" rx="5"/><text x="11" y="22">Mediterranean</text></g>
+        <g class="tag" data-word="Atlantic" transform="translate(214,62)"><rect width="105" height="34" rx="5"/><text x="11" y="22">Atlantic</text></g>
+        <g class="tag" data-word="pacific" transform="translate(340,62)"><rect width="96" height="34" rx="5"/><text x="11" y="22">pacific</text></g>
+        <g class="tag" data-word="ocean" transform="translate(46,162)"><rect width="90" height="34" rx="5"/><text x="11" y="22">ocean</text></g>
+        <g class="tag" data-word="navigation" transform="translate(240,162)"><rect width="132" height="34" rx="5"/><text x="11" y="22">navigation</text></g>
+        <g class="tag" data-word="gulf" transform="translate(588,182)"><rect width="70" height="34" rx="5"/><text x="11" y="22">gulf</text></g>
+        <g class="tag" data-word="coast" transform="translate(692,182)"><rect width="77" height="34" rx="5"/><text x="11" y="22">coast</text></g>
+        <g class="tag" data-word="tide" transform="translate(452,248)"><rect width="70" height="34" rx="5"/><text x="11" y="22">tide</text></g>
+        <g class="tag" data-word="source" transform="translate(1058,70)"><rect width="88" height="34" rx="5"/><text x="11" y="22">source</text></g>
+        <g class="tag" data-word="stream" transform="translate(1046,212)"><rect width="83" height="34" rx="5"/><text x="11" y="22">stream</text></g>
+        <g class="tag" data-word="brook" transform="translate(832,390)"><rect width="79" height="34" rx="5"/><text x="11" y="22">brook</text></g>
+        <g class="tag" data-word="marine" transform="translate(46,488)"><rect width="88" height="34" rx="5"/><text x="11" y="22">marine</text></g>
+        <g class="tag" data-word="current" transform="translate(46,608)"><rect width="92" height="34" rx="5"/><text x="11" y="22">current</text></g>
+        <g class="tag" data-word="beach" transform="translate(480,692)"><rect width="83" height="34" rx="5"/><text x="11" y="22">beach</text></g>
+        <g class="tag" data-word="shore" transform="translate(742,692)"><rect width="79" height="34" rx="5"/><text x="11" y="22">shore</text></g>
 
         <g font-size="10" fill="#6c7885">
           <path d="M36 750h30" stroke="#2f7fa5" stroke-width="2"/><text x="74" y="753">洋流方向</text>
@@ -408,7 +408,7 @@ function prepareBlankSvg(src,prefix,hints){
     r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
     const t=document.createElementNS(NS,'text');
     t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
-    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
     t.textContent=hint;
     g.appendChild(tip); g.appendChild(r); g.appendChild(t);
     tag.parentNode.replaceChild(g,tag);
@@ -440,7 +440,7 @@ function positionBlankInput(){
   const r=activeBlankSlot.getBoundingClientRect();
   inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
   inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
-  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
 }
 function restoreBlankValues(){
   document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
@@ -490,6 +490,8 @@ bindBlankFill();
   restoreBlankValues();
 })();
 /* BLANK_FILL_INIT_END */
+
+
 
 
 
