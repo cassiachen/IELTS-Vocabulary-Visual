@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 6</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:13px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:11px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 2 植物研究 · 词群 6 · 树木与草地（原书 p.026）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Trees and Grassland</div>
+      <h1>树木与草地</h1>
+      <p>画面是一张树木与草地的剖面图。上排是树木结构：露出年轮的树干、带叶的粗大分枝、主根与须根组成的根系、结深色果实的橄榄树和层叠针叶冠的松树。中排是草与草料：捆扎的干草垛、散落的稻草、水边长穗的芦苇和成片生长的草。下排是草地与杂草：带尖刺的荆棘、叶形宽大的杂草、开满野花的牧场和修剪整齐的草坪。</p>
+      <div class="goals"><div class="goal"><b>树木结构</b><span>trunk / bough / root / olive / pine</span></div>
+        <div class="goal"><b>草与草料</b><span>hay / straw / reed / grass</span></div>
+        <div class="goal"><b>草地与杂草</b><span>thorn / weed / meadow / lawn</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="树木与草地场景图，含13个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf3ea"/><stop offset="1" stop-color="#faf6ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="soil2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b09a72"/><stop offset="1" stop-color="#7d6849"/></linearGradient><linearGradient id="field" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9c9a0"/><stop offset="1" stop-color="#b9a274"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<text x="40" y="42" font-size="13" fill="#6f8f78" font-weight="600">树木与草地</text>
+<path d="M138 37H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="96" font-size="13" fill="#6f8f78" font-weight="600">树木结构</text>
+<path d="M138 91H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(110,202)"><rect x="-22" y="-34" width="44" height="70" rx="6" fill="#a07e56" stroke="#7d6849" stroke-width="2"/><ellipse cx="0" cy="-34" rx="22" ry="9" fill="#c9a87a" stroke="#7d6849" stroke-width="2"/><ellipse cx="0" cy="-34" rx="7" ry="2" fill="none" stroke="#8a7355" stroke-width="1.2"/><ellipse cx="0" cy="-34" rx="13" ry="5" fill="none" stroke="#8a7355" stroke-width="1.2"/><ellipse cx="0" cy="-34" rx="18" ry="7" fill="none" stroke="#8a7355" stroke-width="1.2"/><g stroke="#8a7355" stroke-width="1.5" opacity=".7"><path d="M-14 -20v46M14 -20v46M-6 -18v44"/></g></g>
+<g transform="translate(345,202)"><path d="M-38 26Q-8 18 34 -20" fill="none" stroke="#7a5f45" stroke-width="11" stroke-linecap="round"/><g stroke="#7a5f45" stroke-width="4" fill="none" stroke-linecap="round"><path d="M-18 14q-6 -14 -16 -18M6 -2q2 -14 14 -18M22 -12q-2 -10 -10 -14"/></g><g fill="#8fbf84" stroke="#6f9a6d" stroke-width="1"><ellipse cx="-34" cy="-4" rx="11" ry="6" transform="rotate(-25 -34 -4)"/><ellipse cx="20" cy="-20" rx="11" ry="6" transform="rotate(-25 20 -20)"/><ellipse cx="12" cy="-26" rx="11" ry="6" transform="rotate(-25 12 -26)"/><ellipse cx="-4" cy="4" rx="11" ry="6" transform="rotate(-25 -4 4)"/></g></g>
+<g transform="translate(580,200)"><path d="M0 -30v26" stroke="#7a5f45" stroke-width="8" stroke-linecap="round"/><g fill="none" stroke="#a07e56" stroke-width="4" stroke-linecap="round"><path d="M0 -6q-18 6 -30 28M0 -6q18 6 30 28M0 -2q-8 14 -10 30M0 -2q8 14 10 30"/></g><g fill="none" stroke="#c9a87a" stroke-width="1.5"><path d="M-20 14q-8 2 -12 10M-26 22q-4 4 -6 10M20 14q8 2 12 10M26 22q4 4 6 10"/></g><path d="M-42 36Q0 30 42 36" fill="none" stroke="#b09a72" stroke-width="2"/></g>
+<g transform="translate(820,200)"><path d="M0 40V2" stroke="#8a7355" stroke-width="7" stroke-linecap="round"/><circle cx="-18" cy="-14" r="22" fill="#9dbb8c" stroke="#7f9a6d" stroke-width="1.5"/><circle cx="18" cy="-14" r="22" fill="#a7c297" stroke="#7f9a6d" stroke-width="1.5"/><circle cx="0" cy="-28" r="20" fill="#9dbb8c" stroke="#7f9a6d" stroke-width="1.5"/><g fill="#6f8a4a" stroke="#5c7440" stroke-width="1"><ellipse cx="-22" cy="-20" rx="5" ry="7"/><ellipse cx="-10" cy="-8" rx="5" ry="7"/><ellipse cx="14" cy="-22" rx="5" ry="7"/><ellipse cx="26" cy="-10" rx="5" ry="7"/><ellipse cx="2" cy="-32" rx="5" ry="7"/><ellipse cx="-2" cy="-18" rx="5" ry="7"/></g></g>
+<g transform="translate(1050,200)"><path d="M0 44V-30" stroke="#7a5f45" stroke-width="7" stroke-linecap="round"/><g fill="#4f8a5c" stroke="#3f7049" stroke-width="1.5"><path d="M0 -34l-18 24h36z"/><path d="M0 -18l-24 28h48z"/><path d="M0 -2l-30 32h60z"/></g></g>
+<rect x="0" y="300" width="1200" height="2" fill="#e2e9dc"/>
+<text x="40" y="356" font-size="13" fill="#6f8f78" font-weight="600">草与草料</text>
+<path d="M138 351H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(180,452)"><ellipse cx="0" cy="8" rx="42" ry="26" fill="#d9c27a" stroke="#b09a5f" stroke-width="2"/><g fill="none" stroke="#b09a5f" stroke-width="1.5"><path d="M-34 8q0 -14 68 0" fill="none"/><path d="M-24 6q0 -14 48 0" fill="none"/><path d="M-14 4q0 -14 28 0" fill="none"/><path d="M-4 2q0 -14 8 0" fill="none"/><path d="M--6 0q0 -14 -12 0" fill="none"/><path d="M--16 -2q0 -14 -32 0" fill="none"/></g><g stroke="#a07e56" stroke-width="3"><path d="M-16 -4v24M16 -4v24"/></g><g stroke="#b09a5f" stroke-width="1.5"><path d="M-34 -8l-8 -8M-20 -14l-6 -10M24 -10l8 -10M36 -2l10 -6"/></g></g>
+<g transform="translate(460,452)"><g stroke="#c9a95c" stroke-width="3.5" stroke-linecap="round"><path d="M-36 18L-4 -18M-24 24L14 -14M-8 26L30 -10M8 24L40 -4"/></g><g stroke="#b9953f" stroke-width="2"><path d="M-36 18l-6 4M-24 24l-6 4M-8 26l-6 4M8 24l-6 4"/></g><path d="M-40 30Q0 24 40 30" fill="none" stroke="#b09a72" stroke-width="2"/></g>
+<g transform="translate(740,450)"><path d="M-42 32Q0 28 42 32" fill="none" stroke="#8fb9cf" stroke-width="3"/><g stroke="#7f9a5c" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M-24 32V-8"/><path d="M-8 32V-20"/><path d="M10 32V-12"/><path d="M26 32V-4"/></g><g fill="#9c7a52"><ellipse cx="-24" cy="-14" rx="5" ry="9"/><ellipse cx="-8" cy="-26" rx="5" ry="9"/><ellipse cx="10" cy="-18" rx="5" ry="9"/><ellipse cx="26" cy="-10" rx="5" ry="9"/></g><g fill="#7fae70"><path d="M-18 20q-12 -6 -16 -2q8 8 16 2zM18 22q12 -6 16 -2q-8 8 -16 2z"/></g></g>
+<g transform="translate(1010,452)"><path d="M-42 32Q0 26 42 32" fill="none" stroke="#7d6849" stroke-width="2"/><g stroke="#6f9a6d" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M-32 30q-4 -11 -6 -22"/><path d="M-20 30q-4 -11 -6 -22"/><path d="M-8 30q-4 -11 -6 -22"/><path d="M4 30q-4 -11 -6 -22"/><path d="M16 30q-4 -11 -6 -22"/><path d="M28 30q-4 -11 -6 -22"/><path d="M38 30q-4 -10 -6 -20"/></g></g>
+<rect x="0" y="560" width="1200" height="200" fill="url(#soil2)" opacity=".35"/>
+<path d="M0 560H1200" stroke="#c9b48a" stroke-width="2"/>
+<text x="40" y="600" font-size="13" fill="#6f8f78" font-weight="600">草地与杂草</text>
+<path d="M165 595H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(180,656)"><path d="M-36 26Q-10 14 34 -22" fill="none" stroke="#7a5f45" stroke-width="6" stroke-linecap="round"/><g fill="#8a7355" stroke="#6b5740" stroke-width="1"><path d="M-28 18l4 -12l4 12z" transform="rotate(-30 -28 18)"/><path d="M-14 12l4 -12l4 12z" transform="rotate(30 -14 12)"/><path d="M0 2l4 -12l4 12z" transform="rotate(-30 0 2)"/><path d="M14 -6l4 -12l4 12z" transform="rotate(30 14 -6)"/><path d="M26 -14l4 -12l4 12z" transform="rotate(-30 26 -14)"/></g><g fill="#d98fa0"><circle cx="-20" cy="10" r="3"/><circle cx="20" cy="-10" r="3"/></g></g>
+<g transform="translate(460,656)"><path d="M-42 32Q0 26 42 32" fill="none" stroke="#b09a72" stroke-width="2"/><g stroke="#6f9a6d" stroke-width="2.5" fill="none"><path d="M-24 30V4M8 30V-2M28 30V8"/></g><g fill="#7fae70" stroke="#6f9a6d" stroke-width="1"><path d="M-24 12q-14 -8 -18 -2q10 10 18 2z"/><path d="M-24 12q14 -8 18 -2q-10 10 -18 2z"/><path d="M-24 22q-14 -8 -18 -2q10 10 18 2z"/><path d="M-24 22q14 -8 18 -2q-10 10 -18 2z"/><path d="M8 6q-14 -8 -18 -2q10 10 18 2z"/><path d="M8 6q14 -8 18 -2q-10 10 -18 2z"/><path d="M8 18q-14 -8 -18 -2q10 10 18 2z"/><path d="M8 18q14 -8 18 -2q-10 10 -18 2z"/><path d="M28 16q-14 -8 -18 -2q10 10 18 2z"/><path d="M28 16q14 -8 18 -2q-10 10 -18 2z"/><path d="M28 26q-14 -8 -18 -2q10 10 18 2z"/><path d="M28 26q14 -8 18 -2q-10 10 -18 2z"/></g></g>
+<g transform="translate(740,656)"><path d="M-46 34Q0 24 46 34" fill="none" stroke="#8fbf84" stroke-width="3"/><g stroke="#7fae70" stroke-width="2" fill="none"><path d="M-38 32l-3 -10M-38 32l3 -10"/><path d="M-26 32l-3 -10M-26 32l3 -10"/><path d="M-14 32l-3 -10M-14 32l3 -10"/><path d="M0 32l-3 -10M0 32l3 -10"/><path d="M14 32l-3 -10M14 32l3 -10"/><path d="M26 32l-3 -10M26 32l3 -10"/><path d="M38 32l-3 -10M38 32l3 -10"/></g><g fill="#d98fa0"><circle cx="-28" cy="16" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="32" cy="18" r="3"/></g><g fill="#f2c45c"><circle cx="-10" cy="18" r="2.5"/><circle cx="22" cy="14" r="2.5"/></g></g>
+<g transform="translate(1010,656)"><path d="M-44 26Q0 20 44 26L44 34H-44z" fill="#a7c297"/><path d="M-44 26Q0 20 44 26" fill="none" stroke="#7f9a6d" stroke-width="2"/><g stroke="#8fbf84" stroke-width="1.5"><path d="M-40 28l-2 4M-40 28l2 4"/><path d="M-32 28l-2 4M-32 28l2 4"/><path d="M-24 28l-2 4M-24 28l2 4"/><path d="M-16 28l-2 4M-16 28l2 4"/><path d="M-8 28l-2 4M-8 28l2 4"/><path d="M0 28l-2 4M0 28l2 4"/><path d="M8 28l-2 4M8 28l2 4"/><path d="M16 28l-2 4M16 28l2 4"/><path d="M24 28l-2 4M24 28l2 4"/><path d="M32 28l-2 4M32 28l2 4"/><path d="M40 28l-2 4M40 28l2 4"/></g><rect x="-46" y="34" width="92" height="5" rx="2" fill="#c9b48a"/></g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M89 152L110 166"/><path class="leader" d="M324 152L345 178"/><path class="leader" d="M555 152L580 162"/><path class="leader" d="M145 402L180 426"/><path class="leader" d="M429 402L460 434"/><path class="leader" d="M705 402L740 408"/><path class="leader" d="M149 648L180 636"/><path class="leader" d="M425 648L460 632"/><path class="leader" d="M979 402L1010 434"/><path class="leader" d="M712 648L740 636"/><path class="leader" d="M975 648L1010 640"/><path class="leader" d="M799 152L820 172"/><path class="leader" d="M1025 152L1050 158"/></g><g fill="#8e9aa4"><circle cx="110" cy="166" r="2.5"/><circle cx="345" cy="178" r="2.5"/><circle cx="580" cy="162" r="2.5"/><circle cx="180" cy="426" r="2.5"/><circle cx="460" cy="434" r="2.5"/><circle cx="740" cy="408" r="2.5"/><circle cx="180" cy="636" r="2.5"/><circle cx="460" cy="632" r="2.5"/><circle cx="1010" cy="434" r="2.5"/><circle cx="740" cy="636" r="2.5"/><circle cx="1010" cy="640" r="2.5"/><circle cx="820" cy="172" r="2.5"/><circle cx="1050" cy="158" r="2.5"/></g>
+<g class="tag" data-word="trunk" transform="translate(60,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">trunk</text></g><g class="tag" data-word="bough" transform="translate(295,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">bough</text></g><g class="tag" data-word="root" transform="translate(530,122)"><rect width="50" height="30" rx="5"/><text x="10" y="19">root</text></g><g class="tag" data-word="hay" transform="translate(120,372)"><rect width="50" height="30" rx="5"/><text x="10" y="19">hay</text></g><g class="tag" data-word="straw" transform="translate(400,372)"><rect width="58" height="30" rx="5"/><text x="10" y="19">straw</text></g><g class="tag" data-word="reed" transform="translate(680,372)"><rect width="50" height="30" rx="5"/><text x="10" y="19">reed</text></g><g class="tag" data-word="thorn" transform="translate(120,618)"><rect width="58" height="30" rx="5"/><text x="10" y="19">thorn</text></g><g class="tag" data-word="weed" transform="translate(400,618)"><rect width="50" height="30" rx="5"/><text x="10" y="19">weed</text></g><g class="tag" data-word="grass" transform="translate(950,372)"><rect width="58" height="30" rx="5"/><text x="10" y="19">grass</text></g><g class="tag" data-word="meadow" transform="translate(680,618)"><rect width="65" height="30" rx="5"/><text x="10" y="19">meadow</text></g><g class="tag" data-word="lawn" transform="translate(950,618)"><rect width="50" height="30" rx="5"/><text x="10" y="19">lawn</text></g><g class="tag" data-word="olive" transform="translate(770,122)"><rect width="58" height="30" rx="5"/><text x="10" y="19">olive</text></g><g class="tag" data-word="pine" transform="translate(1000,122)"><rect width="50" height="30" rx="5"/><text x="10" y="19">pine</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">树木与草地 · 树木结构 / 草与草料 / 草地杂草</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.26</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。上排依次对应 trunk、bough、root、olive、pine；中排依次对应 hay、straw、reed、grass；下排依次对应 thorn、weed、meadow、lawn。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">框内是中文提示，图中不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"trunk",ipa:"/trʌŋk/",pos:"n.",cn:"树干；躯干；大箱子",scene:"上排左端露出年轮的树干剖面",
+ rel:{s:["stem 茎"],a:[],d:["trunked adj. 有树干的"],r:["branch 树枝","root 根","tree 树","bark 树皮"],c:["trunk 指树的主干；bough 指从主干分出的大枝"]},
+ co:[["tree trunk","树干","The tree trunk is very thick."],["trunk of a tree","树的躯干","The trunk of a tree stores water."],["a trunk of clothes","一大箱衣服","He carried a trunk of clothes."]],
+ ie:{r:[["The trunk supports the branches.","树干支撑树枝。"],["A bird nested in the trunk.","一只鸟在树干上筑巢。"]],w:[["The trunk was measured by the team.","团队测量了树干。"],["Damage to the trunk weakens the tree.","树干受损会削弱树木。"]],s:[["It's a big trunk.","这是个大树干。"],["Look at the trunk.","看那树干。"]]}},
+{w:"bough",ipa:"/baʊ/",pos:"n.",cn:"大树枝",scene:"上排带叶的粗大分枝",
+ rel:{s:["branch 树枝","limb 大枝"],a:[],d:[],r:["tree 树","trunk 树干","leaf 叶","nest 鸟巢"],c:["bough 指从树干分出的粗大树枝；twig 指细小的嫩枝"]},
+ co:[["a bough of","一根大树枝","A bough of the oak broke."],["on the bough","在树枝上","A bird sat on the bough."],["lower bough","下层树枝","The lower boughs touch the ground."]],
+ ie:{r:[["A bird sang on the bough.","一只鸟在树枝上歌唱。"],["The heavy bough bent down.","粗重的树枝弯了下来。"]],w:[["The team counted the main boughs.","团队数了主要树枝。"],["A bough broke in the storm.","一根大树枝在暴风雨中断了。"]],s:[["It's a big bough.","这是根大树枝。"],["On a bough.","在大树枝上。"]]}},
+{w:"root",ipa:"/ruːt/",pos:"n. v.",cn:"根；（使）生根",scene:"上排主根与须根组成的根系",
+ rel:{s:[],a:[],d:["rooted adj. 生根的"],r:["tree 树","stem 茎","soil 土壤","plant 植物"],c:["root 指植物的根；rhizome 指地下根茎"]},
+ co:[["take root","生根","The plant took root quickly."],["root system","根系","The root system is extensive."],["root in","扎根于","The idea is rooted in tradition."]],
+ ie:{r:[["The roots draw water from the soil.","根从土壤中吸水。"],["The plant took root in spring.","这植物春天生了根。"]],w:[["The study examined root growth.","研究检查了根系生长。"],["Deep roots help plants survive drought.","深根帮助植物耐旱。"]],s:[["It has deep roots.","它根扎得很深。"],["It took root.","它生根了。"]]}},
+{w:"hay",ipa:"/heɪ/",pos:"n.",cn:"干草",scene:"中排左端捆扎好的干草垛",
+ rel:{s:["straw 稻草"],a:[],d:[],r:["grass 草","cattle 牛","feed 饲料","barn 谷仓"],c:["hay 指晒干储存的牧草，用作饲料；straw 指脱粒后的稻草茎秆"]},
+ co:[["bale of hay","一捆干草","A bale of hay sat in the barn."],["make hay","晒制干草","Farmers make hay in summer."],["hay field","干草地","The hay field was cut."]],
+ ie:{r:[["The cattle eat hay in winter.","牛冬天吃干草。"],["Hay is stored in the barn.","干草储存在谷仓里。"]],w:[["The farm produces hay for feed.","农场生产干草作饲料。"],["Wet hay can catch fire.","潮湿的干草可能起火。"]],s:[["I fed the horse hay.","我给马喂干草。"],["It smells of hay.","有股干草味。"]]}},
+{w:"straw",ipa:"/strɔː/",pos:"n.",cn:"稻草，麦秆；吸管",scene:"中排散落的稻草茎秆",
+ rel:{s:["hay 干草"],a:[],d:["strawberry n. 草莓"],r:["wheat 小麦","grain 谷物","drinking 饮用","stalk 茎秆"],c:["straw 指脱粒后的秸秆，也指喝饮料的吸管；hay 指晒干的牧草"]},
+ co:[["a straw hat","草帽","He wore a straw hat."],["drink through a straw","用吸管喝","She drank through a straw."],["straw bale","草捆","The straw bales were stacked."]],
+ ie:{r:[["The children played in the straw.","孩子们在稻草里玩。"],["She sipped water through a straw.","她用吸管喝水。"]],w:[["The straw is used as bedding.","稻草被用作垫料。"],["Straw hats are popular in summer.","草帽夏天很流行。"]],s:[["Pass me a straw.","递给我一根吸管。"],["It's made of straw.","是稻草做的。"]]}},
+{w:"reed",ipa:"/riːd/",pos:"n.",cn:"芦苇",scene:"中排水边长穗的芦苇",
+ rel:{s:[],a:[],d:["reedy adj. 芦苇丛生的"],r:["water 水","grass 草","stem 茎","wetland 湿地"],c:["reed 指水边生长的芦苇；straw 指干枯的作物茎秆"]},
+ co:[["reed bed","芦苇床","The wetland has a reed bed."],["reeds by the river","河边芦苇","Reeds grow by the river."],["reed mat","苇席","They sleep on a reed mat."]],
+ ie:{r:[["Reeds grow along the riverbank.","芦苇沿河岸生长。"],["Birds hide among the reeds.","鸟儿藏在芦苇丛中。"]],w:[["The survey recorded the reeds.","调查记录了芦苇。"],["Reeds filter water naturally.","芦苇自然净化水质。"]],s:[["There are reeds there.","那里有芦苇。"],["It grows by the reeds.","它长在芦苇旁。"]]}},
+{w:"thorn",ipa:"/θɔːn/",pos:"n.",cn:"刺，棘刺；荆棘",scene:"下排带尖刺的荆棘枝条",
+ rel:{s:["prickle 刺"],a:[],d:["thorny adj. 多刺的"],r:["rose 玫瑰","plant 植物","sharp 锋利的","bush 灌木"],c:["thorn 指植物茎上的硬刺；prickle 指较细小的皮刺"]},
+ co:[["rose thorn","玫瑰刺","The rose has sharp thorns."],["a thorn in the flesh","眼中钉","The delay was a thorn in the flesh."],["thorn bush","荆棘丛","A thorn bush blocked the path."]],
+ ie:{r:[["The bush is covered in thorns.","这灌木长满刺。"],["A thorn pricked her finger.","一根刺扎了她的手指。"]],w:[["The plant protects itself with thorns.","这种植物用刺保护自己。"],["Thorns deter grazing animals.","刺阻止动物啃食。"]],s:[["Mind the thorns.","小心刺。"],["It has thorns.","它有刺。"]]}},
+{w:"weed",ipa:"/wiːd/",pos:"n. v.",cn:"杂草，野草；除杂草",scene:"下排叶形宽、杂乱生长的杂草",
+ rel:{s:["wild plant 野草"],a:[],d:["weeding n. 除草"],r:["grass 草","garden 花园","crop 作物","remove 清除"],c:["weed 指不需要的杂草；grass 泛指禾草"]},
+ co:[["pull out weeds","拔草","She pulled out the weeds."],["weed the garden","给花园除草","He weeds the garden on weekends."],["weed killer","除草剂","The farmer used weed killer."]],
+ ie:{r:[["Weeds grew among the crops.","杂草长在作物间。"],["The garden is full of weeds.","花园里满是杂草。"]],w:[["The team removed the weeds by hand.","团队手工除草。"],["Weeds compete with crops for nutrients.","杂草与作物争夺养分。"]],s:[["I pulled the weeds.","我拔了草。"],["There are too many weeds.","杂草太多了。"]]}},
+{w:"grass",ipa:"/ɡrɑːs/",pos:"n.",cn:"草；草地",scene:"中排右端成片生长的草",
+ rel:{s:["turf 草皮"],a:[],d:["grassy adj. 长满草的"],r:["lawn 草坪","meadow 草地","field 原野","plant 植物"],c:["grass 指禾草及草地；lawn 指修剪整齐的草坪"]},
+ co:[["green grass","绿草","The grass is green after the rain."],["grass field","草地","The children ran on the grass field."],["cut the grass","割草","He cuts the grass each week."]],
+ ie:{r:[["Cattle graze on the grass.","牛在草地上吃草。"],["The grass is wet with dew.","草上沾着露水。"]],w:[["The study measured grass growth.","研究测量了草的生长。"],["Grass covers most of the field.","草覆盖了大部分田地。"]],s:[["Sit on the grass.","坐在草地上。"],["The grass is green.","草是绿的。"]]}},
+{w:"meadow",ipa:"/ˈmedəʊ/",pos:"n.",cn:"草地；牧场",scene:"下排开满野花的开阔牧场",
+ rel:{s:["field 原野"],a:[],d:[],r:["grass 草","flower 花","cattle 牛","pasture 牧场"],c:["meadow 指种草用于干草或放牧的草地；lawn 指人工修剪的草坪"]},
+ co:[["wildflower meadow","野花草甸","The meadow is full of wildflowers."],["in the meadow","在草地上","Sheep graze in the meadow."],["meadow grass","牧草","Meadow grass grows thickly."]],
+ ie:{r:[["Cows graze in the meadow.","牛在牧场吃草。"],["The meadow is bright with flowers.","草地上开满鲜花。"]],w:[["The report surveys the meadow.","报告调查了这片草地。"],["Meadows support many insects.","草地供养许多昆虫。"]],s:[["We walked in the meadow.","我们在草地上散步。"],["It's a lovely meadow.","这是片漂亮的草地。"]]}},
+{w:"lawn",ipa:"/lɔːn/",pos:"n.",cn:"草地，草坪",scene:"下排修剪整齐的草坪",
+ rel:{s:["turf 草皮"],a:[],d:[],r:["grass 草","garden 花园","mower 割草机","yard 院子"],c:["lawn 指人工种植并修剪的草坪；meadow 指自然草地"]},
+ co:[["lawn mower","割草机","He uses a lawn mower."],["on the lawn","在草坪上","The kids played on the lawn."],["water the lawn","给草坪浇水","They water the lawn in the evening."]],
+ ie:{r:[["The lawn needs mowing.","草坪需要修剪。"],["Children played on the lawn.","孩子们在草坪上玩。"]],w:[["The lawn was watered early.","草坪一早浇过水。"],["A neat lawn adds value.","整洁的草坪增值。"]],s:[["Mow the lawn, please.","请修剪草坪。"],["It's a big lawn.","这是片大草坪。"]]}},
+{w:"olive",ipa:"/ˈɒlɪv/",pos:"n.",cn:"橄榄；橄榄树",scene:"上排结深色果实的橄榄树",
+ rel:{s:[],a:[],d:[],r:["tree 树","fruit 果实","oil 油","Mediterranean 地中海"],c:["olive 指橄榄或其树；olive oil 指橄榄油"]},
+ co:[["olive tree","橄榄树","An olive tree grows in the yard."],["olive oil","橄榄油","She cooks with olive oil."],["green olive","青橄榄","He ate a green olive."]],
+ ie:{r:[["Olive trees grow in warm regions.","橄榄树生长在温暖地区。"],["The olives are ripe in autumn.","橄榄秋天成熟。"]],w:[["The region produces olive oil.","该地区生产橄榄油。"],["Olive trees tolerate dry soil.","橄榄树耐旱。"]],s:[["I like olives.","我喜欢橄榄。"],["It's an olive tree.","这是棵橄榄树。"]]}},
+{w:"pine",ipa:"/paɪn/",pos:"n.",cn:"松树；松木",scene:"上排右端层叠针叶冠的松树",
+ rel:{s:[],a:[],d:["pinewood n. 松木"],r:["tree 树","forest 森林","wood 木材","needle 针叶"],c:["pine 指松树或其木材；fir 指冷杉，树形更尖"]},
+ co:[["pine tree","松树","A pine tree stands on the hill."],["pine wood","松木","The table is made of pine wood."],["pine forest","松林","The pine forest is dense."]],
+ ie:{r:[["Pine trees keep their needles in winter.","松树冬天不落针叶。"],["The pine wood smells fresh.","松木闻起来清新。"]],w:[["The furniture is made of pine.","家具是松木做的。"],["Pine forests cover the slope.","松林覆盖山坡。"]],s:[["It's a pine.","这是棵松树。"],["I like pine.","我喜欢松木。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'9.5':'11');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(11,Math.min(14,r.height*0.42))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+</script>
+</body>
+</html>
