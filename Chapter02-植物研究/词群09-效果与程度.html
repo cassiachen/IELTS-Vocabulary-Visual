@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 9</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:15px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 2 植物研究 · 词群 9 · 效果与程度（原书 p.029）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Effects and Degrees</div>
+      <h1>效果与程度</h1>
+      <p>画面是一张效果与程度场景图。上排是破坏与结果：地基被掏空的柱子、恐龙骨架与消失标记、重复几何花纹、箭头指向果实的结果、撞击中心的涟漪。中排是性质与评价：四季循环、装气泡的烧瓶、带上箭头的对勾、结满果实的树、命中靶心的箭。下排是程度与规模：沙漏、堆叠的一摞、巨大石块、扩大的同心圆、满格刻度条、仅一格的刻度条、曲线峰值顶点。</p>
+      <div class="goals"><div class="goal"><b>破坏与结果</b><span>undermine / extinction / pattern / outcome / impact</span></div>
+        <div class="goal"><b>性质与评价</b><span>seasonal / experimental / favourable / productive / effective</span></div>
+        <div class="goal"><b>程度与规模</b><span>efficient / considerable / massive / immense / maximal / minimal / optimal</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="效果与程度场景图，含17个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf3ea"/><stop offset="1" stop-color="#faf6ea"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="peakbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef5f8"/><stop offset="1" stop-color="#dfe9f1"/></linearGradient><linearGradient id="resultbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0eadb"/><stop offset="1" stop-color="#dbcaa8"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<text x="40" y="42" font-size="13" fill="#6f8f78" font-weight="600">效果与程度</text>
+<path d="M138 37H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="96" font-size="13" fill="#6f8f78" font-weight="600">破坏与结果</text>
+<path d="M138 91H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(110,210)"><rect x="-18" y="-32" width="36" height="52" rx="3" fill="#cfd6dc" stroke="#7f8a94" stroke-width="2"/><rect x="-26" y="18" width="52" height="8" fill="#b09a72" stroke="#8a7355" stroke-width="1.5"/><path d="M-24 26q8 -12 16 -2q8 8 16 -4q8 -8 16 6z" fill="#b09a72" stroke="#8a7355" stroke-width="1.5"/><g fill="none" stroke="#d05a5a" stroke-width="2"><path d="M-20 20l6 6M20 20l-6 6M0 -28v-8"/></g><path d="M-10 -6l6 6l8 -10" fill="none" stroke="#d05a5a" stroke-width="1.8"/></g>
+<g transform="translate(350,210)"><path d="M-28 24q10 -20 30 -18q18 2 22 18" fill="none" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><g stroke="#8a7355" stroke-width="2" fill="none" stroke-linecap="round"><path d="M-20 12l-6 -12M-8 6v-14M6 6l4 -14M20 12l8 -10"/></g><circle cx="30" cy="-20" r="9" fill="#e2e0d8" stroke="#8a7355" stroke-width="2"/><circle cx="33" cy="-22" r="2" fill="#5b6873"/><path d="M-36 -28l14 14M-22 -28l-14 14" stroke="#d05a5a" stroke-width="2.5" stroke-linecap="round"/></g>
+<g transform="translate(590,210)"><rect x="-36" y="-30" width="72" height="60" rx="4" fill="#f4f8fb" stroke="#8fb9cf" stroke-width="1.5"/><g fill="#c9b4d9" stroke="#8f6fae" stroke-width="1"><circle cx="-22" cy="-16" r="8"/><circle cx="0" cy="-16" r="8"/><circle cx="22" cy="-16" r="8"/><circle cx="-22" cy="12" r="8"/><circle cx="0" cy="12" r="8"/><circle cx="22" cy="12" r="8"/></g><g fill="#a7c297" stroke="#6f9a6d" stroke-width="1"><circle cx="-22" cy="-16" r="3"/><circle cx="0" cy="-16" r="3"/><circle cx="22" cy="-16" r="3"/><circle cx="-22" cy="12" r="3"/><circle cx="0" cy="12" r="3"/><circle cx="22" cy="12" r="3"/></g></g>
+<g transform="translate(830,210)"><path d="M-38 16H8m-8 -7l8 7l-8 7" fill="none" stroke="#6a5a9c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="16" r="16" fill="#e8d7a8" stroke="#b09a5f" stroke-width="2"/><path d="M26 0q4 -10 12 -8q-2 8 -12 8" fill="#7fae70" stroke="#6f9a6d" stroke-width="1"/><path d="M20 16l4 4l8 -9" fill="none" stroke="#6f9a6d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(1070,210)"><circle cx="0" cy="0" r="7" fill="#d05a5a" stroke="#a84242" stroke-width="1.5"/><g fill="none" stroke="#e07a3f" stroke-width="2"><circle cx="0" cy="0" r="16" opacity=".85"/><circle cx="0" cy="0" r="26" opacity=".6"/><circle cx="0" cy="0" r="35" opacity=".35"/></g><path d="M-40 -30l14 8M40 -30l-14 8M-40 30l14 -8M40 30l-14 -8" stroke="#d05a5a" stroke-width="1.8" stroke-linecap="round"/></g>
+<rect x="0" y="300" width="1200" height="2" fill="#e2e9dc"/>
+<text x="40" y="356" font-size="13" fill="#6f8f78" font-weight="600">性质与评价</text>
+<path d="M138 351H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(110,452)"><circle cx="0" cy="0" r="30" fill="#eaf3ea" stroke="#8fbf84" stroke-width="1.5" stroke-dasharray="3 3"/><g font-size="12" text-anchor="middle" fill="#6f8f78"><text x="0" y="-18">春</text><text x="20" y="4">夏</text><text x="0" y="26">秋</text><text x="-20" y="4">冬</text></g><path d="M4 -28a28 28 0 1 1 -8 4" fill="none" stroke="#6f9a6d" stroke-width="1.8"/><path d="M-4 -25l-2 -6l6 -1" fill="none" stroke="#6f9a6d" stroke-width="1.8"/></g>
+<g transform="translate(350,452)"><path d="M-8 -30h16v16l14 24a8 8 0 0 1 -7 12h-30a8 8 0 0 1 -7 -12l14 -24z" fill="#eef5f8" stroke="#5b94b8" stroke-width="2"/><path d="M-18 14h36l4 8a6 6 0 0 1 -5 8h-34a6 6 0 0 1 -5 -8z" fill="#a7c297" stroke="#6f9a6d" stroke-width="1.5"/><g fill="#c9b4d9" stroke="#8f6fae" stroke-width="1"><circle cx="-6" cy="22" r="3"/><circle cx="6" cy="26" r="4"/><circle cx="0" cy="16" r="2.5"/></g><path d="M-12 -34h24" stroke="#5b94b8" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(590,452)"><circle cx="0" cy="0" r="30" fill="#eaf3ea" stroke="#8fbf84" stroke-width="2"/><path d="M-14 8l10 -10l8 8l14 -16" fill="none" stroke="#6f9a6d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 -10l-2 -8l8 2" fill="none" stroke="#6f9a6d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-24 22h48" stroke="#c9d8c9" stroke-width="2"/></g>
+<g transform="translate(830,452)"><path d="M0 32V6" stroke="#8a7355" stroke-width="5" stroke-linecap="round"/><g fill="#9dbb8c" stroke="#7f9a6d" stroke-width="1.5"><circle cx="-16" cy="-8" r="15"/><circle cx="16" cy="-8" r="15"/><circle cx="0" cy="-20" r="14"/></g><g fill="#d05a5a" stroke="#a84242" stroke-width="1"><circle cx="-20" cy="-12" r="3.5"/><circle cx="-8" cy="-2" r="3.5"/><circle cx="16" cy="-12" r="3.5"/><circle cx="24" cy="-4" r="3.5"/><circle cx="2" cy="-24" r="3.5"/><circle cx="-6" cy="-18" r="3.5"/></g><path d="M-30 32h60" stroke="#b09a72" stroke-width="2"/></g>
+<g transform="translate(1070,452)"><circle cx="4" cy="4" r="28" fill="#eef5f8" stroke="#5b94b8" stroke-width="2"/><circle cx="4" cy="4" r="18" fill="#c9d8ea" stroke="#5b94b8" stroke-width="1.5"/><circle cx="4" cy="4" r="8" fill="#d05a5a" stroke="#a84242" stroke-width="1.5"/><path d="M-38 -30L0 -6m-6 -8l8 4l-4 8" fill="none" stroke="#6a5a9c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="0" y="560" width="1200" height="200" fill="url(#peakbg)" opacity=".6"/>
+<path d="M0 560H1200" stroke="#c9b48a" stroke-width="2"/>
+<text x="40" y="600" font-size="13" fill="#6f8f78" font-weight="600">程度与规模</text>
+<path d="M165 595H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(105,656)"><path d="M-16 -30h32M-16 30h32M-12 -30q0 18 12 30q12 -12 12 -30M-12 30q0 -18 12 -30q12 12 12 30" fill="none" stroke="#8a7355" stroke-width="2"/><path d="M-6 -18q6 10 6 12q0 -2 6 -12z" fill="#f2c45c"/><path d="M-4 24q4 -10 4 -12q0 2 4 12z" fill="#f2c45c"/><g fill="none" stroke="#6a5a9c" stroke-width="1.8"><path d="M26 -14l10 8m-10 20l10 -8"/></g></g>
+<g transform="translate(290,656)"><g fill="#a7c297" stroke="#6f9a6d" stroke-width="1.5"><rect x="-30" y="14" width="60" height="14" rx="3"/><rect x="-26" y="0" width="52" height="14" rx="3"/><rect x="-22" y="-14" width="44" height="14" rx="3"/></g><g fill="#e8d7a8" stroke="#b09a5f" stroke-width="1"><circle cx="-10" cy="-20" r="4"/><circle cx="2" cy="-24" r="4"/><circle cx="12" cy="-18" r="4"/></g><path d="M-36 30h72" stroke="#b09a72" stroke-width="2"/></g>
+<g transform="translate(475,656)"><path d="M-38 22l8 -30l24 -12l26 10l18 32z" fill="#b9a274" stroke="#8a7355" stroke-width="2"/><path d="M-30 -8l24 -12l6 18M6 -20l18 8" fill="none" stroke="#8a7355" stroke-width="1.5"/><path d="M-42 24h84" stroke="#8a7355" stroke-width="2"/><g fill="none" stroke="#6a5a9c" stroke-width="1.8"><path d="M-34 -26l-6 -6M34 -26l6 -6"/></g></g>
+<g transform="translate(660,656)"><circle cx="0" cy="0" r="14" fill="#c9b4d9" stroke="#8f6fae" stroke-width="1.5"/><circle cx="0" cy="0" r="24" fill="none" stroke="#a98bc4" stroke-width="1.8" opacity=".8"/><circle cx="0" cy="0" r="34" fill="none" stroke="#a98bc4" stroke-width="1.8" opacity=".5"/><g fill="none" stroke="#8f6fae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24l0 -8m-4 4l4 -4l4 4"/><path d="M24 0l8 0m-4 -4l4 4l-4 4"/><path d="M0 24l0 8m-4 -4l4 4l4 -4"/><path d="M-24 0l-8 0m4 -4l-4 4l4 4"/></g></g>
+<g transform="translate(845,656)"><rect x="-38" y="-10" width="76" height="20" rx="4" fill="#eef5f8" stroke="#8fb9cf" stroke-width="1.5"/><rect x="-36" y="-8" width="72" height="16" rx="3" fill="#6f9a6d"/><g stroke="#fff" stroke-width="1" opacity=".7"><path d="M-24 -8v16"/><path d="M-12 -8v16"/><path d="M0 -8v16"/><path d="M12 -8v16"/><path d="M24 -8v16"/><path d="M36 -8v16"/></g><path d="M38 -18l8 -6m-8 6l8 6" stroke="#6f9a6d" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(1010,656)"><rect x="-38" y="-10" width="76" height="20" rx="4" fill="#eef5f8" stroke="#8fb9cf" stroke-width="1.5"/><rect x="-36" y="-8" width="10" height="16" rx="3" fill="#c9b4d9"/><g stroke="#8fb9cf" stroke-width="1"><path d="M-24 -8v16"/><path d="M-12 -8v16"/><path d="M0 -8v16"/><path d="M12 -8v16"/><path d="M24 -8v16"/><path d="M36 -8v16"/></g><path d="M-38 -18l-8 -6m8 6l-8 6" stroke="#8f6fae" stroke-width="2" stroke-linecap="round"/></g>
+<g transform="translate(1150,656)"><path d="M-38 24H40M-38 24V-30" fill="none" stroke="#7f8a94" stroke-width="2"/><path d="M-32 20q20 -2 30 -22q10 -18 30 -14" fill="none" stroke="#6f9a6d" stroke-width="2.5"/><circle cx="-2" cy="-2" r="5" fill="#f2c45c" stroke="#d9a53f" stroke-width="1.5"/><path d="M-2 -12l-2 -6l4 0zM-12 -2l-6 -2l0 4zM8 -2l6 -2l0 4z" fill="#d9a53f"/><path d="M-34 30h70" stroke="#c9d8c9" stroke-width="1.5"/></g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M100 156L110 190"/><path class="leader" d="M321 156L350 190"/><path class="leader" d="M518 156L590 190"/><path class="leader" d="M726 156L830 190"/><path class="leader" d="M996 156L1070 190"/><path class="leader" d="M96 406L110 426"/><path class="leader" d="M329 406L350 426"/><path class="leader" d="M531 406L590 426"/><path class="leader" d="M739 406L830 426"/><path class="leader" d="M1008 406L1070 426"/><path class="leader" d="M88 652L105 632"/><path class="leader" d="M283 652L290 632"/><path class="leader" d="M444 652L475 632"/><path class="leader" d="M626 652L660 632"/><path class="leader" d="M808 652L845 632"/><path class="leader" d="M970 652L1010 632"/><path class="leader" d="M1130 652L1150 632"/></g><g fill="#8e9aa4"><circle cx="110" cy="190" r="2.5"/><circle cx="350" cy="190" r="2.5"/><circle cx="590" cy="190" r="2.5"/><circle cx="830" cy="190" r="2.5"/><circle cx="1070" cy="190" r="2.5"/><circle cx="110" cy="426" r="2.5"/><circle cx="350" cy="426" r="2.5"/><circle cx="590" cy="426" r="2.5"/><circle cx="830" cy="426" r="2.5"/><circle cx="1070" cy="426" r="2.5"/><circle cx="105" cy="632" r="2.5"/><circle cx="290" cy="632" r="2.5"/><circle cx="475" cy="632" r="2.5"/><circle cx="660" cy="632" r="2.5"/><circle cx="845" cy="632" r="2.5"/><circle cx="1010" cy="632" r="2.5"/><circle cx="1150" cy="632" r="2.5"/></g>
+<g class="tag" data-word="undermine" transform="translate(52,122)"><rect width="97" height="34" rx="5"/><text x="11" y="22">undermine</text></g><g class="tag" data-word="extinction" transform="translate(268,122)"><rect width="106" height="34" rx="5"/><text x="11" y="22">extinction</text></g><g class="tag" data-word="pattern" transform="translate(478,122)"><rect width="80" height="34" rx="5"/><text x="11" y="22">pattern</text></g><g class="tag" data-word="outcome" transform="translate(686,122)"><rect width="80" height="34" rx="5"/><text x="11" y="22">outcome</text></g><g class="tag" data-word="impact" transform="translate(960,122)"><rect width="72" height="34" rx="5"/><text x="11" y="22">impact</text></g><g class="tag" data-word="seasonal" transform="translate(52,372)"><rect width="89" height="34" rx="5"/><text x="11" y="22">seasonal</text></g><g class="tag" data-word="experimental" transform="translate(268,372)"><rect width="122" height="34" rx="5"/><text x="11" y="22">experimental</text></g><g class="tag" data-word="favourable" transform="translate(478,372)"><rect width="106" height="34" rx="5"/><text x="11" y="22">favourable</text></g><g class="tag" data-word="productive" transform="translate(686,372)"><rect width="106" height="34" rx="5"/><text x="11" y="22">productive</text></g><g class="tag" data-word="effective" transform="translate(960,372)"><rect width="97" height="34" rx="5"/><text x="11" y="22">effective</text></g><g class="tag" data-word="efficient" transform="translate(40,618)"><rect width="97" height="34" rx="5"/><text x="11" y="22">efficient</text></g><g class="tag" data-word="considerable" transform="translate(222,618)"><rect width="122" height="34" rx="5"/><text x="11" y="22">considerable</text></g><g class="tag" data-word="massive" transform="translate(404,618)"><rect width="80" height="34" rx="5"/><text x="11" y="22">massive</text></g><g class="tag" data-word="immense" transform="translate(586,618)"><rect width="80" height="34" rx="5"/><text x="11" y="22">immense</text></g><g class="tag" data-word="maximal" transform="translate(768,618)"><rect width="80" height="34" rx="5"/><text x="11" y="22">maximal</text></g><g class="tag" data-word="minimal" transform="translate(930,618)"><rect width="80" height="34" rx="5"/><text x="11" y="22">minimal</text></g><g class="tag" data-word="optimal" transform="translate(1090,618)"><rect width="80" height="34" rx="5"/><text x="11" y="22">optimal</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">效果与程度 · 破坏与结果 / 性质与评价 / 程度与规模</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.29</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。上排依次对应 undermine、extinction、pattern、outcome、impact；中排依次对应 seasonal、experimental、favourable、productive、effective；下排依次对应 efficient、considerable、massive、immense、maximal、minimal、optimal。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">框内是中文提示，图中不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"undermine",ipa:"/ˌʌndəˈmaɪn/",pos:"v.",cn:"破坏；逐渐削弱",scene:"上排左端地基被掏空的柱子",
+ rel:{s:["weaken 削弱","erode 侵蚀"],a:["strengthen 加强","support 支持"],d:["undermining n. 削弱"],r:["confidence 信心","authority 权威","base 基础","effort 努力"],c:["undermine 指从根基逐渐破坏或削弱；destroy 指彻底摧毁"]},
+ co:[["undermine confidence","削弱信心","The rumours undermined her confidence."],["undermine authority","削弱权威","The decision undermined his authority."],["undermine the base","破坏基础","Water undermined the base of the wall."]],
+ ie:{r:[["The cracks undermined the wall.","裂缝削弱了墙。"],["Doubt undermined his confidence.","怀疑削弱了他的信心。"]],w:[["The report undermines the theory.","该报告削弱了该理论。"],["Corruption undermines trust in government.","腐败削弱了对政府的信任。"]],s:[["It undermines trust.","它削弱信任。"],["That undermined my confidence.","那削弱了我的信心。"]]}},
+{w:"extinction",ipa:"/ɪkˈstɪŋkʃn/",pos:"n.",cn:"灭绝；消亡",scene:"上排恐龙骨架与消失标记",
+ rel:{s:["die-out 灭绝"],a:["survival 存活"],d:["extinct adj. 灭绝的"],r:["species 物种","habitat 栖息地","dinosaur 恐龙","threat 威胁"],c:["extinction 指物种完全灭绝；extinct 为形容词"]},
+ co:[["mass extinction","大灭绝","The event caused a mass extinction."],["face extinction","面临灭绝","The species faces extinction."],["extinction rate","灭绝率","The extinction rate is rising."]],
+ ie:{r:[["Dinosaurs died out in mass extinction.","恐龙在大灭绝中消失。"],["The species is close to extinction.","该物种接近灭绝。"]],w:[["Habitat loss drives extinction.","栖息地丧失导致灭绝。"],["The report warns of mass extinction.","报告警告大灭绝风险。"]],s:[["It faces extinction.","它面临灭绝。"],["That caused extinction.","那导致了灭绝。"]]}},
+{w:"pattern",ipa:"/ˈpætn/",pos:"n.",cn:"模式；式样；底样",scene:"上排重复排列的几何花纹",
+ rel:{s:["model 模式","design 图案"],a:[],d:["patterned adj. 有图案的"],r:["repetition 重复","shape 形状","behaviour 行为","fabric 织物"],c:["pattern 指重复的模式或图案；model 多指可供仿效的样式"]},
+ co:[["weather pattern","天气模式","The weather pattern is changing."],["follow a pattern","遵循模式","The events follow a similar pattern."],["fabric pattern","织物图案","The fabric has a floral pattern."]],
+ ie:{r:[["The pattern repeats every row.","图案每行重复。"],["The weather follows a pattern.","天气有规律可循。"]],w:[["The study found a clear pattern.","研究发现了清晰的模式。"],["Behaviour patterns vary by culture.","行为模式因文化而异。"]],s:[["It's a repeating pattern.","这是重复图案。"],["I see a pattern.","我看出规律了。"]]}},
+{w:"outcome",ipa:"/ˈaʊtkʌm/",pos:"n.",cn:"结果；后果",scene:"上排箭头指向终点的果实",
+ rel:{s:["result 结果","consequence 后果"],a:["cause 原因"],d:[],r:["process 过程","decision 决定","effect 效果","success 成功"],c:["outcome 指事件最终的结果；result 泛指结果，使用更广"]},
+ co:[["final outcome","最终结果","The final outcome is uncertain."],["likely outcome","可能的结果","Growth is the likely outcome."],["outcome of","……的结果","The outcome of the vote was clear."]],
+ ie:{r:[["The outcome was successful.","结果很成功。"],["We waited for the outcome.","我们等待结果。"]],w:[["The study reports the outcomes.","研究报告了结果。"],["The outcome depends on many factors.","结果取决于许多因素。"]],s:[["What's the outcome?","结果怎样？"],["It had a good outcome.","结果不错。"]]}},
+{w:"impact",ipa:"/ˈɪmpækt/",pos:"n.",cn:"影响；冲击",scene:"上排撞击中心的涟漪",
+ rel:{s:["effect 影响","influence 影响"],a:[],d:["impact v. 冲击"],r:["change 变化","society 社会","environment 环境","result 结果"],c:["impact 强调强烈的冲击或影响；effect 泛指效果"]},
+ co:[["positive impact","积极影响","The policy had a positive impact."],["environmental impact","环境影响","The project assesses environmental impact."],["impact on","对……的影响","War has a huge impact on children."]],
+ ie:{r:[["The impact was immediate.","影响立刻显现。"],["Rain has little impact here.","雨在这里影响不大。"]],w:[["The report measures social impact.","报告衡量社会影响。"],["The policy had a lasting impact.","该政策产生了持久影响。"]],s:[["It has a big impact.","影响很大。"],["That made an impact.","那产生了影响。"]]}},
+{w:"seasonal",ipa:"/ˈsiːzənl/",pos:"adj.",cn:"季节性的",scene:"中排左端四季循环图",
+ rel:{s:[],a:["year-round 全年的"],d:["season n. 季节"],r:["weather 天气","change 变化","crop 作物","cycle 循环"],c:["seasonal 指随季节变化的；season 为名词季节"]},
+ co:[["seasonal change","季节变化","Seasonal changes affect wildlife."],["seasonal work","季节性工作","He does seasonal work."],["seasonal fruit","时令水果","The market sells seasonal fruit."]],
+ ie:{r:[["Rainfall is seasonal here.","这里降雨有季节性。"],["The shop sells seasonal goods.","商店售卖时令商品。"]],w:[["The study tracks seasonal patterns.","研究追踪季节模式。"],["Seasonal factors affect the data.","季节因素影响数据。"]],s:[["It's seasonal.","这是季节性的。"],["Demand is seasonal.","需求有季节性。"]]}},
+{w:"experimental",ipa:"/ɪkˌsperɪˈmentl/",pos:"adj.",cn:"实验的；试验性的",scene:"中排装着气泡的烧瓶",
+ rel:{s:["trial 试验的"],a:["proven 已证实的"],d:["experiment n. 实验","experimentally adv. 实验地"],r:["test 测试","research 研究","lab 实验室","method 方法"],c:["experimental 指基于实验或尚在试验阶段的"]},
+ co:[["experimental method","实验方法","The team used an experimental method."],["experimental stage","试验阶段","The drug is at the experimental stage."],["experimental data","实验数据","The data is still experimental."]],
+ ie:{r:[["This is an experimental model.","这是个实验模型。"],["The method is still experimental.","该方法仍在试验阶段。"]],w:[["The paper presents experimental results.","论文呈现实验结果。"],["Experimental evidence supports the claim.","实验证据支持该主张。"]],s:[["It's experimental.","这是试验性的。"],["We're in the experimental stage.","我们处于试验阶段。"]]}},
+{w:"favourable",ipa:"/ˈfeɪvərəbl/",pos:"adj.",cn:"有利的；赞成的",scene:"中排带对勾的向上箭头",
+ rel:{s:["positive 积极的"],a:["unfavourable 不利的"],d:["favour v. 赞成","favourably adv. 有利地"],r:["condition 条件","reaction 反应","outcome 结果","opinion 意见"],c:["favourable 指有利的或表示赞许的；英式拼写，美式为 favorable"]},
+ co:[["favourable conditions","有利条件","The plants grow in favourable conditions."],["favourable reaction","正面反应","The plan got a favourable reaction."],["favourable to","有利于","The terms are favourable to buyers."]],
+ ie:{r:[["The weather is favourable.","天气有利。"],["He gave a favourable answer.","他给了肯定回答。"]],w:[["The conditions are favourable for growth.","条件有利于生长。"],["The report is favourable to the plan.","报告赞成该计划。"]],s:[["It's favourable.","这是有利的。"],["The response was favourable.","反应不错。"]]}},
+{w:"productive",ipa:"/prəˈdʌktɪv/",pos:"adj.",cn:"多产的；富有成效的",scene:"中排结满果实的树",
+ rel:{s:["fruitful 多产的"],a:["unproductive 无成效的"],d:["produce v. 生产","productivity n. 生产力"],r:["output 产出","work 工作","land 土地","effort 努力"],c:["productive 指产出多的，可形容土地、人或时间"]},
+ co:[["productive land","肥沃的土地","The land is highly productive."],["productive work","富有成效的工作","It was a productive day."],["productive member","有贡献的成员","He is a productive team member."]],
+ ie:{r:[["The tree is very productive.","这棵树果实很多。"],["We had a productive meeting.","我们开了个高效会议。"]],w:[["The region has productive farmland.","该地区有高产的农田。"],["The team was highly productive.","团队效率很高。"]],s:[["It was productive.","很有成效。"],["The land is productive.","土地很肥沃。"]]}},
+{w:"effective",ipa:"/ɪˈfektɪv/",pos:"adj.",cn:"有效的；起作用的",scene:"中排命中靶心的箭",
+ rel:{s:["efficient 高效的"],a:["ineffective 无效的"],d:["effect n. 效果","effectively adv. 有效地"],r:["method 方法","result 结果","solution 方案","treatment 治疗"],c:["effective 强调能产生预期效果；efficient 强调效率高、浪费少"]},
+ co:[["effective method","有效的方法","It is an effective method."],["cost-effective","划算的","The solution is cost-effective."],["effective from","自……起生效","The rule is effective from Monday."]],
+ ie:{r:[["The medicine is effective.","这药有效。"],["The new rule took effect.","新规定生效了。"]],w:[["The policy proved effective.","该政策证明有效。"],["This is a cost-effective approach.","这是划算的方法。"]],s:[["It's effective.","很有效。"],["That works effectively.","那很管用。"]]}},
+{w:"efficient",ipa:"/ɪˈfɪʃnt/",pos:"adj.",cn:"效率高的；有能力的",scene:"下排左端沙漏与快速标记",
+ rel:{s:["effective 有效的"],a:["inefficient 低效的"],d:["efficiency n. 效率","efficiently adv. 高效地"],r:["energy 能源","time 时间","process 过程","resource 资源"],c:["efficient 指投入少产出多；effective 指能达到预期效果"]},
+ co:[["energy efficient","节能的","The building is energy efficient."],["efficient process","高效流程","The company uses an efficient process."],["efficient use","有效利用","Efficient use of water matters."]],
+ ie:{r:[["The machine is very efficient.","这台机器效率很高。"],["She is an efficient worker.","她工作效率高。"]],w:[["The system is more efficient.","该系统更高效。"],["Efficient transport reduces emissions.","高效交通减少排放。"]],s:[["It's efficient.","效率很高。"],["That's efficient.","那很高效。"]]}},
+{w:"considerable",ipa:"/kənˈsɪdərəbl/",pos:"adj.",cn:"相当多的；相当大的",scene:"下排堆叠的一摞物品",
+ rel:{s:["significant 显著的"],a:["negligible 微不足道的"],d:["considerably adv. 相当地"],r:["amount 数量","number 数目","effect 影响","time 时间"],c:["considerable 指数量或程度相当大；considerate 指体贴的，注意区分"]},
+ co:[["considerable amount","相当多的量","A considerable amount of water is used."],["considerable number","相当多的数量","A considerable number of people attended."],["considerable effect","相当大的影响","The change had a considerable effect."]],
+ ie:{r:[["It takes considerable time.","这需要相当多的时间。"],["The cost is considerable.","费用相当高。"]],w:[["The project requires considerable funding.","项目需要相当多的资金。"],["There is considerable evidence.","有相当多的证据。"]],s:[["It's considerable.","数量不小。"],["A considerable amount.","相当多。"]]}},
+{w:"massive",ipa:"/ˈmæsɪv/",pos:"adj.",cn:"巨大的；大规模的",scene:"下排巨大的石块",
+ rel:{s:["huge 巨大的","enormous 庞大的"],a:["tiny 微小的"],d:["mass n. 大量"],r:["size 尺寸","building 建筑","increase 增长","rock 岩石"],c:["massive 指体积或规模巨大，强调厚重感"]},
+ co:[["massive rock","巨石","A massive rock blocked the road."],["massive increase","大幅增长","There was a massive increase in sales."],["massive building","庞大建筑","The massive building dominates the skyline."]],
+ ie:{r:[["The rock is massive.","这石头很巨大。"],["There was a massive crowd.","有大量人群。"]],w:[["The country faces a massive challenge.","该国面临巨大挑战。"],["Sales saw a massive rise.","销量大幅上升。"]],s:[["It's massive.","太庞大了。"],["That's a massive one.","那个巨大。"]]}},
+{w:"immense",ipa:"/ɪˈmens/",pos:"adj.",cn:"巨大的；无边的",scene:"下排不断扩大的同心圆",
+ rel:{s:["vast 广阔的","huge 巨大的"],a:["tiny 极小的"],d:["immensely adv. 极其"],r:["size 大小","space 空间","value 价值","ocean 海洋"],c:["immense 强调大得难以测量，常形容空间或抽象程度"]},
+ co:[["immense size","巨大的尺寸","The planet is of immense size."],["immense value","巨大价值","The find has immense value."],["immense ocean","辽阔的海洋","The ship crossed the immense ocean."]],
+ ie:{r:[["The ocean is immense.","海洋无边无际。"],["He has immense energy.","他有巨大能量。"]],w:[["The project has immense potential.","该项目潜力巨大。"],["The task is of immense importance.","任务极其重要。"]],s:[["It's immense.","大得无边。"],["The value is immense.","价值巨大。"]]}},
+{w:"maximal",ipa:"/ˈmæksɪml/",pos:"adj.",cn:"最大的；最高的",scene:"下排满格的刻度条",
+ rel:{s:["maximum 最大的"],a:["minimal 最小的"],d:["maximum n. 最大值"],r:["level 水平","value 数值","limit 限度","effect 效果"],c:["maximal 为形容词，指达到最大程度的；maximum 可作名词"]},
+ co:[["maximal level","最高水平","The system runs at a maximal level."],["maximal effect","最大效果","The dose gives maximal effect."],["maximal value","最大值","Record the maximal value."]],
+ ie:{r:[["Turn it to the maximal setting.","调到最大档。"],["The value is maximal here.","这里数值最大。"]],w:[["The design uses maximal space.","设计利用了最大空间。"],["Safety is of maximal importance.","安全至关重要。"]],s:[["Set it to maximal.","调到最大。"],["It's the maximal one.","这是最大的。"]]}},
+{w:"minimal",ipa:"/ˈmɪnɪml/",pos:"adj.",cn:"最小的；极小的",scene:"下排仅一格的刻度条",
+ rel:{s:["minimum 最小的"],a:["maximal 最大的"],d:["minimum n. 最小值","minimise v. 最小化"],r:["amount 数量","cost 成本","effect 影响","space 空间"],c:["minimal 为形容词，指极小的；minimum 可作名词"]},
+ co:[["minimal cost","极小的成本","The change has minimal cost."],["minimal effect","极小的影响","The drug has minimal side effects."],["minimal space","极小的空间","The item takes minimal space."]],
+ ie:{r:[["The damage was minimal.","损坏很小。"],["It requires minimal effort.","这几乎不费力。"]],w:[["The plan has minimal risk.","该计划风险极小。"],["The change had minimal impact.","变化影响极小。"]],s:[["It's minimal.","非常小。"],["The cost is minimal.","成本极低。"]]}},
+{w:"optimal",ipa:"/ˈɒptɪml/",pos:"adj.",cn:"最佳的；最理想的",scene:"下排曲线峰值的顶点",
+ rel:{s:["best 最佳的"],a:["poor 较差的"],d:["optimum adj. 最适宜的","optimise v. 优化"],r:["condition 条件","level 水平","solution 方案","result 结果"],c:["optimal 指在最有利条件下的最佳状态；optimum 为同义变形"]},
+ co:[["optimal condition","最佳条件","The seeds need optimal conditions."],["optimal solution","最优解","The team found the optimal solution."],["optimal level","最佳水平","Keep the temperature at an optimal level."]],
+ ie:{r:[["This is the optimal temperature.","这是最佳温度。"],["The plan is optimal.","这是最佳方案。"]],w:[["The study identifies the optimal level.","研究确定了最佳水平。"],["Plants grow in optimal conditions.","植物在最佳条件下生长。"]],s:[["It's the optimal choice.","这是最佳选择。"],["That's optimal.","那最理想。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+</script>
+</body>
+</html>
