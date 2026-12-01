@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅思词汇真经 · 视觉化词汇库 · Chapter 1 词群 5</title>
+<style>
+:root{--ink:#17222d;--muted:#6c7885;--line:#dbe2e8;--bg:#eef1f4;--paper:#fff;--accent:#6a5a9c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;backdrop-filter:blur(8px)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.hd-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--paper);padding:7px 12px;font-size:13px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+section{margin-bottom:22px;scroll-margin-top:76px}
+h2{font-size:18px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.topic{background:var(--paper);border:1px solid var(--line);padding:22px 24px}
+.topic .en{font-size:13px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.topic h1{font-size:22px;margin:0 0 8px}
+.topic p{margin:0;color:#48545f}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.goal{border-top:2px solid var(--accent);padding:10px 12px 4px;background:#f8f7fb}
+.goal b{display:block;font-size:13px}
+.goal span{font-size:12px;color:var(--muted)}
+.scene{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.scene-foot{font-size:12px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.tag{cursor:pointer}
+.tag rect{fill:rgba(255,255,255,.97);stroke:#929fa9;stroke-width:1;filter:url(#tagShadow)}
+.tag:hover rect,.tag.sel rect{fill:#6a5a9c;stroke:#6a5a9c}
+.tag text{fill:#17222d;font-size:15px;font-weight:600}
+.tag:hover text,.tag.sel text{fill:#fff}
+.leader{stroke:#8e9aa4;stroke-width:1;fill:none}
+.drawer{position:fixed;top:0;right:0;width:min(470px,100vw);height:100vh;background:var(--paper);border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform .2s;overflow:auto;padding:24px 26px}
+.drawer.open{transform:none}
+.drawer-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;line-height:1}
+.drawer h3{font-size:23px;margin:4px 0 2px}
+.drawer .ipa{font-family:"Times New Roman",serif;color:#444;font-size:15px}
+.drawer h4{margin:18px 0 6px;font-size:12px;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.tagline{font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px}
+.chip{display:inline-block;border:1px solid var(--line);padding:3px 8px;font-size:12px;margin:0 6px 6px 0;background:#fff}
+.ex{display:block;color:#3a4149;font-size:13px;margin-top:3px}
+.backdrop{position:fixed;inset:0;background:rgba(20,24,30,.28);z-index:50;display:none}
+.backdrop.on{display:block}
+.mask-cn.masked{color:transparent;background:#eceff2;user-select:none;cursor:pointer}
+.mask-cn.masked.revealed{color:inherit;background:none}
+footer{border-top:1px solid var(--line);padding:16px 24px;color:var(--muted);font-size:12px;background:var(--paper)}
+@media(max-width:760px){header{padding:10px 14px}.wrap{padding:14px 12px 50px}.topic{padding:16px}}
+</style>
+<style id="blankFillStyle">
+/* BLANK_FILL_CSS_START */
+.blank-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 8px;font-size:14px;font-weight:700;color:var(--ink)}
+.blank-title span{color:var(--muted);font-size:12px;font-weight:400}
+.btn.mini{padding:4px 9px;font-size:12px}
+.blank-scene{margin-top:0;scroll-margin-top:150px}
+.blank-tag rect{fill:#fbfcfe;stroke:#8b9aa6;stroke-width:1;stroke-dasharray:4 3;pointer-events:all}
+.blank-tag text{fill:#7a8490;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:all}
+.blank-tag:hover rect{fill:#f3f0fa;stroke:#6a5a9c}
+.blank-tag:hover text{fill:#6a5a9c}
+.scene svg .blank-tag,.scene svg .blank-tag *{pointer-events:all}
+.blank-input{position:fixed;z-index:80;display:none;border:2px solid #6a5a9c;background:#fff;color:#17222d;text-align:center;padding:0 4px;border-radius:4px;box-shadow:0 4px 14px rgba(20,24,30,.2)}
+.blank-input.on{display:block}
+/* BLANK_FILL_CSS_END */
+</style>
+
+</head>
+<body>
+<header>
+  <div class="brand">雅思词汇真经 · 视觉化词汇库<small>Chapter 3 动物保护 · 词群 5 · 动物名录（原书 p.036）</small></div>
+  <div class="hd-actions"><button class="btn" id="toggleCn">隐藏中文释义</button></div>
+</header>
+
+<div class="wrap">
+  <section id="secA">
+    <h2>A · 场景主题</h2>
+    <div class="topic">
+      <div class="en">Animal Names</div>
+      <h1>动物名录</h1>
+      <p>画面按原书页脚词表的四栏分为四带。上带是微小动物：土中蠕虫、啃食庄稼的害虫、吸附宿主的寄生虫、网中的蜘蛛。第二带是昆虫与企鹅：花丛蝴蝶、带尖喙的蚊子、长后腿的蟋蟀、黑白企鹅。第三带是海洋动物：冰上海豹、圆壳陆龟、划鳍海龟、喷水鲸。下带是大型陆生动物：带育儿袋的袋鼠、双峰骆驼、坐着的熊猫、长鼻大象。</p>
+      <div class="goals"><div class="goal"><b>微小动物</b><span>worm / pest / parasite / spider</span></div>
+        <div class="goal"><b>昆虫与企鹅</b><span>butterfly / mosquito / cricket / penguin</span></div>
+        <div class="goal"><b>海洋动物</b><span>seal / tortoise / turtle / whale</span></div>
+        <div class="goal"><b>大型陆生动物</b><span>kangaroo / camel / panda / elephant</span></div></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="secB">
+    <h2>B · 视觉场景图</h2>
+    <div class="scene">
+      <svg id="scene" viewBox="0 0 1200 760" role="img" aria-label="动物名录场景图，含16个可点击单词标签">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe7f0"/><stop offset="1" stop-color="#f6f4ec"/></linearGradient>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3bf"/><stop offset="1" stop-color="#f2c45c"/></radialGradient>
+  <filter id="tagShadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#28404d" flood-opacity=".2"/></filter>
+  <filter id="soft" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="bandA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f2e8"/><stop offset="1" stop-color="#eef4ea"/></linearGradient><linearGradient id="bandB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4ea"/><stop offset="1" stop-color="#e8f0f5"/></linearGradient><linearGradient id="bandC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f0f5"/><stop offset="1" stop-color="#eef4ea"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<rect x="0" y="0" width="1200" height="200" fill="url(#bandA)" opacity=".75"/>
+<rect x="0" y="200" width="1200" height="190" fill="url(#bandB)" opacity=".75"/>
+<rect x="0" y="390" width="1200" height="190" fill="url(#bandC)" opacity=".75"/>
+<path d="M0 200H1200M0 390H1200M0 580H1200" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="40" font-size="13" fill="#6f8f78" font-weight="600">微小动物</text>
+<path d="M165 35H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="230" font-size="13" fill="#6f8f78" font-weight="600">昆虫与企鹅</text>
+<path d="M165 225H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="420" font-size="13" fill="#6f8f78" font-weight="600">海洋动物</text>
+<path d="M165 415H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<text x="40" y="610" font-size="13" fill="#6f8f78" font-weight="600">大型陆生动物</text>
+<path d="M165 605H340" stroke="#c9d8c9" stroke-width="1.5"/>
+<g transform="translate(150,150)"><ellipse cx="0" cy="44" rx="40" ry="6" fill="#d7e0d6" opacity=".7"/><path d="M-40 40q40 0 80 0" stroke="#c1a274" stroke-width="3" stroke-linecap="round"/><path d="M-30 18q10-16 20 0t20 0t18 0" fill="none" stroke="#c98fae" stroke-width="9" stroke-linecap="round"/><path d="M-30 18q10-16 20 0t20 0t18 0" fill="none" stroke="#b07f9e" stroke-width="1" stroke-dasharray="3 5"/><path d="M-22 16v-6" stroke="#b07f9e" stroke-width="1.4" stroke-linecap="round"/><path d="M-6 16v-6" stroke="#b07f9e" stroke-width="1.4" stroke-linecap="round"/><path d="M10 16v-6" stroke="#b07f9e" stroke-width="1.4" stroke-linecap="round"/><path d="M26 16v-6" stroke="#b07f9e" stroke-width="1.4" stroke-linecap="round"/><circle cx="30" cy="14" r="1.6" fill="#4a5560"/></g>
+<g transform="translate(390,150)"><ellipse cx="0" cy="44" rx="40" ry="6" fill="#d7e0d6" opacity=".7"/><path d="M-38 40V20M38 40V20M-38 26q76-12 76 0" fill="none" stroke="#6f9a6d" stroke-width="2.4"/><path d="M-38 22q10-14 20-4M38 22q-10-14-20-4" fill="#8fbf84" stroke="#6f9a6d" stroke-width="1"/><ellipse cx="0" cy="6" rx="16" ry="12" fill="#b98b63" stroke="#8a7355" stroke-width="1.4"/><path d="M0 -6v24" stroke="#8a7355" stroke-width="1.2"/><circle cx="-9" cy="0" r="1.6" fill="#4a5560"/><circle cx="9" cy="0" r="1.6" fill="#4a5560"/><path d="M-14 14l-6 8M-14 14l6 8" stroke="#8a7355" stroke-width="1.6" stroke-linecap="round"/><path d="M-6 14l-6 8M-6 14l6 8" stroke="#8a7355" stroke-width="1.6" stroke-linecap="round"/><path d="M6 14l-6 8M6 14l6 8" stroke="#8a7355" stroke-width="1.6" stroke-linecap="round"/><path d="M14 14l-6 8M14 14l6 8" stroke="#8a7355" stroke-width="1.6" stroke-linecap="round"/><path d="M-4 -6l-4-10M4 -6l4-10" stroke="#8a7355" stroke-width="1.6" stroke-linecap="round"/><path d="M-38 6h-6M38 6h6" stroke="#c2612c" stroke-width="1.6"/></g>
+<g transform="translate(625,150)"><ellipse cx="0" cy="44" rx="40" ry="6" fill="#d7e0d6" opacity=".7"/><path d="M-42 18q42-16 84 0v26h-84z" fill="#f3d6bf" stroke="#c99b78" stroke-width="1.4"/><path d="M-42 18q42-16 84 0" fill="none" stroke="#c99b78" stroke-width="1.6"/><ellipse cx="0" cy="4" rx="13" ry="11" fill="#a4765a" stroke="#7a5340" stroke-width="1.4"/><circle cx="0" cy="12" r="6" fill="#c98fae" stroke="#a4765a" stroke-width="1"/><path d="M-12 2l-10-8M-12 2l10-8M-12 8l-12 2M-12 8l12 2" stroke="#7a5340" stroke-width="1.6" stroke-linecap="round"/><path d="M12 2l-10-8M12 2l10-8M12 8l-12 2M12 8l12 2" stroke="#7a5340" stroke-width="1.6" stroke-linecap="round"/><path d="M0 -10v-10" stroke="#7a5340" stroke-width="1.6" stroke-linecap="round"/><circle cx="0" cy="-6" r="2" fill="#4a5560"/></g>
+<g transform="translate(865,150)"><path d="M-34 -26L34 -26M-34 -26L-34 34M34 -26L34 34M-34 34L34 34" fill="none" stroke="#b8c4cc" stroke-width="1"/><path d="M0 4L34.0 4.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L29.4 19.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L17.0 30.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L0.0 34.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L-17.0 30.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L-29.4 19.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L-34.0 4.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L-29.4 -11.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L-17.0 -22.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L-0.0 -26.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L17.0 -22.0" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 4L29.4 -11.0" stroke="#b8c4cc" stroke-width=".8"/><circle cx="0" cy="4" r="10" fill="none" stroke="#b8c4cc" stroke-width=".8"/><circle cx="0" cy="4" r="18" fill="none" stroke="#b8c4cc" stroke-width=".8"/><circle cx="0" cy="4" r="26" fill="none" stroke="#b8c4cc" stroke-width=".8"/><path d="M0 -26V-6" stroke="#8a7355" stroke-width="1.2"/><ellipse cx="0" cy="4" rx="9" ry="11" fill="#7a6a58" stroke="#5b4a3a" stroke-width="1.2"/><circle cx="-3" cy="0" r="1.4" fill="#fff"/><circle cx="3" cy="0" r="1.4" fill="#fff"/><path d="M-9 0l-10-8M-9 0l10-8M-9 6l-12 0M-9 6l12 0M-9 12l-10 8M-9 12l10 8" stroke="#5b4a3a" stroke-width="1.4" stroke-linecap="round"/><path d="M9 0l-10-8M9 0l10-8M9 6l-12 0M9 6l12 0M9 12l-10 8M9 12l10 8" stroke="#5b4a3a" stroke-width="1.4" stroke-linecap="round"/></g>
+<g transform="translate(150,340)"><path d="M-40 40v-14M40 40v-14" stroke="#6f9a6d" stroke-width="2"/><circle cx="-40" cy="24" r="8" fill="#d9a3c4" stroke="#b07f9e" stroke-width="1"/><circle cx="40" cy="24" r="8" fill="#e8b246" stroke="#b8923f" stroke-width="1"/><path d="M0 -4q-32-30-34 4q-2 24 34 8z" fill="#e8b8cf" stroke="#b07f9e" stroke-width="1.3"/><path d="M0 -4q32-30 34 4q2 24-34 8z" fill="#f0c8da" stroke="#b07f9e" stroke-width="1.3"/><path d="M-2 0q-22-16-24 6M2 0q22-16 24 6" fill="none" stroke="#b07f9e" stroke-width="1"/><ellipse cx="0" cy="2" rx="3" ry="12" fill="#5b4a3a"/><path d="M-1 -10q-6-10-12-10M1 -10q6-10 12-10" fill="none" stroke="#5b4a3a" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="translate(390,340)"><ellipse cx="0" cy="0" rx="7" ry="16" fill="#8a9aa4" stroke="#5f6f79" stroke-width="1.2"/><circle cx="0" cy="-18" r="6" fill="#8a9aa4" stroke="#5f6f79" stroke-width="1.2"/><circle cx="-2" cy="-19" r="1.4" fill="#4a5560"/><circle cx="3" cy="-19" r="1.4" fill="#4a5560"/><path d="M0 -12l-22-12M0 -12l22-12M0 -6l-26 4M0 -6l26 4" stroke="#b8c4cc" stroke-width="1.2" stroke-linecap="round"/><path d="M-2 -24q-8-10-14-6M2 -24q8-10 14-6" fill="none" stroke="#5f6f79" stroke-width="1.2" stroke-linecap="round"/><path d="M0 -24l-3-12M0 -24l3-12" stroke="#5f6f79" stroke-width="1" stroke-linecap="round"/><path d="M-4 14l-4 8M-4 14l4 8" stroke="#5f6f79" stroke-width="1.2" stroke-linecap="round"/><path d="M0 14l-4 8M0 14l4 8" stroke="#5f6f79" stroke-width="1.2" stroke-linecap="round"/><path d="M4 14l-4 8M4 14l4 8" stroke="#5f6f79" stroke-width="1.2" stroke-linecap="round"/><path d="M0 -36q4-6 8 0" fill="none" stroke="#c2612c" stroke-width="1.2"/></g>
+<g transform="translate(625,340)"><ellipse cx="0" cy="44" rx="40" ry="6" fill="#d7e0d6" opacity=".7"/><ellipse cx="-6" cy="12" rx="16" ry="11" fill="#9db27a" stroke="#6f8a55" stroke-width="1.4"/><circle cx="12" cy="4" r="8" fill="#9db27a" stroke="#6f8a55" stroke-width="1.2"/><circle cx="15" cy="2" r="1.6" fill="#4a5560"/><path d="M18 -2l8-8M18 -2l8-2" stroke="#6f8a55" stroke-width="1.2" stroke-linecap="round"/><path d="M-22 6l-10-12M-22 6l-10 2M-16 20l-10 12M-16 20l-8 16" stroke="#6f8a55" stroke-width="2.2" stroke-linecap="round"/><path d="M-26 10q-10-16-18-12" fill="none" stroke="#8fbf84" stroke-width="3" stroke-linecap="round"/><path d="M2 20l6 12M6 20l8 10" stroke="#6f8a55" stroke-width="1.6" stroke-linecap="round"/><path d="M30 -14q6 6 0 12M36 -14q6 6 0 12" fill="none" stroke="#c2612c" stroke-width="1.2"/></g>
+<g transform="translate(865,340)"><ellipse cx="0" cy="44" rx="30" ry="6" fill="#d7e0d6" opacity=".7"/><ellipse cx="0" cy="12" rx="19" ry="27" fill="#3f4a55" stroke="#2b343d" stroke-width="1.4"/><ellipse cx="0" cy="16" rx="12" ry="20" fill="#f4f1ec"/><circle cx="0" cy="-14" r="14" fill="#3f4a55" stroke="#2b343d" stroke-width="1.4"/><path d="M-12 -16q12-8 24 0" fill="none" stroke="#f4f1ec" stroke-width="3"/><circle cx="-5" cy="-14" r="1.8" fill="#fff"/><circle cx="5" cy="-14" r="1.8" fill="#fff"/><path d="M0 -10l12 4l-12 4z" fill="#e8a34b" stroke="#b97c2f" stroke-width="1"/><path d="M-18 14q-12 8-8 16M18 14q12 8 8 16" fill="#3f4a55" stroke="#2b343d" stroke-width="1.2"/><path d="M-8 38l-6 6M8 38l6 6" stroke="#e8a34b" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(150,530)"><path d="M-46 30h92v12h-92z" fill="#dbeaf0" stroke="#8fb9cf" stroke-width="1.4"/><ellipse cx="0" cy="16" rx="32" ry="15" fill="#9fb0ba" stroke="#6b7d88" stroke-width="1.4"/><circle cx="26" cy="0" r="12" fill="#9fb0ba" stroke="#6b7d88" stroke-width="1.4"/><circle cx="30" cy="-2" r="1.8" fill="#2b343d"/><circle cx="22" cy="-2" r="1.8" fill="#2b343d"/><circle cx="32" cy="3" r="1.6" fill="#2b343d"/><path d="M32 3l8 2M32 3l8-2" stroke="#2b343d" stroke-width="1"/><path d="M-32 16l-14-10M-32 22l-14 6" stroke="#6b7d88" stroke-width="4" stroke-linecap="round"/><path d="M-4 28q-6 6-12 4" fill="none" stroke="#6b7d88" stroke-width="1.2"/></g>
+<g transform="translate(390,530)"><ellipse cx="0" cy="44" rx="40" ry="6" fill="#d7e0d6" opacity=".7"/><path d="M-30 26q0-32 30-32t30 32z" fill="#8fa07a" stroke="#6f8060" stroke-width="1.6"/><path d="M-18 -4v30M-30 12h60" stroke="#6f8060" stroke-width="1"/><path d="M0 -4v30M-30 12h60" stroke="#6f8060" stroke-width="1"/><path d="M18 -4v30M-30 12h60" stroke="#6f8060" stroke-width="1"/><circle cx="0" cy="-6" r="8" fill="#a9b790" stroke="#6f8060" stroke-width="1"/><circle cx="38" cy="22" r="9" fill="#a9b790" stroke="#6f8060" stroke-width="1.2"/><circle cx="41" cy="20" r="1.6" fill="#4a5560"/><path d="M-24 28l-8 10M24 28l8 10M36 28l8 10" stroke="#6f8060" stroke-width="3" stroke-linecap="round"/><path d="M46 24l8 2" stroke="#6f8060" stroke-width="1.6" stroke-linecap="round"/></g>
+<g transform="translate(625,530)"><path d="M-46 34q46-10 92 0v10h-92z" fill="#a9cfe0" stroke="#6fa8c4" stroke-width="1.2"/><ellipse cx="0" cy="12" rx="26" ry="15" fill="#7fa894" stroke="#5c8571" stroke-width="1.4"/><path d="M-14 -2v28" stroke="#5c8571" stroke-width="1"/><path d="M0 -2v28" stroke="#5c8571" stroke-width="1"/><path d="M14 -2v28" stroke="#5c8571" stroke-width="1"/><path d="M-26 14q-16-8-20-16M-26 20q-18 0-22 8M26 14q16-8 20-16M26 20q18 0 22 8" fill="#7fa894" stroke="#5c8571" stroke-width="1.4"/><circle cx="34" cy="8" r="9" fill="#7fa894" stroke="#5c8571" stroke-width="1.2"/><circle cx="37" cy="6" r="1.6" fill="#4a5560"/><path d="M36 12q4 2 8 0" fill="none" stroke="#5c8571" stroke-width="1"/><path d="M-4 28l-8 10" stroke="#5c8571" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(865,530)"><path d="M-46 30q46-8 92 0v14h-92z" fill="#a9cfe0" stroke="#6fa8c4" stroke-width="1.2"/><path d="M-34 16q14-20 44-14q22 4 28 14q-20 18-50 12q-16-4-22-12z" fill="#7fa9c4" stroke="#5b86a2" stroke-width="1.5"/><path d="M-34 16l-14-12l2 18z" fill="#5b86a2"/><path d="M12 4q6-14 16-16" fill="none" stroke="#5b86a2" stroke-width="1.6"/><circle cx="22" cy="8" r="1.8" fill="#2b343d"/><path d="M28 12q6 4 12 0" fill="none" stroke="#5b86a2" stroke-width="1.2"/><path d="M8 4q-4-12 0-20M16 2q4-12 0-20" fill="none" stroke="#8fb9cf" stroke-width="2" stroke-linecap="round"/><path d="M4 -18q4-6 8 0M12 -20q4-6 8 0" fill="none" stroke="#b8d4e4" stroke-width="1.6"/></g>
+<g transform="translate(150,665) scale(0.88)"><ellipse cx="0" cy="46" rx="36" ry="6" fill="#d7e0d6" opacity=".7"/><ellipse cx="-4" cy="8" rx="17" ry="22" fill="#b98b63" stroke="#8a7355" stroke-width="1.5"/><circle cx="-4" cy="-20" r="11" fill="#b98b63" stroke="#8a7355" stroke-width="1.4"/><path d="M-14 -26l-4-10M6 -26l4-10" stroke="#8a7355" stroke-width="2" stroke-linecap="round"/><circle cx="-8" cy="-22" r="1.5" fill="#4a5560"/><circle cx="0" cy="-22" r="1.5" fill="#4a5560"/><path d="M-4 -16l8 3l-8 3z" fill="#8a7355"/><path d="M8 6q12 4 8 18q-4 8-12 4" fill="#d6b98e" stroke="#8a7355" stroke-width="1.2"/><circle cx="10" cy="16" r="5" fill="#b98b63" stroke="#8a7355" stroke-width="1"/><path d="M-12 28l-16 12M-20 28l-18 8M4 28l14 12" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><path d="M-34 40l14 2" stroke="#8a7355" stroke-width="2.4" stroke-linecap="round"/><path d="M-20 28q-24-6-30-24" fill="none" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(390,665) scale(0.88)"><ellipse cx="0" cy="46" rx="46" ry="6" fill="#d7e0d6" opacity=".7"/><path d="M-34 20q-6-20 8-20q8 0 10 14q4-18 14-18q12 0 14 20q10 6 12 18" fill="none" stroke="#b98b63" stroke-width="16" stroke-linecap="round"/><path d="M-26 4q4-10 10 0M2 0q4-10 10 0" fill="none" stroke="#a97a54" stroke-width="2"/><path d="M38 18q14-10 18-24q2-8 10-6l6 4q-8 4-10 14q-4 16-20 22" fill="#b98b63" stroke="#8a7355" stroke-width="1.4"/><circle cx="62" cy="-10" r="1.6" fill="#4a5560"/><path d="M-24 30v14M24 30v14" stroke="#8a7355" stroke-width="3.4" stroke-linecap="round"/><path d="M-30 44h10M18 44h10" stroke="#8a7355" stroke-width="3" stroke-linecap="round"/><path d="M-30 18q-10-8-8-18" fill="none" stroke="#b98b63" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(625,665) scale(0.88)"><ellipse cx="0" cy="46" rx="34" ry="6" fill="#d7e0d6" opacity=".7"/><circle cx="-13" cy="-16" r="6" fill="#3f4a55"/><circle cx="13" cy="-16" r="6" fill="#3f4a55"/><circle cx="0" cy="-6" r="17" fill="#f4f1ec" stroke="#b8c4cc" stroke-width="1.4"/><ellipse cx="-7" cy="-10" rx="5" ry="7" fill="#3f4a55"/><ellipse cx="7" cy="-10" rx="5" ry="7" fill="#3f4a55"/><circle cx="-7" cy="-10" r="1.8" fill="#fff"/><circle cx="7" cy="-10" r="1.8" fill="#fff"/><ellipse cx="0" cy="0" rx="3" ry="2.4" fill="#3f4a55"/><path d="M0 2q-4 4-8 0M0 2q4 4 8 0" fill="none" stroke="#3f4a55" stroke-width="1"/><ellipse cx="0" cy="26" rx="19" ry="18" fill="#f4f1ec" stroke="#b8c4cc" stroke-width="1.4"/><path d="M-16 18q-10 12-4 22M16 18q10 12 4 22" fill="#3f4a55" stroke="#2b343d" stroke-width="1.2"/><path d="M-12 34l-4 8M12 34l4 8" stroke="#3f4a55" stroke-width="3" stroke-linecap="round"/><path d="M-6 22q-6 8 0 12M6 22q6 8 0 12" fill="#3f4a55"/></g>
+<g transform="translate(865,665) scale(0.88)"><ellipse cx="0" cy="46" rx="46" ry="6" fill="#d7e0d6" opacity=".7"/><ellipse cx="-6" cy="12" rx="26" ry="21" fill="#a9b6c0" stroke="#7d8d99" stroke-width="1.5"/><circle cx="22" cy="-2" r="15" fill="#a9b6c0" stroke="#7d8d99" stroke-width="1.4"/><path d="M10 -12q-12 4-10 16q2 12-4 20q-4 6 2 8" fill="none" stroke="#8f9fab" stroke-width="8" stroke-linecap="round"/><path d="M12 -12q-10 4-8 16q2 12-4 20" fill="none" stroke="#a9b6c0" stroke-width="4" stroke-linecap="round"/><ellipse cx="8" cy="4" rx="11" ry="9" fill="#c3cdd5" stroke="#7d8d99" stroke-width="1.2"/><path d="M10 -2q-6-2-8 2M10 6q-6 2-8-2" fill="none" stroke="#7d8d99" stroke-width="1.2"/><circle cx="27" cy="-6" r="1.8" fill="#2b343d"/><path d="M-14 -6q-14-16-22-4q-2 12 12 14" fill="#c3cdd5" stroke="#7d8d99" stroke-width="1.2"/><path d="M-20 30v14M6 30v14M-6 30v14M20 28v14" stroke="#7d8d99" stroke-width="4" stroke-linecap="round"/></g>
+<g stroke="#8e9aa4" stroke-width="1" fill="none"><path class="leader" d="M129 112L150 116"/><path class="leader" d="M369 112L390 116"/><path class="leader" d="M619 112L625 116"/><path class="leader" d="M851 112L865 116"/><path class="leader" d="M148 302L150 306"/><path class="leader" d="M384 302L390 306"/><path class="leader" d="M615 302L625 306"/><path class="leader" d="M855 302L865 306"/><path class="leader" d="M129 492L150 496"/><path class="leader" d="M384 492L390 496"/><path class="leader" d="M611 492L625 496"/><path class="leader" d="M847 492L865 496"/><path class="leader" d="M144 654L150 650"/><path class="leader" d="M372 654L390 650"/><path class="leader" d="M607 654L625 650"/><path class="leader" d="M859 654L865 650"/></g><g fill="#8e9aa4"><circle cx="150" cy="116" r="2.5"/><circle cx="390" cy="116" r="2.5"/><circle cx="625" cy="116" r="2.5"/><circle cx="865" cy="116" r="2.5"/><circle cx="150" cy="306" r="2.5"/><circle cx="390" cy="306" r="2.5"/><circle cx="625" cy="306" r="2.5"/><circle cx="865" cy="306" r="2.5"/><circle cx="150" cy="496" r="2.5"/><circle cx="390" cy="496" r="2.5"/><circle cx="625" cy="496" r="2.5"/><circle cx="865" cy="496" r="2.5"/><circle cx="150" cy="650" r="2.5"/><circle cx="390" cy="650" r="2.5"/><circle cx="625" cy="650" r="2.5"/><circle cx="865" cy="650" r="2.5"/></g>
+<g class="tag" data-word="worm" transform="translate(100,78)"><rect width="58" height="34" rx="5"/><text x="11" y="22">worm</text></g><g class="tag" data-word="pest" transform="translate(340,78)"><rect width="58" height="34" rx="5"/><text x="11" y="22">pest</text></g><g class="tag" data-word="parasite" transform="translate(575,78)"><rect width="89" height="34" rx="5"/><text x="11" y="22">parasite</text></g><g class="tag" data-word="spider" transform="translate(815,78)"><rect width="72" height="34" rx="5"/><text x="11" y="22">spider</text></g><g class="tag" data-word="butterfly" transform="translate(100,268)"><rect width="97" height="34" rx="5"/><text x="11" y="22">butterfly</text></g><g class="tag" data-word="mosquito" transform="translate(340,268)"><rect width="89" height="34" rx="5"/><text x="11" y="22">mosquito</text></g><g class="tag" data-word="cricket" transform="translate(575,268)"><rect width="80" height="34" rx="5"/><text x="11" y="22">cricket</text></g><g class="tag" data-word="penguin" transform="translate(815,268)"><rect width="80" height="34" rx="5"/><text x="11" y="22">penguin</text></g><g class="tag" data-word="seal" transform="translate(100,458)"><rect width="58" height="34" rx="5"/><text x="11" y="22">seal</text></g><g class="tag" data-word="tortoise" transform="translate(340,458)"><rect width="89" height="34" rx="5"/><text x="11" y="22">tortoise</text></g><g class="tag" data-word="turtle" transform="translate(575,458)"><rect width="72" height="34" rx="5"/><text x="11" y="22">turtle</text></g><g class="tag" data-word="whale" transform="translate(815,458)"><rect width="64" height="34" rx="5"/><text x="11" y="22">whale</text></g><g class="tag" data-word="kangaroo" transform="translate(100,620)"><rect width="89" height="34" rx="5"/><text x="11" y="22">kangaroo</text></g><g class="tag" data-word="camel" transform="translate(340,620)"><rect width="64" height="34" rx="5"/><text x="11" y="22">camel</text></g><g class="tag" data-word="panda" transform="translate(575,620)"><rect width="64" height="34" rx="5"/><text x="11" y="22">panda</text></g><g class="tag" data-word="elephant" transform="translate(815,620)"><rect width="89" height="34" rx="5"/><text x="11" y="22">elephant</text></g>
+<g font-size="10">
+  <rect x="40" y="736" width="620" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <rect x="1090" y="736" width="70" height="17" rx="3" fill="#fff" opacity=".72"/>
+  <text x="46" y="748" fill="#5b6873">动物名录 · 微小动物 / 昆虫与企鹅 / 海洋动物 / 大型陆生动物</text>
+  <text x="1098" y="748" fill="#5b6873">原书 p.036</text>
+</g>
+</svg>
+      <div class="scene-foot">点击任一英文标签查看音标、释义、场景位置、搭配、语义关联与雅思例句。四带依次对应 worm、pest、parasite、spider；butterfly、mosquito、cricket、penguin；seal、tortoise、turtle、whale；kangaroo、camel、panda、elephant。</div>
+    </div>
+  <!-- BLANK_FILL_HTML_START -->
+<div class="blank-title"><div>空白填词版 · 点击框填写</div><span>内容自动保存在本机浏览器</span><button class="btn mini" id="clearBlank" type="button">清空本图</button></div>
+<div class="scene blank-scene" id="blankSection">
+  <div id="blankHost"></div>
+  <div class="scene-foot">框内是中文提示，图中不显示英文答案。点击虚线框输入单词，按回车或点击空白处保存。</div>
+</div>
+<input id="blankInput" class="blank-input" maxlength="40" aria-label="填写单词">
+<!-- BLANK_FILL_HTML_END -->
+
+  </section>
+
+  <div class="pager"></div>
+</div>
+
+<footer>底本：《雅思词汇真经》刘洪波 编著，外语教学与研究出版社，2018 年 10 月第 1 版（ISBN 978-7-5213-0455-8）。场景图由 SVG 绘制，无外部图片依赖。音标与中文释义取自原书，英文例句为教学原创。</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer"><button class="drawer-close" id="drawerClose" aria-label="关闭">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const D=[
+{w:"worm",ipa:"/wɜːm/",pos:"n.",cn:"蠕虫",scene:"上排左端土中蠕动的虫",
+ rel:{s:["insect 昆虫"],a:[],d:["worm-like adj. 蠕虫状的"],r:["soil 土壤","crawl 爬行","pest 害虫","parasite 寄生虫"],c:["worm 指蠕虫类软体小动物，也指电脑蠕虫病毒"]},
+ co:[["the worm was crushed","虫子被踩扁","The worm was crushed under the feet."],["bookworm","书虫","He is a real bookworm."],["worm its way","缓慢前行","The train wormed its way through the tunnel."]],
+ ie:{r:[["The worm was crushed under the feet.","这条虫子被脚踩扁了。"],["Worms live in the soil.","蠕虫生活在土壤中。"]],w:[["Some worms help improve the soil.","有些蠕虫有助于改良土壤。"],["The gardener found worms in the compost.","园丁在堆肥里发现了蠕虫。"]],s:[["I saw a worm.","我看到一条虫子。"],["It is a small worm.","它是条小虫子。"]]}},
+{w:"pest",ipa:"/pest/",pos:"n.",cn:"害虫；有害动物；讨人厌的人",scene:"上排啃食庄稼的甲虫",
+ rel:{s:["insect 昆虫"],a:[],d:["pesticide n. 杀虫剂"],r:["crop 庄稼","insect 昆虫","damage 破坏","society 社会"],c:["pest 指危害庄稼或传播疾病的害虫，也指令人讨厌的人"]},
+ co:[["eat crops are pests","吃庄稼的是害虫","Insects which eat crops are pests."],["the pest of society","社会败类","He is the pest of society."],["pest control","害虫防治","Pest control is necessary for farms."]],
+ ie:{r:[["Insects which eat crops are pests.","吃庄稼的昆虫是害虫。"],["Rats are considered pests.","老鼠被视为害虫。"]],w:[["Farmers use pest control to protect crops.","农民用害虫防治保护庄稼。"],["The city has a rat pest problem.","该市有鼠患问题。"]],s:[["It's a pest.","它是害虫。"],["Don't be such a pest.","别这么讨人烦。"]]}},
+{w:"parasite",ipa:"/ˈpærəsaɪt/",pos:"n.",cn:"寄生虫；寄生生物",scene:"上排吸附在宿主皮肤上的蜱虫",
+ rel:{s:[],a:[],d:["parasitic adj. 寄生的","parasitism n. 寄生"],r:["mosquito 蚊子","blood 血","host 宿主","infect 感染"],c:["parasite 指寄居于宿主体内或体表并从中获益的生物"]},
+ co:[["the life of the parasite","寄生虫的生命","The life of the parasite is maintained by new blood-sucking mosquitoes."],["blood-sucking parasite","吸血寄生虫","Blood-sucking parasites spread disease."],["parasite on","寄生于","The parasite lives on the host."]],
+ ie:{r:[["The life of the parasite is maintained by new blood-sucking mosquitoes.","新出现的吸血蚊子维持着寄生虫的生命。"],["The parasite lives inside the host.","寄生虫生活在宿主体内。"]],w:[["Some parasites can be removed by medication.","有些寄生虫可通过药物清除。"],["The study examined parasites in fish.","该研究检查了鱼类寄生虫。"]],s:[["It is a parasite.","它是寄生虫。"],["A blood-sucking parasite.","一只吸血寄生虫。"]]}},
+{w:"spider",ipa:"/ˈspaɪdə/",pos:"n.",cn:"蜘蛛",scene:"上排网中悬垂的蜘蛛",
+ rel:{s:[],a:[],d:["spider-web n. 蜘蛛网"],r:["web 网","insect 昆虫","creature 生物","terrible 可怕的"],c:["spider 指蜘蛛，与昆虫不同， Spider 有八条腿"]},
+ co:[["a spider's web","蜘蛛网","The girl looked at a spider's web."],["terrible creatures","可怕的生物","The little girl thinks spiders are terrible creatures."],["spider bite","蜘蛛咬伤","The spider bite was painful."]],
+ ie:{r:[["The little girl thinks spiders are terrible creatures.","小女孩认为蜘蛛是可怕的生物。"],["A spider spun its web.","一只蜘蛛结了网。"]],w:[["Spiders catch insects in their webs.","蜘蛛用网捕捉昆虫。"],["The garden has many harmless spiders.","花园里有许多无害的蜘蛛。"]],s:[["I'm afraid of spiders.","我怕蜘蛛。"],["There's a spider on the wall.","墙上有一只蜘蛛。"]]}},
+{w:"butterfly",ipa:"/ˈbʌtəflaɪ/",pos:"n. adj.",cn:"蝴蝶；蝶状的",scene:"中排左端花丛上飞舞的蝶",
+ rel:{s:[],a:[],d:[],r:["flower 花","wing 翅膀","insect 昆虫","fly 飞"],c:["butterfly 作形容词指蝶状的；a social butterfly 指交际花"]},
+ co:[["a social butterfly","交际花","She is a social butterfly."],["fly up and down","忽上忽下飞","A butterfly is flying up and down among the flowers."],["butterfly effect","蝴蝶效应","The butterfly effect is a well-known idea."]],
+ ie:{r:[["A butterfly is flying up and down among the flowers.","一只蝴蝶正在花丛里忽上忽下地飞着。"],["The butterfly has colourful wings.","这只蝴蝶有彩色的翅膀。"]],w:[["Butterflies feed on the flowers.","蝴蝶以花为食。"],["The museum has a butterfly collection.","博物馆有蝴蝶收藏。"]],s:[["It's a beautiful butterfly.","这是只漂亮的蝴蝶。"],["I like butterflies.","我喜欢蝴蝶。"]]}},
+{w:"mosquito",ipa:"/məˈskiːtəʊ/",pos:"n.",cn:"蚊子",scene:"中排带尖喙的飞虫",
+ rel:{s:[],a:[],d:[],r:["insect 昆虫","bite 叮咬","blood 血","annoying 讨厌的"],c:["mosquito 指蚊子，复数 mosquitoes"]},
+ co:[["an annoying creature","讨厌的生物","The mosquito is an annoying creature."],["mosquito bite","蚊子叮咬","A mosquito bit my arm."],["mosquito net","蚊帐","A mosquito net keeps insects away."]],
+ ie:{r:[["The mosquito is an annoying creature.","蚊子是一种讨厌的生物。"],["Mosquitoes spread diseases.","蚊子传播疾病。"]],w:[["Mosquito nets are used in many regions.","许多地区使用蚊帐。"],["The spray kills mosquitoes.","这种喷雾能杀死蚊子。"]],s:[["A mosquito bit me.","蚊子咬了我。"],["I hate mosquitoes.","我讨厌蚊子。"]]}},
+{w:"cricket",ipa:"/ˈkrɪkɪt/",pos:"n.",cn:"蟋蟀；板球",scene:"中排长后腿的鸣虫",
+ rel:{s:[],a:[],d:[],r:["insect 昆虫","luck 运气","house 房子","chirp 鸣叫"],c:["cricket 既指蟋蟀，也指板球运动"]},
+ co:[["a cricket in the house","屋里的蟋蟀","A cricket in the house is good luck."],["cricket chirp","蟋蟀鸣叫","The cricket chirped at night."],["play cricket","打板球","They play cricket in summer."]],
+ ie:{r:[["A cricket in the house is good luck.","屋里有蟋蟀会带来好运。"],["The cricket chirped all night.","蟋蟀整夜鸣叫。"]],w:[["The sound of crickets fills the field.","田野里满是蟋蟀的叫声。"],["Cricket is popular in some countries.","板球在一些国家很流行。"]],s:[["I heard a cricket.","我听到一只蟋蟀。"],["It's a cricket, not a grasshopper.","这是蟋蟀，不是蚱蜢。"]]}},
+{w:"penguin",ipa:"/ˈpeŋɡwɪn/",pos:"n.",cn:"企鹅",scene:"中排右端黑白企鹅",
+ rel:{s:[],a:[],d:[],r:["bird 鸟","Antarctica 南极","popular 受欢迎的","ice 冰"],c:["penguin 指企鹅，是不会飞的鸟类"]},
+ co:[["popular with people","受人喜爱","The penguin is popular with people."],["penguin colony","企鹅群","The penguin colony is large."],["emperor penguin","帝企鹅","Emperor penguins live in Antarctica."]],
+ ie:{r:[["The penguin is popular with people.","企鹅广为人爱。"],["Penguins live in cold regions.","企鹅生活在寒冷地区。"]],w:[["Penguins feed on fish and krill.","企鹅以鱼和磷虾为食。"],["The zoo keeps a group of penguins.","动物园养着一群企鹅。"]],s:[["Penguins are cute.","企鹅很可爱。"],["I saw a penguin.","我看到了一只企鹅。"]]}},
+{w:"seal",ipa:"/siːl/",pos:"n. v.",cn:"海豹；封条；图章；密封",scene:"中排左端趴在冰上的海豹",
+ rel:{s:[],a:[],d:["sealed adj. 密封的"],r:["polar bear 北极熊","ice 冰","meal 食物","stamp 印章"],c:["seal 多义词：海豹、封条、印章或密封"]},
+ co:[["search for seals","寻找海豹","Polar bears set off in search of their favourite meal—seals."],["seal the envelope","封信封","He sealed the envelope."],["break the seal","拆封","Someone broke the seal on the box."]],
+ ie:{r:[["Polar bears set off in search of their favourite meal—seals.","北极熊出发去寻找它们最喜欢的食物——海豹。"],["The seal rested on the ice.","海豹在冰上休息。"]],w:[["Seals are protected in this region.","该地区的海豹受到保护。"],["The bottle was sealed tightly.","瓶子被密封得很紧。"]],s:[["It's a seal.","这是只海豹。"],["Seal the letter, please.","请把信封好。"]]}},
+{w:"tortoise",ipa:"/ˈtɔːtəs/",pos:"n.",cn:"龟；陆龟",scene:"中排圆壳陆龟",
+ rel:{s:["turtle 海龟"],a:[],d:[],r:["hare 野兔","race 赛跑","shell 壳","slow 慢的"],c:["tortoise 指陆龟；turtle 多指海龟或水龟"]},
+ co:[["the tortoise and the hare","龟兔赛跑","Do you remember the story about a race between the tortoise and the hare?"],["a slow tortoise","慢吞吞的龟","The tortoise moves slowly."],["tortoise shell","龟壳","The tortoise shell is hard."]],
+ ie:{r:[["Do you remember the story about a race between the tortoise and the hare?","你还记得那个关于龟兔赛跑的故事吗？"],["The tortoise is slow but steady.","陆龟走得慢但稳。"]],w:[["Tortoises can live for many decades.","陆龟能活数十年。"],["The tortoise withdrew into its shell.","陆龟把头缩进了壳里。"]],s:[["It's a tortoise.","这是只陆龟。"],["Slow as a tortoise.","慢得像只龟。"]]}},
+{w:"turtle",ipa:"/ˈtɜːtl/",pos:"n.",cn:"海龟；水龟",scene:"中排水中华划鳍的海龟",
+ rel:{s:["tortoise 陆龟"],a:[],d:[],r:["ocean 海洋","shell 壳","flipper 鳍","helpless 无助的"],c:["turtle 多指海龟或水龟；tortoise 指陆龟"]},
+ co:[["turn over a turtle","把海龟翻过来","If you turn over a turtle on its back, it will become helpless."],["sea turtle","海龟","Sea turtles are endangered."],["turtle shell","龟壳","The turtle shell protects it."]],
+ ie:{r:[["If you turn over a turtle on its back, it will become helpless.","假如你把海龟翻过来，它就无法自立了。"],["The turtle swam away.","海龟游走了。"]],w:[["Sea turtles return to the beach to lay eggs.","海龟回到海滩产卵。"],["The turtle uses its flippers to swim.","海龟用鳍游泳。"]],s:[["It's a turtle.","这是只海龟。"],["A big sea turtle.","一只大海龟。"]]}},
+{w:"whale",ipa:"/weɪl/",pos:"n. v.",cn:"鲸；捕鲸；猛击",scene:"中排右端喷水的鲸",
+ rel:{s:[],a:[],d:["whaling n. 捕鲸"],r:["ocean 海洋","extinction 灭绝","blue whale 蓝鲸","sperm whale 抹香鲸"],c:["whale 指鲸，也指捕鲸或口语中猛击"]},
+ co:[["the extinction of the whale","鲸的灭绝","We may be able to see the extinction of the whale."],["blue whale","蓝鲸","The blue whale is the largest animal."],["whale watching","观鲸","Whale watching is popular here."]],
+ ie:{r:[["We may be able to see the extinction of the whale.","我们或许能亲眼看见鲸的灭绝。"],["The whale surfaced for air.","鲸浮出水面换气。"]],w:[["Many countries have banned whaling.","许多国家已禁止捕鲸。"],["Whales migrate long distances.","鲸会长距离迁徙。"]],s:[["It's a huge whale.","这是头巨大的鲸。"],["I went whale watching.","我去看鲸了。"]]}},
+{w:"kangaroo",ipa:"/ˌkæŋɡəˈruː/",pos:"n.",cn:"袋鼠",scene:"下排左端带育儿袋的袋鼠",
+ rel:{s:[],a:[],d:[],r:["Australia 澳大利亚","pouch 育儿袋","native 原产的","hop 跳跃"],c:["kangaroo 指袋鼠，原产于澳大利亚"]},
+ co:[["native to Australia","原产于澳大利亚","The kangaroo is native to Australia."],["kangaroo pouch","袋鼠育儿袋","The baby stays in the kangaroo pouch."],["a mob of kangaroos","一群袋鼠","A mob of kangaroos crossed the road."]],
+ ie:{r:[["The kangaroo is native to Australia.","袋鼠原产于澳大利亚。"],["The kangaroo hopped across the field.","袋鼠跳过田野。"]],w:[["Kangaroos carry their young in a pouch.","袋鼠把幼崽放在育儿袋里。"],["The region is home to many kangaroos.","该地区有许多袋鼠。"]],s:[["I saw a kangaroo.","我看到一只袋鼠。"],["It's a baby kangaroo.","这是只小袋鼠。"]]}},
+{w:"camel",ipa:"/ˈkæml/",pos:"n.",cn:"骆驼",scene:"下排双峰骆驼",
+ rel:{s:[],a:[],d:[],r:["desert 沙漠","merchant 商人","goods 货物","carry 运载"],c:["camel 指骆驼，分单峰驼和双峰驼"]},
+ co:[["use camels to carry goods","用骆驼运货","The merchant decided to use camels to carry his goods."],["camel across the desert","骑骆驼穿越沙漠","They travelled by camel across the desert."],["a camel's hump","驼峰","A camel's hump stores fat."]],
+ ie:{r:[["The merchant decided to use camels to carry his goods across the desert.","商人决定用骆驼运载其货物穿过沙漠。"],["The camel can go days without water.","骆驼可以几天不喝水。"]],w:[["Camels are well adapted to desert life.","骆驼很适应沙漠生活。"],["The caravan had twenty camels.","商队有二十头骆驼。"]],s:[["I rode a camel.","我骑过骆驼。"],["It's a big camel.","这是头大骆驼。"]]}},
+{w:"panda",ipa:"/ˈpændə/",pos:"n.",cn:"熊猫",scene:"下排坐着的熊猫",
+ rel:{s:[],a:[],d:[],r:["bamboo 竹子","China 中国","love 喜爱","rare 珍稀的"],c:["panda 指大熊猫；giant panda 为大熊猫全称"]},
+ co:[["loved by people","受人喜爱","Pandas are loved by people all over the world."],["giant panda","大熊猫","The giant panda is a national treasure."],["panda bear","熊猫","The panda bear eats bamboo."]],
+ ie:{r:[["Pandas are loved by people all over the world.","熊猫被全世界的人所喜爱。"],["The panda was eating bamboo.","熊猫正在吃竹子。"]],w:[["Panda reserves protect the species.","熊猫保护区保护该物种。"],["The zoo has two giant pandas.","动物园有两只大熊猫。"]],s:[["I love pandas.","我喜欢熊猫。"],["It's a baby panda.","这是只熊猫宝宝。"]]}},
+{w:"elephant",ipa:"/ˈelɪfənt/",pos:"n.",cn:"象；大象",scene:"下排右端长鼻大象",
+ rel:{s:[],a:[],d:[],r:["trunk 象鼻","tusk 象牙","large 巨大的","memory 记忆"],c:["elephant 指大象；an elephant never forgets 谚指大象记性好"]},
+ co:[["an elephant never forgets","大象不会忘记","An elephant never forgets."],["elephant trunk","象鼻","The elephant uses its trunk to drink."],["a herd of elephants","一群大象","A herd of elephants crossed the river."]],
+ ie:{r:[["The elephant is the largest land animal.","大象是最大的陆地动物。"],["The elephant lifted the log with its trunk.","大象用鼻子抬起木头。"]],w:[["Elephants are highly intelligent animals.","大象是高度聪明的动物。"],["The reserve protects wild elephants.","保护区保护野生大象。"]],s:[["It's a huge elephant.","这是头巨大的大象。"],["I saw an elephant at the zoo.","我在动物园看到了大象。"]]}}
+];
+
+const $=id=>document.getElementById(id);
+const byName=o=>D.find(x=>x.w===o);
+function openWord(w){
+  const x=byName(w);if(!x)return;
+  $('drawerBody').innerHTML=`<h3>${x.w}</h3><div class="ipa">${x.ipa} <span style="color:#c2612c;font-style:italic">${x.pos}</span></div><div class="tagline mask-cn cn-text">${x.cn}</div><div class="tagline">${x.scene}</div>
+  <h4>常见搭配</h4>${x.co.map(c=>`<div><b>${c[0]}</b> <span class="mask-cn cn-text">${c[1]}</span><div class="ex">${c[2]}</div></div>`).join('')}
+  <h4>语义关联</h4><div class="chip">近义 ${x.rel.s.join('、')||'无'}</div><div class="chip">反义 ${x.rel.a.join('、')||'无'}</div><div class="chip">派生 ${x.rel.d.join('、')||'无'}</div><div class="chip">相关 ${x.rel.r.join('、')}</div><div class="chip">易混 ${x.rel.c.join('、')}</div>
+  <h4>雅思例句</h4>${['r','w','s'].map(k=>`<div><b>${{r:'Reading',w:'Writing',s:'Speaking'}[k]}</b>${x.ie[k].map(p=>`<div class="ex">${p[0]}<br><span class="mask-cn cn-text">${p[1]}</span></div>`).join('')}</div>`).join('')}`;
+  $('drawer').classList.add('open');$('backdrop').classList.add('on');
+  document.querySelectorAll('.tag').forEach(t=>t.classList.toggle('sel',t.dataset.word===w));
+}
+function closeWord(){$('drawer').classList.remove('open');$('backdrop').classList.remove('on');document.querySelectorAll('.tag').forEach(t=>t.classList.remove('sel'));}
+$('toggleCn').onclick=()=>{const on=document.body.classList.toggle('hide-cn');document.querySelectorAll('.cn-text').forEach(e=>e.classList.toggle('masked',on));$('toggleCn').textContent=on?'显示中文释义':'隐藏中文释义';};
+document.addEventListener('click',e=>{const m=e.target.closest('.mask-cn.masked');if(m)m.classList.add('revealed');});
+$('drawerClose').onclick=closeWord;$('backdrop').onclick=closeWord;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWord();});
+document.querySelectorAll('.tag').forEach(t=>t.addEventListener('click',()=>openWord(t.dataset.word)));
+/* BLANK_FILL_JS_START */
+function blankHint(v){
+  const s=(typeof v==='string'?v:((v&&v.cn)||'')).trim();
+  if(!s)return '填写';
+  const first=s.split(/[，,；;、\/]/)[0].replace(/[（(].*?[）)]/g,'').trim();
+  return (first||s).slice(0,8)||'填写';
+}
+function prepareBlankSvg(src,prefix,hints){
+  const NS='http://www.w3.org/2000/svg';
+  let svg;
+  if(typeof src==='string'){
+    const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+    svg=doc.documentElement;
+  }else{
+    svg=src.cloneNode(true);
+  }
+  svg.setAttribute('id','blankScene');
+  svg.setAttribute('data-blank','1');
+  svg.setAttribute('aria-label','空白填词场景图，点击框填写单词');
+  svg.querySelectorAll('.tag').forEach((tag,i)=>{
+    const rect=tag.querySelector('rect');
+    const w=Math.max(46,Number(rect&&rect.getAttribute('width'))||90);
+    const h=Number(rect&&rect.getAttribute('height'))||30;
+    const word=tag.getAttribute('data-word')||'';
+    const cnRaw=hints ? (Array.isArray(hints)?hints[i]:hints[word]) : '';
+    const cn=typeof cnRaw==='string'?cnRaw:((cnRaw&&cnRaw.cn)||'');
+    const hint=blankHint(cn);
+    const g=document.createElementNS(NS,'g');
+    g.setAttribute('class','blank-tag');
+    g.setAttribute('data-slot',prefix+'-'+(i+1));
+    g.setAttribute('data-hint',hint);
+    if(tag.getAttribute('transform'))g.setAttribute('transform',tag.getAttribute('transform'));
+    const tip=document.createElementNS(NS,'title');
+    tip.textContent=(cn||'').trim()||hint;
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('width',w); r.setAttribute('height',h); r.setAttribute('rx','5');
+    const t=document.createElementNS(NS,'text');
+    t.setAttribute('x',String(w/2)); t.setAttribute('y',String(Math.round(h/2)+4));
+    t.setAttribute('font-size',hint.length>5?'11.5':'13');
+    t.textContent=hint;
+    g.appendChild(tip); g.appendChild(r); g.appendChild(t);
+    tag.parentNode.replaceChild(g,tag);
+  });
+  svg.querySelectorAll('text').forEach(t=>{
+    if(t.closest('.blank-tag'))return;
+    const v=(t.textContent||'').trim();
+    if(v && /[A-Za-z]/.test(v) && !/[\u4e00-\u9fff]/.test(v)) t.textContent='';
+  });
+  let out=new XMLSerializer().serializeToString(svg);
+  out=out.replace(/\bid="([^"]+)"/g,(m,id)=>'id="bf-'+id+'"');
+  out=out.replace(/url\(#([^)]+)\)/g,(m,id)=>'url(#bf-'+id+')');
+  out=out.replace(/href="#([^"]+)"/g,(m,id)=>'href="#bf-'+id+'"');
+  return out;
+}
+let activeBlankSlot=null;
+function blankStoreKey(el){return 'ieltsBlank:'+el.dataset.slot;}
+function saveBlankInput(){
+  const inp=$('blankInput'); if(!inp||!inp.classList.contains('on'))return;
+  const el=[...document.querySelectorAll('#blankHost .blank-tag')].find(x=>x.dataset.slot===inp.dataset.slot);
+  const val=(inp.value||'').trim();
+  if(el){const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写'; try{localStorage.setItem(blankStoreKey(el),val);}catch(e){}}
+  inp.classList.remove('on');
+  activeBlankSlot=null;
+}
+function positionBlankInput(){
+  if(!activeBlankSlot)return;
+  const inp=$('blankInput'); if(!inp)return;
+  const r=activeBlankSlot.getBoundingClientRect();
+  inp.style.left=r.left+'px'; inp.style.top=r.top+'px';
+  inp.style.width=Math.max(58,r.width)+'px'; inp.style.height=Math.max(30,r.height)+'px';
+  inp.style.fontSize=Math.max(13,Math.min(17,r.height*0.5))+'px';
+}
+function restoreBlankValues(){
+  document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+    let val=''; try{val=localStorage.getItem(blankStoreKey(el))||'';}catch(e){}
+    const t=el.querySelector('text'); if(t)t.textContent=val||el.dataset.hint||'填写';
+  });
+}
+function openBlankSlot(el){
+  saveBlankInput();
+  const inp=$('blankInput');
+  activeBlankSlot=el;
+  inp.dataset.slot=el.dataset.slot;
+  inp.placeholder=el.dataset.hint||'填写单词';
+  inp.value=(()=>{try{return localStorage.getItem(blankStoreKey(el))||'';}catch(e){return '';}})();
+  positionBlankInput();
+  inp.classList.add('on'); inp.focus(); inp.select();
+}
+function bindBlankFill(){
+  const host=$('blankHost'),inp=$('blankInput'),clear=$('clearBlank');
+  if(!host||!inp)return;
+  host.addEventListener('click',e=>{const s=e.target.closest('.blank-tag'); if(s)openBlankSlot(s);});
+  inp.addEventListener('input',()=>{if(activeBlankSlot){const t=activeBlankSlot.querySelector('text'); if(t)t.textContent=inp.value||activeBlankSlot.dataset.hint||'填写';}});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveBlankInput();}});
+  inp.addEventListener('blur',saveBlankInput);
+  window.addEventListener('scroll',positionBlankInput,{passive:true});
+  if(clear)clear.onclick=()=>{
+    if(!confirm('清空本图填写内容？'))return;
+    document.querySelectorAll('#blankHost .blank-tag').forEach(el=>{
+      try{localStorage.removeItem(blankStoreKey(el));}catch(e){}
+      const t=el.querySelector('text'); if(t)t.textContent=el.dataset.hint||'填写';
+    });
+  };
+}
+bindBlankFill();
+/* BLANK_FILL_JS_END */
+
+/* BLANK_FILL_INIT_START */
+(function(){
+  const src=$('scene'); if(!src)return;
+  const small=document.querySelector('.brand small');
+  const txt=small?small.textContent:'';
+  const cm=txt.match(/Chapter\s*(\d+)/i);
+  const gm=txt.match(/词群\s*(\d+)/);
+  const prefix='c'+(cm?String(+cm[1]).padStart(2,'0'):'00')+'g'+(gm?String(+gm[1]).padStart(2,'0'):'00');
+  const hints={}; if(typeof D!=='undefined'&&Array.isArray(D))D.forEach(x=>hints[x.w]=x.cn);
+  $('blankHost').innerHTML=prepareBlankSvg(src,prefix,hints);
+  restoreBlankValues();
+})();
+/* BLANK_FILL_INIT_END */
+
+</script>
+</body>
+</html>
